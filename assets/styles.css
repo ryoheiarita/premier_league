@@ -1,0 +1,957 @@
+/* ===========================================================
+   Premier League 2026-27 — Formation Viewer
+   Figma: PremierLeague_wiki / Desktop - 1 (node 1001:2)
+   =========================================================== */
+
+/* 合成フォント FigtreeJP（Figtree 110.5% + Noto Sans JP / SIL OFL 1.1）
+   配布された FigtreeJP-handoff の TTF を、このアプリで使う文字だけにサブセットして woff2 化したもの */
+@font-face {
+  font-family: 'FigtreeJP';
+  src: url('fonts/FigtreeJP-400.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'FigtreeJP';
+  src: url('fonts/FigtreeJP-600.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'FigtreeJP';
+  src: url('fonts/FigtreeJP-700.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  /* Figma design tokens */
+  --bg: #151515;
+  --panel: #1f1f1f;
+  --line-soft: #292929;
+  --pill: #2c2c2c;
+  --stroke: #3b3b3b;
+  --text: #ffffff;
+  --text-50: rgba(255, 255, 255, 0.5);
+  --text-30: rgba(255, 255, 255, 0.3);
+  --radius-card: 12px;
+  --radius-pill: 50px;
+  --accent: #ffffff;
+  --brand: #3b3b3b;
+
+  --font: 'FigtreeJP', -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Noto Sans JP',
+    'Yu Gothic UI', 'Segoe UI', sans-serif;
+  --font-display: 'Urbanist', var(--font);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+
+/* ---------- Layout ---------- */
+
+/* 本文だけ左のクラブバーの分をよける（ヘッダーは画面幅いっぱいのまま） */
+.wrap {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px 80px calc(40px + var(--bar-w, 56px));
+}
+
+/* スクロールしたらそのまま流れて消える（固定しない） */
+header.site {
+  background: #000;
+  position: relative;
+  z-index: 40;
+}
+
+.site-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  min-height: 80px;
+  padding: 8px 40px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.brand { display: flex; align-items: center; gap: 8px; }
+
+.pl-logo { width: 80px; height: 33.694px; display: block; }
+
+.brand .season {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 29px;
+  letter-spacing: -1.45px;
+  color: #fff;
+}
+
+/* ---------- Tabs (Teams / Matchs pills) ---------- */
+
+.tabs { display: flex; gap: 8px; }
+
+.tab {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: normal;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--pill);
+  color: #fff;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.tab:hover { background: #3a3a3a; }
+.tab.active { background: #fff; color: #000; }
+
+/* ---------- Club sidebar ----------
+   通常はエンブレムだけの細いバー。バーにホバーすると、右へ向かって
+   ぼけながら消える黒50%の帯が現れ、その上にクラブ名が重なって出る。 */
+
+.clubbar {
+  position: fixed;
+  left: 0;
+  /* ヘッダーの下から始まり、ヘッダーがスクロールで消えたら上端まで伸びる（app.js の trackHeader） */
+  top: var(--hdr-off, 80px);
+  height: calc(100vh - var(--hdr-off, 80px));
+  z-index: 60;
+  width: var(--bar-w, 56px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  overflow: visible;
+}
+
+/* ホバー時に出る背景。マスクで backdrop-filter ごと右にフェードさせる */
+.clubbar::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: -268px;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.5) 58%, rgba(0, 0, 0, 0) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 58%, transparent 100%);
+  mask-image: linear-gradient(90deg, #000 0%, #000 58%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.22s ease;
+  pointer-events: none;
+}
+
+.clubbar:hover::before { opacity: 1; }
+
+.club-item {
+  position: relative;
+  flex: 0 0 auto;
+  width: 100%;
+  height: clamp(20px, 3.6vh, 32px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.club-item .badge {
+  --bs: clamp(18px, 3.2vh, 28px);
+  opacity: 0.5;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.club-item:hover .badge { opacity: 1; transform: scale(1.12); }
+.club-item.active .badge { opacity: 1; }
+
+/* 現在のクラブを示す左端のバー */
+.club-item.active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 60%;
+  border-radius: 0 2px 2px 0;
+  background: #fff;
+}
+
+.club-item .label {
+  position: absolute;
+  left: calc(100% - 8px);
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-50);
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity 0.2s ease, transform 0.2s ease, color 0.15s ease;
+  pointer-events: none;
+}
+
+.clubbar:hover .club-item .label { opacity: 1; transform: none; }
+.club-item:hover .label,
+.club-item.active .label { color: #fff; }
+
+/* ---------- Club badge ---------- */
+
+.badge {
+  --bs: 24px;
+  width: var(--bs);
+  height: var(--bs);
+  flex: 0 0 var(--bs);
+  display: inline-grid;
+  place-items: center;
+  background: none;
+  vertical-align: middle;
+}
+
+.badge img {
+  width: var(--bs);
+  height: var(--bs);
+  object-fit: contain;
+  display: block;
+}
+
+.badge.fallback {
+  border-radius: 22%;
+  background: var(--fb, var(--pill));
+  font-size: calc(var(--bs) * 0.3);
+  font-weight: 700;
+  color: #fff;
+}
+
+/* ---------- Team header ---------- */
+
+/* エンブレムとクラブ名は必ず横一列（折り返すとクラブごとに高さが変わるため） */
+.team-head {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: nowrap;
+  height: 77.144px;
+}
+
+/* デザインの外枠は 64x77.144（クレストの縦長比）。中の画像は各クラブの比率を保つ */
+.team-head > .badge { --bs: 64px; height: 77.144px; }
+.team-head > .badge img { height: 77.144px; }
+
+/* 折り返すとクラブごとに見出しの高さが変わってしまうので必ず1行 */
+.team-title h2 {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.team-title .en { display: none; }
+
+/* 選手一覧の下に置く補足情報 */
+.team-info {
+  border-top: 0.5px solid var(--stroke);
+  padding-top: 20px;
+}
+
+.team-meta {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.meta-item { display: flex; align-items: baseline; gap: 8px; }
+
+.meta-item .k {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-30);
+}
+
+.meta-item .v { font-size: 14px; font-weight: 600; color: var(--text-50); }
+
+.team-note {
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--text-50);
+}
+
+/* ---------- Two-column body (list left / pitch right) ---------- */
+
+.pitch-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 538px;
+  gap: 32px;
+  align-items: start;
+  padding-top: 40px;
+}
+
+.left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+/* ---------- Squad list ---------- */
+
+.panel { display: flex; flex-direction: column; gap: 12px; }
+
+.panel h3, .panel .cnt { display: none; }
+
+.group-label {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding-top: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.group-label::after {
+  content: '';
+  flex: 1 0 0;
+  height: 0.5px;
+  background: var(--stroke);
+}
+
+/* 1440幅では3列。ピッチ幅が固定なので、画面が狭いときは自動で列を減らして名前が潰れないようにする */
+.prow-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+.prow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 16px;
+  border: 0.5px solid var(--stroke);
+  border-radius: var(--radius-card);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.prow:hover { border-color: #5a5a5a; background: rgba(255, 255, 255, 0.03); }
+
+.prow .who { display: flex; align-items: center; gap: 10px; min-width: 0; flex: 1 1 auto; }
+.prow .no { flex: 0 0 auto; }
+
+.prow .face {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: var(--brand);
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.prow .face img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.prow .nm { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+
+.prow .nm .en {
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.prow .sub { display: flex; align-items: center; gap: 4px; min-width: 0; }
+.prow .sub .fl { font-size: 20px; font-weight: 600; line-height: 1; flex: 0 0 auto; }
+.prow .sub .ja {
+  font-size: 13px;
+  color: var(--text-50);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.prow .no {
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--text-30);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.prow.is-xi .no { color: rgba(255, 255, 255, 0.6); }
+
+/* ---------- Pitch ---------- */
+
+.pitch-wrap { position: relative; }
+
+/* ピッチはファーストビューで全体が見えるよう、上に積まれた要素の分を引いた高さにする
+   （--pitch-h は app.js の fitPitch が実測して設定。横幅は 538 のままなので縦横比は変わる） */
+.pitch {
+  position: relative;
+  width: 538px;
+  max-width: 100%;
+  height: var(--pitch-h, min(851px, calc(100vh - 32px)));
+  min-height: 420px;
+  border-radius: var(--radius-card);
+  background:
+    url('figma/pitch-box.svg') no-repeat 50% 0 / 68.8% 25.4%,
+    url('figma/pitch-frame.svg') no-repeat 0 0 / 100% 100%;
+  /* 選手トークンをピッチの高さに追従させるためのコンテナ */
+  container-type: size;
+}
+
+.pitch::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 68.8%;
+  height: 25.4%;
+  transform: translateX(-50%) scaleY(-1);
+  background: url('figma/pitch-box.svg') no-repeat 50% 0 / 100% 100%;
+  pointer-events: none;
+}
+
+.formation-tag {
+  position: absolute;
+  top: 16px;
+  left: 18px;
+  z-index: 3;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-30);
+}
+
+.pitch-hint {
+  position: absolute;
+  bottom: 14px;
+  right: 18px;
+  z-index: 3;
+  font-size: 11px;
+  color: var(--text-30);
+}
+
+/* ---------- Player token ---------- */
+
+/* 各寸法は cqh（ピッチ高さの%）。851px のとき デザインの実寸（103px / 64px / 16px …）になる */
+.token {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 12.1cqh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  z-index: 4;
+  animation: rise 0.45s cubic-bezier(0.2, 0.8, 0.3, 1) both;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translate(-50%, calc(-50% + 10px)); }
+  to { opacity: 1; transform: translate(-50%, -50%); }
+}
+
+.token .shirt {
+  width: 7.52cqh;
+  height: 7.52cqh;
+  border-radius: 50%;
+  position: relative;
+  display: grid;
+  place-items: center;
+  margin-bottom: -0.94cqh;
+  background: var(--brand);
+  font-size: 2.1cqh;
+  font-weight: 700;
+  color: #fff;
+  transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.3, 1);
+}
+
+.token:hover .shirt { transform: translateY(-3px); }
+
+.token .shirt.photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.token .nchip {
+  position: relative;
+  z-index: 2;
+  background: #fff;
+  color: #000;
+  font-size: 1.88cqh;
+  font-weight: 600;
+  line-height: normal;
+  padding: 0.23cqh 0.94cqh;
+  border-radius: 30px;
+  margin-bottom: 0.47cqh;
+}
+
+.token .nm {
+  font-size: 1.88cqh;
+  font-weight: 600;
+  color: #fff;
+  text-align: center;
+  width: 100%;
+  line-height: normal;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* デザインは whitespace-nowrap。長いカタカナで折り返して崩れないよう省略表示 */
+.token .sub {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  align-items: baseline;
+  width: 100%;
+  min-width: 0;
+}
+
+.token .sub .fl { font-size: 2.35cqh; font-weight: 600; line-height: 1; flex: 0 0 auto; }
+
+.token .sub .ja {
+  font-size: 1.53cqh;
+  color: var(--text-50);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+/* ---------- Modal ---------- */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(6px);
+}
+
+.overlay.open { display: flex; animation: fade 0.18s ease both; }
+
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+
+.card {
+  width: min(500px, 100%);
+  max-height: 88vh;
+  overflow-y: auto;
+  border-radius: var(--radius-card);
+  border: 0.5px solid var(--stroke);
+  background: var(--panel);
+  animation: pop 0.24s cubic-bezier(0.2, 0.8, 0.3, 1) both;
+}
+
+@keyframes pop {
+  from { opacity: 0; transform: translateY(14px) scale(0.99); }
+  to { opacity: 1; transform: none; }
+}
+
+.card-top { padding: 24px; border-bottom: 0.5px solid var(--stroke); position: relative; }
+
+.close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--pill);
+  color: var(--text-50);
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.close:hover { color: #fff; }
+
+.top-row { display: flex; gap: 20px; align-items: flex-start; }
+.top-info { min-width: 0; flex: 1; }
+
+.avatar {
+  width: 104px;
+  height: 104px;
+  flex: 0 0 104px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: var(--brand);
+}
+
+.avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+
+.avatar.noimg { font-size: 30px; font-weight: 700; color: rgba(255, 255, 255, 0.9); }
+
+.card-top .num {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--text-30);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 8px;
+}
+
+.card-top h3 { margin: 0 0 3px; font-size: 24px; font-weight: 700; }
+
+.card-top .ja-name { font-size: 14px; color: var(--text-50); margin-bottom: 12px; }
+
+.card-top .tags { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.tag {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-50);
+  background: var(--pill);
+  border-radius: var(--radius-pill);
+  padding: 4px 12px;
+}
+
+.tag.club { color: #fff; display: inline-flex; align-items: center; gap: 6px; padding-left: 7px; }
+
+.card-top .credit { margin-top: 10px; font-size: 11px; color: var(--text-30); }
+
+.card-body { padding: 22px 24px 26px; }
+
+.field { margin-bottom: 22px; }
+.field:last-child { margin-bottom: 0; }
+
+.field .k {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-30);
+  margin-bottom: 10px;
+}
+
+.nat-line { display: flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 600; }
+
+.timeline { list-style: none; margin: 0; padding: 0 0 0 16px; border-left: 0.5px solid var(--stroke); }
+
+.timeline li {
+  position: relative;
+  padding: 0 0 13px 16px;
+  font-size: 15px;
+  color: var(--text-50);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.timeline li:last-child { padding-bottom: 0; }
+
+.timeline li::before {
+  content: '';
+  position: absolute;
+  left: -21px;
+  top: 6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 1px solid var(--stroke);
+}
+
+.timeline .lg { font-size: 12px; color: var(--text-30); }
+
+.timeline li.now { color: #fff; font-weight: 600; }
+.timeline li.now::before { background: #fff; border-color: #fff; }
+
+.empty { color: var(--text-30); font-size: 14px; }
+
+/* ---------- Fixtures ---------- */
+
+.toolbar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 24px 0 8px; }
+
+.seg { display: inline-flex; gap: 8px; }
+
+.seg button {
+  appearance: none;
+  border: 0;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--pill);
+  color: var(--text-50);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.seg button.active { background: #fff; color: #000; }
+.seg button:hover:not(.active) { color: #fff; background: #3a3a3a; }
+
+select.sel {
+  appearance: none;
+  background: var(--pill);
+  border: 0;
+  border-radius: var(--radius-pill);
+  color: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 6px 34px 6px 14px;
+  cursor: pointer;
+  background-image: linear-gradient(45deg, transparent 50%, var(--text-50) 50%),
+    linear-gradient(135deg, var(--text-50) 50%, transparent 50%);
+  background-position: calc(100% - 17px) 54%, calc(100% - 12px) 54%;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+}
+
+select.sel:focus { outline: none; }
+
+.mw-block { margin-bottom: 32px; }
+
+.mw-head {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding-top: 12px;
+  margin-bottom: 12px;
+}
+
+.mw-head .n { font-size: 18px; font-weight: 600; color: #fff; white-space: nowrap; }
+.mw-head .d { font-size: 13px; color: var(--text-30); white-space: nowrap; }
+.mw-head::after { content: ''; flex: 1 0 0; height: 0.5px; background: var(--stroke); }
+
+/* 日程1行 — Figma node 1037:1099 */
+.match {
+  position: relative;
+  overflow: hidden;
+  height: 111px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #202020;
+  border: 1px solid var(--pill);
+  border-radius: var(--radius-card);
+  margin-bottom: 12px;
+  transition: border-color 0.15s ease;
+}
+
+.match:hover { border-color: #4a4a4a; }
+
+/* 両端のクラブカラーのグロー */
+.match .glow {
+  position: absolute;
+  top: -1px;
+  width: 120px;
+  height: 111px;
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.match .glow.home { left: -1px; }
+.match .glow.away { right: -1px; }
+
+/* 巨大な略称。選択中のクラブだけ 100%、それ以外は 50% */
+.match .abbr {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: clamp(44px, 5.6vw, 80px);
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  color: var(--text-30);
+  pointer-events: none;
+  user-select: none;
+}
+
+.match .abbr.on { color: #fff; }
+.match .abbr.home { left: 24px; }
+.match .abbr.away { right: 24px; }
+
+/* 中央3列（エンブレム45px・日付・エンブレム45px）を固定幅にして、
+   日付が必ず行の中央、左右のエンブレムがどの行でも同じ位置に来るようにする。
+   日付トラックの 125px = 61px + 左右32px（エンブレムとの間隔が 32+8=40px になる） */
+.match .center {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 620px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 45px 125px 45px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 8px;
+}
+
+.match .center > .badge { --bs: 45px; }
+
+.match .tname {
+  appearance: none;
+  background: none;
+  border: 0;
+  color: #fff;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  padding: 0;
+  min-width: 0;
+  transition: color 0.15s ease;
+}
+
+.match .tname.h { text-align: right; }
+.match .tname.a { text-align: left; }
+.match .tname:hover { color: var(--text-50); }
+
+.match .when {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+.match .when .d { color: #fff; }
+.match .when .t { color: var(--text-50); }
+
+/* ---------- Matrix ---------- */
+
+.grid-scroll {
+  overflow-x: auto;
+  border: 0.5px solid var(--stroke);
+  border-radius: var(--radius-card);
+  background: var(--panel);
+}
+
+table.matrix { border-collapse: separate; border-spacing: 0; font-size: 13px; min-width: 980px; width: 100%; }
+
+table.matrix th, table.matrix td {
+  padding: 0;
+  text-align: center;
+  border-right: 0.5px solid var(--line-soft);
+  border-bottom: 0.5px solid var(--line-soft);
+}
+
+table.matrix thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  height: 46px;
+  background: var(--panel);
+  color: var(--text-50);
+  font-weight: 600;
+  font-size: 11px;
+}
+
+table.matrix tbody th {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--panel);
+  color: var(--text-50);
+  font-weight: 600;
+  text-align: left;
+  padding: 0 14px;
+  white-space: nowrap;
+  font-size: 13px;
+  min-width: 160px;
+}
+
+table.matrix thead th:first-child { z-index: 3; left: 0; }
+table.matrix tbody th .badge { --bs: 22px; margin-right: 8px; }
+table.matrix thead th .badge { --bs: 22px; margin: 0 auto; }
+
+table.matrix td { height: 38px; color: var(--text-30); font-variant-numeric: tabular-nums; }
+table.matrix td.self { background: rgba(255, 255, 255, 0.04); }
+table.matrix td.cell:hover { background: #fff; color: #000; }
+
+.legend { font-size: 13px; color: var(--text-30); padding: 14px 2px 0; }
+
+/* ---------- Footer ---------- */
+
+footer.src {
+  margin-top: 56px;
+  padding-top: 22px;
+  border-top: 0.5px solid var(--stroke);
+  font-size: 12px;
+  line-height: 1.9;
+  color: var(--text-30);
+}
+
+/* ---------- Responsive ---------- */
+
+/* 2カラム時は右カラムを固定扱いにして、一覧をスクロールしてもフォーメーションが常に見えるようにする。
+   ヘッダーの下 40px に貼り付き、ヘッダーが消えたら画面上端から 40px の位置に上がる */
+@media (min-width: 1181px) {
+  .pitch-wrap {
+    position: sticky;
+    top: calc(var(--hdr-off, 80px) + 40px);
+  }
+}
+
+@media (max-width: 1180px) {
+  .pitch-layout { grid-template-columns: 1fr; }
+  .pitch { margin: 0 auto; }
+  .team-meta { margin-left: 0; }
+}
+
+
+@media (max-width: 620px) {
+  .wrap { padding-left: calc(16px + var(--bar-w, 56px)); padding-right: 16px; }
+  .site-inner { padding-left: 16px; padding-right: 16px; }
+  .prow-grid { grid-template-columns: 1fr; }
+  .team-title h2 { font-size: 32px; }
+  .match .abbr { display: none; }
+  .match .center { grid-template-columns: minmax(0, 1fr) 34px 96px 34px minmax(0, 1fr); }
+  .match .center > .badge { --bs: 34px; }
+  .match .tname { font-size: 16px; }
+}

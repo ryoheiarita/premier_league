@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="370" height="216" viewBox="0 0 370 216" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 3">
+<path id="Ellipse 2" d="M111.32 169C125.665 195.219 153.506 213 185.5 213C217.494 213 245.335 195.219 259.68 169" stroke="#292929" stroke-width="6"/>
+<g id="Rectangle 2">
+<mask id="path-2-inside-1_0_48" fill="white">
+<path d="M0 0H370V171H0V0Z"/>
+</mask>
+<path d="M370 171V177H376V171H370ZM0 171H-6V177H0V171ZM370 0H364V171H370H376V0H370ZM370 171V165H0V171V177H370V171ZM0 171H6V0H0H-6V171H0Z" fill="#292929" mask="url(#path-2-inside-1_0_48)"/>
+</g>
+<g id="Rectangle 3">
+<mask id="path-4-inside-2_0_48" fill="white">
+<path d="M100 0H270V63H100V0Z"/>
+</mask>
+<path d="M270 63V69H276V63H270ZM100 63H94V69H100V63ZM270 0H264V63H270H276V0H270ZM270 63V57H100V63V69H270V63ZM100 63H106V0H100H94V63H100Z" fill="#292929" mask="url(#path-4-inside-2_0_48)"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premier League 2026-27 — フォーメーション & 対戦表</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@600&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/FigtreeJP-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css?v=1786879761">
+</head>
+<body>
+
+<header class="site">
+  <div class="site-inner">
+    <div class="brand">
+      <img class="pl-logo" src="assets/figma/pl-logo.svg" alt="Premier League" width="80" height="34">
+      <span class="season">2627</span>
+    </div>
+    <nav class="tabs">
+      <button class="tab active" data-view="squad">Teams</button>
+      <button class="tab" data-view="fixtures">Matchs</button>
+    </nav>
+  </div>
+</header>
+
+<nav class="clubbar" id="rail" aria-label="クラブ選択"></nav>
+
+<div class="wrap">
+  <main id="view"></main>
+
+  <footer class="src">
+    データ出典：premierleague.com（2026/27 全380試合の日程／クラブエンブレム・ブランドカラー／選手写真）／ Wikipedia 各クラブおよび 2026-27 シーズン記事（スクワッド・国籍）／ 経歴は主要な所属クラブを抜粋。<br>
+    エンブレムと選手の宣材写真は Premier League のCDNを直接参照しています（オフライン時は代替表示）。著作権は各権利者に帰属します。公式CDNに宣材写真が無い選手は Wikimedia Commons の自由利用写真（CC / パブリックドメイン）で補完し、プロフィール内に撮影者とライセンスを明記しています。全563名中493名に写真あり、残りはイニシャル表示。<br>
+    過去所属クラブに併記したリーグ・ディビジョンは<strong>そのクラブの現在の所属階層</strong>で、在籍当時とは異なる場合があり、昇降格でも変動します。<br>
+    スターティングメンバーとフォーメーションは登録スクワッドを基にした<strong>予想布陣</strong>であり、公式発表ではありません。夏の移籍で加入した一部選手の背番号は暫定です。<br>
+    データ基準日：2026年8月中旬。
+  </footer>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="card" id="card"></div>
+</div>
+
+<script src="data/nations.js?v=1786879761"></script>
+<script src="data/formations.js?v=1786879761"></script>
+<script src="data/leagues.js?v=1786879761"></script>
+<script src="data/names-ja.js?v=1786879761"></script>
+<script src="data/brand.js?v=1786879761"></script>
+<script src="data/photos.js?v=1786879761"></script>
+<script src="data/teams.js?v=1786879761"></script>
+<script src="data/fixtures.js?v=1786879761"></script>
+<script src="assets/app.js?v=1786879761"></script>
+</body>
+</html>
