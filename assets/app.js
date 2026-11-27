@@ -445,7 +445,13 @@ function matchRow(fx) {
   an.className = 'tname a';
 
   const when = el('div', 'when');
-  when.append(el('div', 'd', fmtDateWd(date)), el('div', 't', `第${mw}節`));
+  const res = RESULTS[`${h}-${a}`];
+  if (res) {
+    when.classList.add('done');
+    when.append(el('div', 'score', `${res[0]} - ${res[1]}`), el('div', 't', `第${mw}節 · ${fmtDateWd(date)}`));
+  } else {
+    when.append(el('div', 'd', fmtDateWd(date)), el('div', 't', `第${mw}節`));
+  }
 
   center.append(hn, badgeEl(h, 45), when, badgeEl(a, 45), an);
   row.append(center);

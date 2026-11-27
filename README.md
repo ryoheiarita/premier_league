@@ -106,6 +106,7 @@ curl -s 'https://fantasy.premierleague.com/api/bootstrap-static/' | python3 -c "
 ## データについて
 
 - **日程**：premierleague.com が公開した 2026/27 の全380試合（2026年7月19日発表）。
+- **試合結果**：Fantasy Premier League 公開API の終了済み試合を `data/results.js` に保存し、日程の各行にスコアを表示。更新は `python3 scripts/update_results.py` → commit → push。
 - **スクワッド・国籍**：Wikipedia の各クラブ記事および 2026-27 シーズン記事（2026年8月中旬時点）。
 - **エンブレム／ブランドカラー**：premierleague.com のCDNと公式スタイルシートから取得。画像はCDNを直接参照しているため表示にはネット接続が必要（失敗時はクラブ略称のタイルにフォールバック）。
 - **選手写真**：全20クラブ 563名中 **493名**（88%）に対応。内訳は Premier League 公式CDN（`resources.premierleague.com`）の宣材写真が 353名、Wikimedia Commons の自由利用写真が 140名。Wikimedia 分は CC / パブリックドメインのみ採用し、撮影者とライセンスをプロフィール内に表示している。残り70名はクラブカラー地のイニシャル表示。公式CDNの写真の著作権は各権利者に帰属するため再配布は不可。

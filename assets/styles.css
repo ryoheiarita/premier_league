@@ -862,6 +862,8 @@ select.sel:focus { outline: none; }
 
 .match .when .d { color: #fff; }
 .match .when .t { color: var(--text-50); }
+.match .when .score { color: #fff; font-size: 24px; font-weight: 700; letter-spacing: 1px; }
+.match .when.done .t { font-size: 13px; }
 
 /* ---------- Matrix ---------- */
 
