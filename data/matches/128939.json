@@ -1,0 +1,688 @@
+{
+ "id": 128939,
+ "mw": 2,
+ "home": "LIV",
+ "away": "NFO",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+6'00",
+ "score": [
+  2,
+  2
+ ],
+ "ht": [
+  0,
+  1
+ ],
+ "kickoff": 1788003000000,
+ "ground": "Anfield",
+ "attendance": null,
+ "referee": "Samuel Barrott",
+ "lineups": {
+  "LIV": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     30,
+     5,
+     4,
+     6
+    ],
+    [
+     8,
+     10
+    ],
+    [
+     18,
+     7,
+     23
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 5,
+     "name": "Jérémy Jacquet",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 10,
+     "name": "Alexis Mac Allister",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 4,
+     "name": "Virgil van Dijk",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands",
+     "c": true
+    },
+    {
+     "no": 1,
+     "name": "Alisson Becker",
+     "pos": "G",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 9,
+     "name": "Alexander Isak",
+     "pos": "F",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 7,
+     "name": "Florian Wirtz",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 8,
+     "name": "Dominik Szoboszlai",
+     "pos": "M",
+     "iso": "HU",
+     "country": "Hungary"
+    },
+    {
+     "no": 6,
+     "name": "Milos Kerkez",
+     "pos": "D",
+     "iso": "HU",
+     "country": "Hungary"
+    },
+    {
+     "no": 23,
+     "name": "Víctor Muñoz",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 18,
+     "name": "Cody Gakpo",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 30,
+     "name": "Jeremie Frimpong",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    }
+   ],
+   "subs": [
+    {
+     "no": 33,
+     "name": "Ronald Araujo",
+     "pos": "D",
+     "iso": "UY",
+     "country": "Uruguay"
+    },
+    {
+     "no": 25,
+     "name": "Giorgi Mamardashvili",
+     "pos": "G",
+     "iso": "GE",
+     "country": "Georgia"
+    },
+    {
+     "no": 3,
+     "name": "Wataru Endo",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 73,
+     "name": "Rio Ngumoha",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 53,
+     "name": "James McConnell",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 38,
+     "name": "Ryan Gravenberch",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 67,
+     "name": "Lewis Koumas",
+     "pos": "F",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 42,
+     "name": "Trey Nyoni",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 21,
+     "name": "Kostas Tsimikas",
+     "pos": "D",
+     "iso": "GR",
+     "country": "Greece"
+    }
+   ]
+  },
+  "NFO": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     26
+    ],
+    [
+     23,
+     31,
+     5
+    ],
+    [
+     34,
+     21,
+     24,
+     3
+    ],
+    [
+     10,
+     14
+    ],
+    [
+     11
+    ]
+   ],
+   "xi": [
+    {
+     "no": 31,
+     "name": "Nikola Milenkovic",
+     "pos": "D",
+     "iso": "RS",
+     "country": "Serbia"
+    },
+    {
+     "no": 10,
+     "name": "Morgan Gibbs-White",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 23,
+     "name": "Jair Cunha",
+     "pos": "D",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 14,
+     "name": "Dan Ndoye",
+     "pos": "F",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 21,
+     "name": "Xaver Schlager",
+     "pos": "M",
+     "iso": "AT",
+     "country": "Austria"
+    },
+    {
+     "no": 3,
+     "name": "Neco Williams",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 34,
+     "name": "Ola Aina",
+     "pos": "M",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 24,
+     "name": "James McAtee",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 5,
+     "name": "Murillo",
+     "pos": "D",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 26,
+     "name": "Matz Sels",
+     "pos": "G",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 11,
+     "name": "Igor Jesus",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    }
+   ],
+   "subs": [
+    {
+     "no": 19,
+     "name": "Liam Delap",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 22,
+     "name": "Ryan Yates",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 44,
+     "name": "Zach Abbott",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "Callum Hudson-Odoi",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 12,
+     "name": "John Victor",
+     "pos": "G",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 8,
+     "name": "Nicolás Domínguez",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 2,
+     "name": "Ousmane Diomande",
+     "pos": "D",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 25,
+     "name": "Luca Netz",
+     "pos": "D",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 9,
+     "name": "Chris Wood",
+     "pos": "F",
+     "iso": "NZ",
+     "country": "New Zealand"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "LIV": {
+   "possession_percentage": 69.1,
+   "aerial_won": 12,
+   "touches": 862,
+   "total_pass": 631,
+   "duel_won": 51,
+   "fk_foul_lost": 13,
+   "duel_lost": 62,
+   "accurate_pass": 562,
+   "aerial_lost": 17,
+   "total_cross": 30,
+   "total_clearance": 23,
+   "touches_in_opp_box": 21,
+   "total_tackle": 21,
+   "interception": 11,
+   "total_offside": 3,
+   "total_scoring_att": 13,
+   "won_tackle": 9,
+   "blocked_scoring_att": 4,
+   "corner_taken": 3,
+   "ontarget_scoring_att": 4,
+   "accurate_cross": 5,
+   "saves": 1,
+   "total_yel_card": 4,
+   "big_chance_created": 1
+  },
+  "NFO": {
+   "possession_percentage": 30.9,
+   "touches": 508,
+   "total_pass": 288,
+   "aerial_lost": 12,
+   "accurate_pass": 193,
+   "duel_won": 62,
+   "duel_lost": 51,
+   "aerial_won": 17,
+   "touches_in_opp_box": 23,
+   "total_clearance": 34,
+   "total_tackle": 23,
+   "won_tackle": 13,
+   "total_cross": 7,
+   "accurate_cross": 2,
+   "total_scoring_att": 12,
+   "big_chance_missed": 3,
+   "blocked_scoring_att": 6,
+   "big_chance_created": 4,
+   "corner_taken": 5,
+   "fk_foul_lost": 10,
+   "ontarget_scoring_att": 3,
+   "interception": 6,
+   "saves": 2,
+   "total_yel_card": 2
+  }
+ },
+ "events": [
+  {
+   "min": "24",
+   "type": "G",
+   "kind": "G",
+   "team": "NFO",
+   "player": "Dan Ndoye",
+   "no": 14,
+   "other": "Morgan Gibbs-White",
+   "otherNo": 10,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "44",
+   "type": "B",
+   "kind": "Y",
+   "team": "NFO",
+   "player": "Igor Jesus",
+   "no": 11,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "50",
+   "type": "B",
+   "kind": "Y",
+   "team": "NFO",
+   "player": "Ola Aina",
+   "no": 34,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "54",
+   "type": "B",
+   "kind": "Y",
+   "team": "LIV",
+   "player": "Víctor Muñoz",
+   "no": 23,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "59",
+   "type": "B",
+   "kind": "Y",
+   "team": "LIV",
+   "player": "Florian Wirtz",
+   "no": 7,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "60",
+   "type": "G",
+   "kind": "G",
+   "team": "LIV",
+   "player": "Alexander Isak",
+   "no": 9,
+   "other": "Cody Gakpo",
+   "otherNo": 18,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "66",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Liam Delap",
+   "no": 19,
+   "other": "Dan Ndoye",
+   "otherNo": 14,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "69",
+   "type": "B",
+   "kind": "Y",
+   "team": "LIV",
+   "player": "Alisson Becker",
+   "no": 1,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "70",
+   "type": "P",
+   "kind": "P",
+   "team": "NFO",
+   "player": "Morgan Gibbs-White",
+   "no": 10,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "LIV",
+   "player": "Rio Ngumoha",
+   "no": 73,
+   "other": "Cody Gakpo",
+   "otherNo": 18,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "LIV",
+   "player": "Ryan Gravenberch",
+   "no": 38,
+   "other": "Jeremie Frimpong",
+   "otherNo": 30,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "LIV",
+   "player": "Kostas Tsimikas",
+   "no": 21,
+   "other": "Milos Kerkez",
+   "otherNo": 6,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "77",
+   "type": "S",
+   "kind": null,
+   "team": "LIV",
+   "player": "Ronald Araujo",
+   "no": 33,
+   "other": "Jérémy Jacquet",
+   "otherNo": 5,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "77",
+   "type": "S",
+   "kind": null,
+   "team": "LIV",
+   "player": "Trey Nyoni",
+   "no": 42,
+   "other": "Alexis Mac Allister",
+   "otherNo": 10,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "79",
+   "type": "B",
+   "kind": "Y",
+   "team": "LIV",
+   "player": "Ronald Araujo",
+   "no": 33,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "82",
+   "type": "G",
+   "kind": "G",
+   "team": "LIV",
+   "player": "Víctor Muñoz",
+   "no": 23,
+   "other": "Florian Wirtz",
+   "otherNo": 7,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "86",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Luca Netz",
+   "no": 25,
+   "other": "Ola Aina",
+   "otherNo": 34,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "90+2",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Nicolás Domínguez",
+   "no": 8,
+   "other": "Igor Jesus",
+   "otherNo": 11,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "90+2",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Callum Hudson-Odoi",
+   "no": 7,
+   "other": "James McAtee",
+   "otherNo": 24,
+   "score": [
+    2,
+    2
+   ]
+  }
+ ],
+ "updated": 1788068124863
+}

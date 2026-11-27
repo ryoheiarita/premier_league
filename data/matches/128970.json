@@ -1,0 +1,644 @@
+{
+ "id": 128970,
+ "mw": 5,
+ "home": "NEW",
+ "away": "HUL",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+7'00",
+ "score": [
+  2,
+  1
+ ],
+ "ht": [
+  2,
+  0
+ ],
+ "kickoff": 1789826400000,
+ "ground": "St. James' Park",
+ "attendance": 52647,
+ "referee": "Tony Harrington",
+ "lineups": {
+  "NEW": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     21
+    ],
+    [
+     67,
+     12,
+     4,
+     3
+    ],
+    [
+     14,
+     28
+    ],
+    [
+     23,
+     20,
+     11
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 21,
+     "name": "Lukás Hornícek",
+     "pos": "G",
+     "iso": "CZ",
+     "country": "Czech Republic"
+    },
+    {
+     "no": 20,
+     "name": "Matias Fernandez-Pardo",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 28,
+     "name": "Joe Willock",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Yoane Wissa",
+     "pos": "F",
+     "iso": "CD",
+     "country": "DR Congo"
+    },
+    {
+     "no": 14,
+     "name": "Sean Steur",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 67,
+     "name": "Lewis Miley",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 4,
+     "name": "Sven Botman",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 3,
+     "name": "Lewis Hall",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 11,
+     "name": "Harvey Barnes",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 23,
+     "name": "Jacob Murphy",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 12,
+     "name": "Malick Thiaw",
+     "pos": "D",
+     "iso": "DE",
+     "country": "Germany",
+     "c": true
+    }
+   ],
+   "subs": [
+    {
+     "no": 8,
+     "name": "Aladji Bamba",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 5,
+     "name": "Fabian Schär",
+     "pos": "D",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 77,
+     "name": "Michael Mills",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 48,
+     "name": "Miodrag Pivas",
+     "pos": "D",
+     "iso": "RS",
+     "country": "Serbia"
+    },
+    {
+     "no": 76,
+     "name": "Mason Miley",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 17,
+     "name": "Bazoumana Touré",
+     "pos": "F",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 44,
+     "name": "Kyran Thompson",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 49,
+     "name": "Vakhtang Salia",
+     "pos": "F",
+     "iso": "GE",
+     "country": "Georgia"
+    },
+    {
+     "no": 1,
+     "name": "Nick Pope",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "HUL": {
+   "formation": "5-4-1",
+   "rows": [
+    [
+     19
+    ],
+    [
+     2,
+     6,
+     15,
+     22,
+     3
+    ],
+    [
+     10,
+     25,
+     27,
+     7
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 7,
+     "name": "Sorba Thomas",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 3,
+     "name": "Ryan Giles",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 19,
+     "name": "Konstantinos Tzolakis",
+     "pos": "G",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 2,
+     "name": "Lewie Coyle",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 27,
+     "name": "Regan Slater",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Semi Ajayi",
+     "pos": "D",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 10,
+     "name": "Mohamed Belloumi",
+     "pos": "M",
+     "iso": "DZ",
+     "country": "Algeria"
+    },
+    {
+     "no": 15,
+     "name": "John Egan",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 25,
+     "name": "Matt Crooks",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Oliver McBurnie",
+     "pos": "F",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 22,
+     "name": "Lucas Herrington",
+     "pos": "D",
+     "iso": "AU",
+     "country": "Australia"
+    }
+   ],
+   "subs": [
+    {
+     "no": 14,
+     "name": "Jens Hjertø-Dahl",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 47,
+     "name": "Robinio Vaz",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 12,
+     "name": "Dillon Phillips",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 21,
+     "name": "Elliot Stroud",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 17,
+     "name": "Paddy McNair",
+     "pos": "D",
+     "iso": "GB-NIR",
+     "country": "Northern Ireland"
+    },
+    {
+     "no": 42,
+     "name": "Tim Iroegbunam",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 11,
+     "name": "Joe Gelhardt",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 29,
+     "name": "Lucas Gourna-Douath",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 50,
+     "name": "Mohamed-Ali Cho",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "NEW": {
+   "touches": 729,
+   "possession_percentage": 56.4,
+   "accurate_pass": 443,
+   "total_pass": 498,
+   "aerial_won": 11,
+   "duel_won": 42,
+   "touches_in_opp_box": 15,
+   "ontarget_scoring_att": 5,
+   "total_scoring_att": 11,
+   "blocked_scoring_att": 2,
+   "duel_lost": 49,
+   "total_clearance": 53,
+   "aerial_lost": 15,
+   "won_tackle": 11,
+   "total_tackle": 13,
+   "total_offside": 2,
+   "interception": 6,
+   "saves": 3,
+   "total_cross": 16,
+   "fk_foul_lost": 4,
+   "corner_taken": 4,
+   "accurate_cross": 3,
+   "big_chance_missed": 1,
+   "total_yel_card": 1
+  },
+  "HUL": {
+   "duel_lost": 44,
+   "touches": 564,
+   "aerial_lost": 13,
+   "total_clearance": 11,
+   "fk_foul_lost": 10,
+   "total_pass": 361,
+   "accurate_pass": 290,
+   "possession_percentage": 43.6,
+   "aerial_won": 15,
+   "duel_won": 48,
+   "total_tackle": 20,
+   "won_tackle": 12,
+   "touches_in_opp_box": 35,
+   "total_scoring_att": 20,
+   "interception": 5,
+   "total_cross": 32,
+   "big_chance_missed": 1,
+   "ontarget_scoring_att": 4,
+   "corner_taken": 6,
+   "accurate_cross": 6,
+   "blocked_scoring_att": 10,
+   "total_yel_card": 4,
+   "saves": 3,
+   "total_offside": 1
+  }
+ },
+ "events": [
+  {
+   "min": "03",
+   "type": "G",
+   "kind": "G",
+   "team": "NEW",
+   "player": "Joe Willock",
+   "no": 28,
+   "other": "Harvey Barnes",
+   "otherNo": 11,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "07",
+   "type": "G",
+   "kind": "G",
+   "team": "NEW",
+   "player": "Lewis Hall",
+   "no": 3,
+   "other": "Harvey Barnes",
+   "otherNo": 11,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "29",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Matt Crooks",
+   "no": 25,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "39",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Mohamed Belloumi",
+   "no": 10,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "45+2",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Konstantinos Tzolakis",
+   "no": 19,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "45+3",
+   "type": "B",
+   "kind": "Y",
+   "team": "NEW",
+   "player": "Jacob Murphy",
+   "no": 23,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Tim Iroegbunam",
+   "no": 42,
+   "other": "Matt Crooks",
+   "otherNo": 25,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "49",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Ryan Giles",
+   "no": 3,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Mohamed-Ali Cho",
+   "no": 50,
+   "other": "Sorba Thomas",
+   "otherNo": 7,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "66",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Fabian Schär",
+   "no": 5,
+   "other": "Sean Steur",
+   "otherNo": 14,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "67",
+   "type": "G",
+   "kind": "G",
+   "team": "HUL",
+   "player": "Mohamed-Ali Cho",
+   "no": 50,
+   "other": "Mohamed Belloumi",
+   "otherNo": 10,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "74",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Bazoumana Touré",
+   "no": 17,
+   "other": "Matias Fernandez-Pardo",
+   "otherNo": 20,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Lucas Gourna-Douath",
+   "no": 29,
+   "other": "Regan Slater",
+   "otherNo": 27,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Robinio Vaz",
+   "no": 47,
+   "other": "John Egan",
+   "otherNo": 15,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "83",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Joe Gelhardt",
+   "no": 11,
+   "other": "Mohamed Belloumi",
+   "otherNo": 10,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "87",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Aladji Bamba",
+   "no": 8,
+   "other": "Joe Willock",
+   "otherNo": 28,
+   "score": [
+    2,
+    1
+   ]
+  }
+ ],
+ "updated": 1789833524716
+}

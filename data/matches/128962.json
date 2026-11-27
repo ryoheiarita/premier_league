@@ -1,0 +1,577 @@
+{
+ "id": 128962,
+ "mw": 4,
+ "home": "TOT",
+ "away": "EVE",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+3'00",
+ "score": [
+  0,
+  0
+ ],
+ "ht": [
+  0,
+  0
+ ],
+ "kickoff": 1789230600000,
+ "ground": "Tottenham Hotspur Stadium",
+ "attendance": 60477,
+ "referee": "Darren England",
+ "lineups": {
+  "TOT": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     31
+    ],
+    [
+     14,
+     6,
+     37,
+     3
+    ],
+    [
+     30,
+     16
+    ],
+    [
+     17,
+     18,
+     22
+    ],
+    [
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 31,
+     "name": "Antonín Kinsky",
+     "pos": "G",
+     "iso": "CZ",
+     "country": "Czech Republic"
+    },
+    {
+     "no": 6,
+     "name": "Jan Paul van Hecke",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 19,
+     "name": "Dominic Solanke",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 22,
+     "name": "Omar Marmoush",
+     "pos": "M",
+     "iso": "EG",
+     "country": "Egypt"
+    },
+    {
+     "no": 37,
+     "name": "Micky van de Ven",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands",
+     "c": true
+    },
+    {
+     "no": 16,
+     "name": "Sandro Tonali",
+     "pos": "M",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 18,
+     "name": "Mateus Fernandes",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 3,
+     "name": "Andy Robertson",
+     "pos": "D",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 14,
+     "name": "Archie Gray",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 17,
+     "name": "Sávio",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 30,
+     "name": "Rodrigo Bentancur",
+     "pos": "M",
+     "iso": "UY",
+     "country": "Uruguay"
+    }
+   ],
+   "subs": [
+    {
+     "no": 8,
+     "name": "Conor Gallagher",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 20,
+     "name": "Mohammed Kudus",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 15,
+     "name": "Lucas Bergvall",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 4,
+     "name": "Tosin Adarabioyo",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 5,
+     "name": "Marcos Senesi",
+     "pos": "D",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 11,
+     "name": "Mathys Tel",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 39,
+     "name": "Martin Dúbravka",
+     "pos": "G",
+     "iso": "SK",
+     "country": "Slovakia"
+    },
+    {
+     "no": 33,
+     "name": "Ben Davies",
+     "pos": "D",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 10,
+     "name": "James Maddison",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "EVE": {
+   "formation": "4-1-4-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     2,
+     6,
+     4,
+     16
+    ],
+    [
+     37
+    ],
+    [
+     22,
+     45,
+     8,
+     19
+    ],
+    [
+     11
+    ]
+   ],
+   "xi": [
+    {
+     "no": 2,
+     "name": "Ainsley Maitland-Niles",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "Jordan Pickford",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "James Tarkowski",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 19,
+     "name": "Tyrique George",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 22,
+     "name": "Brennan Johnson",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 37,
+     "name": "James Garner",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 11,
+     "name": "Thierno Barry",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 16,
+     "name": "Vitalii Mykolenko",
+     "pos": "D",
+     "iso": "UA",
+     "country": "Ukraine"
+    },
+    {
+     "no": 4,
+     "name": "Jarrad Branthwaite",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Kiernan Dewsbury-Hall",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 45,
+     "name": "Harrison Armstrong",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 20,
+     "name": "Tyler Dibling",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Jack Grealish",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 12,
+     "name": "Mark Travers",
+     "pos": "G",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 24,
+     "name": "Charly Alcaraz",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 58,
+     "name": "Braiden Graham",
+     "pos": "F",
+     "iso": "GB-NIR",
+     "country": "Northern Ireland"
+    },
+    {
+     "no": 31,
+     "name": "Tom King",
+     "pos": "G",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 5,
+     "name": "Michael Keane",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 30,
+     "name": "Hayden Hackney",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 15,
+     "name": "Jake O'Brien",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "EVE": {
+   "won_tackle": 18,
+   "total_tackle": 24,
+   "total_clearance": 19,
+   "possession_percentage": 37.4,
+   "fk_foul_lost": 7,
+   "aerial_lost": 9,
+   "duel_lost": 36,
+   "duel_won": 52,
+   "total_pass": 371,
+   "touches": 542,
+   "accurate_pass": 310,
+   "total_cross": 16,
+   "total_scoring_att": 11,
+   "corner_taken": 5,
+   "aerial_won": 9,
+   "touches_in_opp_box": 14,
+   "blocked_scoring_att": 5,
+   "interception": 7,
+   "ontarget_scoring_att": 3,
+   "saves": 2,
+   "accurate_cross": 3,
+   "big_chance_missed": 3,
+   "big_chance_created": 2,
+   "total_yel_card": 2,
+   "total_offside": 1
+  },
+  "TOT": {
+   "touches": 818,
+   "duel_won": 36,
+   "total_clearance": 24,
+   "touches_in_opp_box": 37,
+   "total_tackle": 10,
+   "possession_percentage": 62.6,
+   "total_pass": 632,
+   "accurate_pass": 590,
+   "aerial_won": 9,
+   "total_cross": 23,
+   "duel_lost": 52,
+   "total_scoring_att": 14,
+   "blocked_scoring_att": 8,
+   "big_chance_missed": 1,
+   "big_chance_created": 1,
+   "accurate_cross": 5,
+   "won_tackle": 7,
+   "interception": 7,
+   "fk_foul_lost": 14,
+   "aerial_lost": 9,
+   "corner_taken": 5,
+   "total_offside": 2,
+   "saves": 3,
+   "ontarget_scoring_att": 2
+  }
+ },
+ "events": [
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Lucas Bergvall",
+   "no": 15,
+   "other": "Rodrigo Bentancur",
+   "otherNo": 30,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Mathys Tel",
+   "no": 11,
+   "other": "Dominic Solanke",
+   "otherNo": 19,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Mohammed Kudus",
+   "no": 20,
+   "other": "Mateus Fernandes",
+   "otherNo": 18,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "65",
+   "type": "S",
+   "kind": null,
+   "team": "EVE",
+   "player": "Jack Grealish",
+   "no": 10,
+   "other": "Tyrique George",
+   "otherNo": 19,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "68",
+   "type": "B",
+   "kind": "Y",
+   "team": "EVE",
+   "player": "Kiernan Dewsbury-Hall",
+   "no": 8,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "75",
+   "type": "S",
+   "kind": null,
+   "team": "EVE",
+   "player": "Hayden Hackney",
+   "no": 30,
+   "other": "Brennan Johnson",
+   "otherNo": 22,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "75",
+   "type": "S",
+   "kind": null,
+   "team": "EVE",
+   "player": "Jake O'Brien",
+   "no": 15,
+   "other": "Ainsley Maitland-Niles",
+   "otherNo": 2,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "77",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "James Maddison",
+   "no": 10,
+   "other": "Omar Marmoush",
+   "otherNo": 22,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "84",
+   "type": "B",
+   "kind": "Y",
+   "team": "EVE",
+   "player": "James Garner",
+   "no": 37,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "85",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Tosin Adarabioyo",
+   "no": 4,
+   "other": "Archie Gray",
+   "otherNo": 14,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "87",
+   "type": "B",
+   "kind": "Y",
+   "team": "TOT",
+   "player": null,
+   "no": null,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  }
+ ],
+ "updated": 1789237316285
+}

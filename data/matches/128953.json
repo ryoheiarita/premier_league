@@ -1,0 +1,689 @@
+{
+ "id": 128953,
+ "mw": 4,
+ "home": "AVL",
+ "away": "NFO",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+7'00",
+ "score": [
+  1,
+  2
+ ],
+ "ht": [
+  0,
+  0
+ ],
+ "kickoff": 1789221600000,
+ "ground": "Villa Park",
+ "attendance": 36714,
+ "referee": "Andy Madley",
+ "lineups": {
+  "AVL": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     29,
+     3,
+     14,
+     22
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     7,
+     10,
+     53
+    ],
+    [
+     11
+    ]
+   ],
+   "xi": [
+    {
+     "no": 1,
+     "name": "Zion Suzuki",
+     "pos": "G",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 10,
+     "name": "Emiliano Buendía",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 3,
+     "name": "Victor Lindelöf",
+     "pos": "D",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 53,
+     "name": "George Hemmings",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 11,
+     "name": "Nicolas Jackson",
+     "pos": "F",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 8,
+     "name": "Boubacar Kamara",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 22,
+     "name": "Ian Maatsen",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 7,
+     "name": "John McGinn",
+     "pos": "M",
+     "iso": "GB-SCT",
+     "country": "Scotland",
+     "c": true
+    },
+    {
+     "no": 29,
+     "name": "Aaron Wan-Bissaka",
+     "pos": "D",
+     "iso": "CD",
+     "country": "DR Congo"
+    },
+    {
+     "no": 14,
+     "name": "Pau Torres",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 6,
+     "name": "Ross Barkley",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 17,
+     "name": "Alejandro Garnacho",
+     "pos": "F",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 44,
+     "name": "Johan Manzambi",
+     "pos": "M",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 13,
+     "name": "Matteo Ruggeri",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 47,
+     "name": "Alysson",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 40,
+     "name": "Marco Bizot",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 18,
+     "name": "Tammy Abraham",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 5,
+     "name": "Tyrone Mings",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 19,
+     "name": "Ibrahim Mbaye",
+     "pos": "F",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 26,
+     "name": "Lamare Bogarde",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    }
+   ]
+  },
+  "NFO": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     26
+    ],
+    [
+     34,
+     2,
+     5
+    ],
+    [
+     27,
+     24,
+     21,
+     3
+    ],
+    [
+     14,
+     10
+    ],
+    [
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 10,
+     "name": "Morgan Gibbs-White",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 27,
+     "name": "Daniel Muñoz",
+     "pos": "M",
+     "iso": "CO",
+     "country": "Colombia"
+    },
+    {
+     "no": 5,
+     "name": "Murillo",
+     "pos": "D",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 14,
+     "name": "Dan Ndoye",
+     "pos": "F",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 19,
+     "name": "Liam Delap",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 26,
+     "name": "Matz Sels",
+     "pos": "G",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 34,
+     "name": "Ola Aina",
+     "pos": "D",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 2,
+     "name": "Ousmane Diomande",
+     "pos": "D",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 3,
+     "name": "Neco Williams",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 24,
+     "name": "James McAtee",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 21,
+     "name": "Xaver Schlager",
+     "pos": "M",
+     "iso": "AT",
+     "country": "Austria"
+    }
+   ],
+   "subs": [
+    {
+     "no": 12,
+     "name": "John Victor",
+     "pos": "G",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 15,
+     "name": "Arnaud Kalimuendo",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 8,
+     "name": "Nicolás Domínguez",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 11,
+     "name": "Igor Jesus",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 9,
+     "name": "Chris Wood",
+     "pos": "F",
+     "iso": "NZ",
+     "country": "New Zealand"
+    },
+    {
+     "no": 25,
+     "name": "Luca Netz",
+     "pos": "D",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 22,
+     "name": "Ryan Yates",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "Callum Hudson-Odoi",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Ibrahim Sangaré",
+     "pos": "M",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "AVL": {
+   "possession_percentage": 52.6,
+   "duel_lost": 48,
+   "total_clearance": 11,
+   "aerial_lost": 12,
+   "accurate_pass": 331,
+   "touches": 571,
+   "total_pass": 398,
+   "duel_won": 44,
+   "touches_in_opp_box": 16,
+   "total_cross": 14,
+   "corner_taken": 6,
+   "accurate_cross": 2,
+   "ontarget_scoring_att": 5,
+   "total_scoring_att": 6,
+   "blocked_scoring_att": 1,
+   "big_chance_missed": 1,
+   "fk_foul_lost": 10,
+   "aerial_won": 6,
+   "saves": 5,
+   "total_tackle": 17,
+   "won_tackle": 7,
+   "interception": 6,
+   "total_yel_card": 1,
+   "big_chance_created": 1
+  },
+  "NFO": {
+   "total_pass": 355,
+   "touches": 558,
+   "possession_percentage": 47.4,
+   "accurate_pass": 307,
+   "interception": 7,
+   "aerial_won": 12,
+   "duel_won": 48,
+   "duel_lost": 45,
+   "fk_foul_lost": 16,
+   "total_clearance": 34,
+   "total_tackle": 23,
+   "saves": 5,
+   "won_tackle": 15,
+   "aerial_lost": 7,
+   "ontarget_scoring_att": 7,
+   "total_scoring_att": 21,
+   "total_cross": 15,
+   "accurate_cross": 9,
+   "touches_in_opp_box": 32,
+   "total_offside": 4,
+   "total_yel_card": 5,
+   "big_chance_created": 4,
+   "big_chance_missed": 3,
+   "blocked_scoring_att": 3,
+   "corner_taken": 1
+  }
+ },
+ "events": [
+  {
+   "min": "25",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Tyrone Mings",
+   "no": 5,
+   "other": "Pau Torres",
+   "otherNo": 14,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "43",
+   "type": "B",
+   "kind": "Y",
+   "team": "NFO",
+   "player": "Dan Ndoye",
+   "no": 14,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "B",
+   "kind": "Y",
+   "team": "AVL",
+   "player": "Nicolas Jackson",
+   "no": 11,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45+3",
+   "type": "B",
+   "kind": "Y",
+   "team": "NFO",
+   "player": "Murillo",
+   "no": 5,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Tammy Abraham",
+   "no": 18,
+   "other": "Nicolas Jackson",
+   "otherNo": 11,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Alysson",
+   "no": 47,
+   "other": "George Hemmings",
+   "otherNo": 53,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "46",
+   "type": "G",
+   "kind": "G",
+   "team": "NFO",
+   "player": "Liam Delap",
+   "no": 19,
+   "other": "Murillo",
+   "otherNo": 5,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "56",
+   "type": "B",
+   "kind": "Y",
+   "team": "NFO",
+   "player": "Xaver Schlager",
+   "no": 21,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Johan Manzambi",
+   "no": 44,
+   "other": "Ross Barkley",
+   "otherNo": 6,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Ibrahim Mbaye",
+   "no": 19,
+   "other": "Emiliano Buendía",
+   "otherNo": 10,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "74",
+   "type": "G",
+   "kind": "G",
+   "team": "AVL",
+   "player": "Alysson",
+   "no": 47,
+   "other": "John McGinn",
+   "otherNo": 7,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "75",
+   "type": "B",
+   "kind": "Y",
+   "team": "NFO",
+   "player": "Liam Delap",
+   "no": 19,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "75",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Igor Jesus",
+   "no": 11,
+   "other": "Dan Ndoye",
+   "otherNo": 14,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "80",
+   "type": "B",
+   "kind": "Y",
+   "team": "NFO",
+   "player": "James McAtee",
+   "no": 24,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Ibrahim Sangaré",
+   "no": 6,
+   "other": "James McAtee",
+   "otherNo": 24,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "83",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": null,
+   "no": null,
+   "other": "Ian Maatsen",
+   "otherNo": 22,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "88",
+   "type": "G",
+   "kind": "G",
+   "team": "NFO",
+   "player": "Igor Jesus",
+   "no": 11,
+   "other": "Morgan Gibbs-White",
+   "otherNo": 10,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "90+1",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Chris Wood",
+   "no": 9,
+   "other": "Liam Delap",
+   "otherNo": 19,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "90+5",
+   "type": "B",
+   "kind": "Y",
+   "team": "AVL",
+   "player": "Tyrone Mings",
+   "no": 5,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    2
+   ]
+  }
+ ],
+ "updated": 1789228771201
+}

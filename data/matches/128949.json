@@ -1,0 +1,616 @@
+{
+ "id": 128949,
+ "mw": 3,
+ "home": "IPS",
+ "away": "LIV",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+6'00",
+ "score": [
+  0,
+  2
+ ],
+ "ht": [
+  0,
+  2
+ ],
+ "kickoff": 1788548400000,
+ "ground": "Portman Road",
+ "attendance": 30019,
+ "referee": "Darren England",
+ "lineups": {
+  "IPS": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     37
+    ],
+    [
+     26,
+     6,
+     24,
+     3
+    ],
+    [
+     23,
+     25
+    ],
+    [
+     7,
+     10,
+     38
+    ],
+    [
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 7,
+     "name": "Abdul Fatawu",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 23,
+     "name": "Sasa Lukic",
+     "pos": "M",
+     "iso": "RS",
+     "country": "Serbia"
+    },
+    {
+     "no": 25,
+     "name": "Exequiel Palacios",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 24,
+     "name": "Jacob Greaves",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 26,
+     "name": "Dara O'Shea",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland",
+     "c": true
+    },
+    {
+     "no": 3,
+     "name": "Leif Davis",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Issa Diop",
+     "pos": "D",
+     "iso": "MA",
+     "country": "Morocco"
+    },
+    {
+     "no": 38,
+     "name": "Daizen Maeda",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 37,
+     "name": "Kjell Scherpen",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 10,
+     "name": "Julio Enciso",
+     "pos": "M",
+     "iso": "PY",
+     "country": "Paraguay"
+    },
+    {
+     "no": 19,
+     "name": "Emersonn",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    }
+   ],
+   "subs": [
+    {
+     "no": 12,
+     "name": "Florentino",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 20,
+     "name": "Kasey McAteer",
+     "pos": "M",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 32,
+     "name": "Marcelino Núñez",
+     "pos": "M",
+     "iso": "CL",
+     "country": "Chile"
+    },
+    {
+     "no": 9,
+     "name": "Zian Flemming",
+     "pos": "F",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 28,
+     "name": "Christian Walton",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 42,
+     "name": "Abdoul Ouattara",
+     "pos": "D",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 47,
+     "name": "Jack Clarke",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 4,
+     "name": "Cédric Kipré",
+     "pos": "D",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 2,
+     "name": "Darnell Furlong",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "LIV": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     33,
+     5,
+     4,
+     6
+    ],
+    [
+     8,
+     10
+    ],
+    [
+     23,
+     7,
+     18
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 6,
+     "name": "Milos Kerkez",
+     "pos": "D",
+     "iso": "HU",
+     "country": "Hungary"
+    },
+    {
+     "no": 23,
+     "name": "Víctor Muñoz",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 7,
+     "name": "Florian Wirtz",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 8,
+     "name": "Dominik Szoboszlai",
+     "pos": "M",
+     "iso": "HU",
+     "country": "Hungary"
+    },
+    {
+     "no": 33,
+     "name": "Ronald Araujo",
+     "pos": "D",
+     "iso": "UY",
+     "country": "Uruguay"
+    },
+    {
+     "no": 9,
+     "name": "Alexander Isak",
+     "pos": "F",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 1,
+     "name": "Alisson Becker",
+     "pos": "G",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 4,
+     "name": "Virgil van Dijk",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands",
+     "c": true
+    },
+    {
+     "no": 5,
+     "name": "Jérémy Jacquet",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 10,
+     "name": "Alexis Mac Allister",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 18,
+     "name": "Cody Gakpo",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    }
+   ],
+   "subs": [
+    {
+     "no": 42,
+     "name": "Trey Nyoni",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 73,
+     "name": "Rio Ngumoha",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 21,
+     "name": "Kostas Tsimikas",
+     "pos": "D",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 29,
+     "name": "Bradley Barcola",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 38,
+     "name": "Ryan Gravenberch",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 3,
+     "name": "Wataru Endo",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 30,
+     "name": "Jeremie Frimpong",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 25,
+     "name": "Giorgi Mamardashvili",
+     "pos": "G",
+     "iso": "GE",
+     "country": "Georgia"
+    },
+    {
+     "no": 67,
+     "name": "Lewis Koumas",
+     "pos": "F",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "IPS": {
+   "total_tackle": 18,
+   "duel_won": 40,
+   "won_tackle": 10,
+   "total_clearance": 28,
+   "total_pass": 428,
+   "duel_lost": 49,
+   "touches": 612,
+   "possession_percentage": 44.8,
+   "accurate_pass": 357,
+   "aerial_lost": 15,
+   "total_cross": 15,
+   "aerial_won": 7,
+   "total_scoring_att": 14,
+   "total_offside": 5,
+   "blocked_scoring_att": 4,
+   "saves": 5,
+   "ontarget_scoring_att": 5,
+   "accurate_cross": 4,
+   "interception": 9,
+   "touches_in_opp_box": 16,
+   "corner_taken": 4,
+   "fk_foul_lost": 6,
+   "total_yel_card": 1
+  },
+  "LIV": {
+   "possession_percentage": 55.2,
+   "total_pass": 531,
+   "duel_won": 49,
+   "touches": 731,
+   "duel_lost": 40,
+   "accurate_pass": 471,
+   "corner_taken": 3,
+   "total_cross": 11,
+   "aerial_won": 15,
+   "accurate_cross": 3,
+   "touches_in_opp_box": 20,
+   "total_clearance": 26,
+   "fk_foul_lost": 13,
+   "aerial_lost": 7,
+   "ontarget_scoring_att": 7,
+   "total_scoring_att": 10,
+   "interception": 5,
+   "total_yel_card": 3,
+   "won_tackle": 11,
+   "total_tackle": 15,
+   "saves": 5,
+   "total_offside": 4,
+   "blocked_scoring_att": 2
+  }
+ },
+ "events": [
+  {
+   "min": "06",
+   "type": "G",
+   "kind": "G",
+   "team": "LIV",
+   "player": "Alexander Isak",
+   "no": 9,
+   "other": "Cody Gakpo",
+   "otherNo": 18,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "09",
+   "type": "G",
+   "kind": "G",
+   "team": "LIV",
+   "player": "Alexander Isak",
+   "no": 9,
+   "other": "Cody Gakpo",
+   "otherNo": 18,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "10",
+   "type": "B",
+   "kind": "Y",
+   "team": "LIV",
+   "player": "Alexis Mac Allister",
+   "no": 10,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "41",
+   "type": "B",
+   "kind": "Y",
+   "team": "IPS",
+   "player": "Julio Enciso",
+   "no": 10,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "52",
+   "type": "B",
+   "kind": "Y",
+   "team": "LIV",
+   "player": "Jérémy Jacquet",
+   "no": 5,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "57",
+   "type": "B",
+   "kind": "Y",
+   "team": "LIV",
+   "player": "Milos Kerkez",
+   "no": 6,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "64",
+   "type": "S",
+   "kind": null,
+   "team": "LIV",
+   "player": "Ryan Gravenberch",
+   "no": 38,
+   "other": "Alexander Isak",
+   "otherNo": 9,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "64",
+   "type": "S",
+   "kind": null,
+   "team": "LIV",
+   "player": "Bradley Barcola",
+   "no": 29,
+   "other": "Víctor Muñoz",
+   "otherNo": 23,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "66",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Jack Clarke",
+   "no": 47,
+   "other": "Daizen Maeda",
+   "otherNo": 38,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "66",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Zian Flemming",
+   "no": 9,
+   "other": "Emersonn",
+   "otherNo": 19,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Abdoul Ouattara",
+   "no": 42,
+   "other": "Exequiel Palacios",
+   "otherNo": 25,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "79",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Kasey McAteer",
+   "no": 20,
+   "other": "Abdul Fatawu",
+   "otherNo": 7,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "84",
+   "type": "S",
+   "kind": null,
+   "team": "LIV",
+   "player": "Trey Nyoni",
+   "no": 42,
+   "other": "Alexis Mac Allister",
+   "otherNo": 10,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "90+1",
+   "type": "S",
+   "kind": null,
+   "team": "LIV",
+   "player": "Lewis Koumas",
+   "no": 67,
+   "other": "Florian Wirtz",
+   "otherNo": 7,
+   "score": [
+    0,
+    2
+   ]
+  }
+ ],
+ "updated": 1789003481919
+}

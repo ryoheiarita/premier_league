@@ -1,0 +1,589 @@
+{
+ "id": 128968,
+ "mw": 5,
+ "home": "LEE",
+ "away": "CRY",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+4'00",
+ "score": [
+  0,
+  0
+ ],
+ "ht": [
+  0,
+  0
+ ],
+ "kickoff": 1789909200000,
+ "ground": "Elland Road",
+ "attendance": 36462,
+ "referee": "Adam Herczeg",
+ "lineups": {
+  "LEE": {
+   "formation": "3-5-2",
+   "rows": [
+    [
+     1
+    ],
+    [
+     24,
+     30,
+     5
+    ],
+    [
+     2,
+     18,
+     4,
+     22,
+     3
+    ],
+    [
+     9,
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 22,
+     "name": "Ao Tanaka",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 9,
+     "name": "Dominic Calvert-Lewin",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 4,
+     "name": "Ethan Ampadu",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales",
+     "c": true
+    },
+    {
+     "no": 5,
+     "name": "Tarik Muharemovic",
+     "pos": "D",
+     "iso": "BA",
+     "country": "Bosnia & Herzegovina"
+    },
+    {
+     "no": 30,
+     "name": "Nico Elvedi",
+     "pos": "D",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 2,
+     "name": "Jayden Bogle",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 3,
+     "name": "Gabriel Gudmundsson",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 19,
+     "name": "Noah Okafor",
+     "pos": "F",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 24,
+     "name": "James Justin",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "James Trafford",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 18,
+     "name": "Anton Stach",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    }
+   ],
+   "subs": [
+    {
+     "no": 44,
+     "name": "Ilia Gruev",
+     "pos": "M",
+     "iso": "BG",
+     "country": "Bulgaria"
+    },
+    {
+     "no": 11,
+     "name": "Brenden Aaronson",
+     "pos": "M",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 14,
+     "name": "Lukas Nmecha",
+     "pos": "F",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 15,
+     "name": "Jaka Bijol",
+     "pos": "D",
+     "iso": "SI",
+     "country": "Slovenia"
+    },
+    {
+     "no": 7,
+     "name": "Daniel James",
+     "pos": "F",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 16,
+     "name": "Michael Zetterer",
+     "pos": "G",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 8,
+     "name": "Sean Longstaff",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 23,
+     "name": "Jean-Mattéo Bahoya",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 26,
+     "name": "Melvin Bard",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    }
+   ]
+  },
+  "CRY": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     44
+    ],
+    [
+     26,
+     17,
+     6
+    ],
+    [
+     25,
+     23,
+     20,
+     3
+    ],
+    [
+     18,
+     10
+    ],
+    [
+     22
+    ]
+   ],
+   "xi": [
+    {
+     "no": 20,
+     "name": "Adam Wharton",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 3,
+     "name": "Tyrick Mitchell",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Yéremy Pino",
+     "pos": "F",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 22,
+     "name": "Jørgen Strand Larsen",
+     "pos": "F",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 6,
+     "name": "Jaydee Canvot",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 26,
+     "name": "Chris Richards",
+     "pos": "D",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 17,
+     "name": "Takehiro Tomiyasu",
+     "pos": "D",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 18,
+     "name": "Daichi Kamada",
+     "pos": "F",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 25,
+     "name": "Anan Khalaili",
+     "pos": "M",
+     "iso": "IL",
+     "country": "Israel"
+    },
+    {
+     "no": 44,
+     "name": "Walter Benítez",
+     "pos": "G",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 23,
+     "name": "Quinten Timber",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    }
+   ],
+   "subs": [
+    {
+     "no": 33,
+     "name": "Ben Chilwell",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 11,
+     "name": "Dwight McNeil",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 24,
+     "name": "Darío Osorio",
+     "pos": "M",
+     "iso": "CL",
+     "country": "Chile"
+    },
+    {
+     "no": 28,
+     "name": "Cheick Doucouré",
+     "pos": "M",
+     "iso": "ML",
+     "country": "Mali"
+    },
+    {
+     "no": 30,
+     "name": "Óscar Mingueza",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 8,
+     "name": "Jefferson Lerma",
+     "pos": "M",
+     "iso": "CO",
+     "country": "Colombia"
+    },
+    {
+     "no": 31,
+     "name": "Remi Matthews",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "Ismaïla Sarr",
+     "pos": "F",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 9,
+     "name": "Eddie Nketiah",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "CRY": {
+   "total_pass": 416,
+   "duel_lost": 55,
+   "possession_percentage": 49.4,
+   "accurate_pass": 337,
+   "aerial_lost": 20,
+   "touches": 604,
+   "fk_foul_lost": 12,
+   "total_clearance": 32,
+   "total_tackle": 18,
+   "duel_won": 44,
+   "total_scoring_att": 12,
+   "aerial_won": 13,
+   "total_cross": 10,
+   "touches_in_opp_box": 17,
+   "interception": 7,
+   "ontarget_scoring_att": 4,
+   "won_tackle": 11,
+   "corner_taken": 3,
+   "blocked_scoring_att": 3,
+   "accurate_cross": 1,
+   "saves": 2,
+   "total_offside": 2,
+   "big_chance_missed": 2,
+   "total_yel_card": 3
+  },
+  "LEE": {
+   "total_pass": 416,
+   "aerial_won": 20,
+   "possession_percentage": 50.6,
+   "duel_won": 55,
+   "accurate_pass": 337,
+   "touches": 614,
+   "total_cross": 17,
+   "interception": 17,
+   "total_scoring_att": 13,
+   "blocked_scoring_att": 6,
+   "duel_lost": 44,
+   "touches_in_opp_box": 16,
+   "aerial_lost": 13,
+   "total_tackle": 16,
+   "won_tackle": 8,
+   "corner_taken": 4,
+   "accurate_cross": 4,
+   "fk_foul_lost": 10,
+   "total_clearance": 18,
+   "total_offside": 2,
+   "saves": 5,
+   "total_yel_card": 2,
+   "ontarget_scoring_att": 2,
+   "big_chance_missed": 1,
+   "big_chance_created": 1
+  }
+ },
+ "events": [
+  {
+   "min": "38",
+   "type": "B",
+   "kind": "Y",
+   "team": "LEE",
+   "player": "Jayden Bogle",
+   "no": 2,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Jefferson Lerma",
+   "no": 8,
+   "other": "Takehiro Tomiyasu",
+   "otherNo": 17,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "62",
+   "type": "B",
+   "kind": "Y",
+   "team": "LEE",
+   "player": "Ao Tanaka",
+   "no": 22,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "64",
+   "type": "B",
+   "kind": "Y",
+   "team": "CRY",
+   "player": "Adam Wharton",
+   "no": 20,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "67",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Brenden Aaronson",
+   "no": 11,
+   "other": "Ao Tanaka",
+   "otherNo": 22,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "67",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Daniel James",
+   "no": 7,
+   "other": "Jayden Bogle",
+   "otherNo": 2,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "76",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Lukas Nmecha",
+   "no": 14,
+   "other": "Noah Okafor",
+   "otherNo": 19,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "81",
+   "type": "B",
+   "kind": "Y",
+   "team": "CRY",
+   "player": "Yéremy Pino",
+   "no": 10,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Ismaïla Sarr",
+   "no": 7,
+   "other": "Yéremy Pino",
+   "otherNo": 10,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Eddie Nketiah",
+   "no": 9,
+   "other": "Jørgen Strand Larsen",
+   "otherNo": 22,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "90+2",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Jean-Mattéo Bahoya",
+   "no": 23,
+   "other": "Gabriel Gudmundsson",
+   "otherNo": 3,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "90+3",
+   "type": "B",
+   "kind": "Y",
+   "team": "CRY",
+   "player": "Jefferson Lerma",
+   "no": 8,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  }
+ ],
+ "updated": 1789917106806
+}

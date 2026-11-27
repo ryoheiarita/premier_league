@@ -1,0 +1,645 @@
+{
+ "id": 128938,
+ "mw": 2,
+ "home": "LEE",
+ "away": "BRE",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+4'00",
+ "score": [
+  1,
+  1
+ ],
+ "ht": [
+  0,
+  1
+ ],
+ "kickoff": 1788094800000,
+ "ground": "Elland Road",
+ "attendance": 35974,
+ "referee": "Tony Harrington",
+ "lineups": {
+  "LEE": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     6,
+     15,
+     5
+    ],
+    [
+     2,
+     4,
+     18,
+     24
+    ],
+    [
+     11,
+     19
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 2,
+     "name": "Jayden Bogle",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 5,
+     "name": "Tarik Muharemovic",
+     "pos": "D",
+     "iso": "BA",
+     "country": "Bosnia & Herzegovina"
+    },
+    {
+     "no": 24,
+     "name": "James Justin",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 19,
+     "name": "Noah Okafor",
+     "pos": "F",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 1,
+     "name": "James Trafford",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 4,
+     "name": "Ethan Ampadu",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales",
+     "c": true
+    },
+    {
+     "no": 15,
+     "name": "Jaka Bijol",
+     "pos": "D",
+     "iso": "SI",
+     "country": "Slovenia"
+    },
+    {
+     "no": 11,
+     "name": "Brenden Aaronson",
+     "pos": "F",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 6,
+     "name": "Joe Rodon",
+     "pos": "D",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 9,
+     "name": "Dominic Calvert-Lewin",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 18,
+     "name": "Anton Stach",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    }
+   ],
+   "subs": [
+    {
+     "no": 3,
+     "name": "Gabriel Gudmundsson",
+     "pos": "D",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 29,
+     "name": "Wilfried Gnonto",
+     "pos": "F",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 14,
+     "name": "Lukas Nmecha",
+     "pos": "F",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 30,
+     "name": "Nico Elvedi",
+     "pos": "D",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 10,
+     "name": "Harry Wilson",
+     "pos": "F",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 21,
+     "name": "Alex Cairns",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "Daniel James",
+     "pos": "F",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 8,
+     "name": "Sean Longstaff",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 22,
+     "name": "Ao Tanaka",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    }
+   ]
+  },
+  "BRE": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     33,
+     20,
+     22,
+     23
+    ],
+    [
+     18,
+     27
+    ],
+    [
+     19,
+     24,
+     7
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 19,
+     "name": "Jaidon Anthony",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 18,
+     "name": "Mamadou Sangaré",
+     "pos": "M",
+     "iso": "ML",
+     "country": "Mali"
+    },
+    {
+     "no": 7,
+     "name": "Kevin Schade",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 24,
+     "name": "Mikkel Damsgaard",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 22,
+     "name": "Nathan Collins",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland",
+     "c": true
+    },
+    {
+     "no": 27,
+     "name": "Vitaly Janelt",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 33,
+     "name": "Michael Kayode",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 23,
+     "name": "Keane Lewis-Potter",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 20,
+     "name": "Kristoffer Ajer",
+     "pos": "D",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 1,
+     "name": "Caoimhín Kelleher",
+     "pos": "G",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 9,
+     "name": "Igor Thiago",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    }
+   ],
+   "subs": [
+    {
+     "no": 2,
+     "name": "Aaron Hickey",
+     "pos": "D",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 13,
+     "name": "Callum Wilson",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 44,
+     "name": "Jannik Schuster",
+     "pos": "D",
+     "iso": "AT",
+     "country": "Austria"
+    },
+    {
+     "no": 3,
+     "name": "Rico Henry",
+     "pos": "D",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 14,
+     "name": "Fábio Carvalho",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 12,
+     "name": "Hákon Valdimarsson",
+     "pos": "G",
+     "iso": "IS",
+     "country": "Iceland"
+    },
+    {
+     "no": 6,
+     "name": "Yehor Yarmoliuk",
+     "pos": "M",
+     "iso": "UA",
+     "country": "Ukraine"
+    },
+    {
+     "no": 25,
+     "name": "El Hadji Malick Diouf",
+     "pos": "D",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 11,
+     "name": "Dango Ouattara",
+     "pos": "F",
+     "iso": "BF",
+     "country": "Burkina Faso"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "LEE": {
+   "accurate_pass": 278,
+   "touches": 604,
+   "possession_percentage": 46.8,
+   "total_pass": 365,
+   "duel_lost": 51,
+   "total_clearance": 47,
+   "fk_foul_lost": 5,
+   "interception": 11,
+   "aerial_lost": 18,
+   "total_cross": 25,
+   "accurate_cross": 3,
+   "total_tackle": 19,
+   "touches_in_opp_box": 20,
+   "won_tackle": 6,
+   "duel_won": 63,
+   "total_scoring_att": 12,
+   "blocked_scoring_att": 6,
+   "aerial_won": 21,
+   "saves": 4,
+   "total_offside": 2,
+   "corner_taken": 5,
+   "ontarget_scoring_att": 2,
+   "big_chance_created": 1
+  },
+  "BRE": {
+   "touches": 660,
+   "touches_in_opp_box": 40,
+   "total_clearance": 38,
+   "blocked_scoring_att": 11,
+   "accurate_pass": 327,
+   "total_scoring_att": 22,
+   "total_tackle": 19,
+   "total_pass": 417,
+   "total_cross": 30,
+   "duel_won": 51,
+   "possession_percentage": 53.2,
+   "aerial_won": 18,
+   "interception": 11,
+   "duel_lost": 63,
+   "won_tackle": 14,
+   "ontarget_scoring_att": 5,
+   "aerial_lost": 21,
+   "corner_taken": 6,
+   "accurate_cross": 9,
+   "fk_foul_lost": 13,
+   "total_yel_card": 4,
+   "saves": 1,
+   "big_chance_missed": 2,
+   "big_chance_created": 1
+  }
+ },
+ "events": [
+  {
+   "min": "30",
+   "type": "B",
+   "kind": "Y",
+   "team": "BRE",
+   "player": "Jaidon Anthony",
+   "no": 19,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "34",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Nico Elvedi",
+   "no": 30,
+   "other": "Joe Rodon",
+   "otherNo": 6,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "41",
+   "type": "G",
+   "kind": "G",
+   "team": "BRE",
+   "player": "Kevin Schade",
+   "no": 7,
+   "other": "Keane Lewis-Potter",
+   "otherNo": 23,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Harry Wilson",
+   "no": 10,
+   "other": "Brenden Aaronson",
+   "otherNo": 11,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Ao Tanaka",
+   "no": 22,
+   "other": "Jaka Bijol",
+   "otherNo": 15,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "61",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Dango Ouattara",
+   "no": 11,
+   "other": "Jaidon Anthony",
+   "otherNo": 19,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "68",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Daniel James",
+   "no": 7,
+   "other": "Jayden Bogle",
+   "otherNo": 2,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "69",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Lukas Nmecha",
+   "no": 14,
+   "other": "Noah Okafor",
+   "otherNo": 19,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "69",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Yehor Yarmoliuk",
+   "no": 6,
+   "other": "Mikkel Damsgaard",
+   "otherNo": 24,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "74",
+   "type": "B",
+   "kind": "Y",
+   "team": "BRE",
+   "player": "Kristoffer Ajer",
+   "no": 20,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "76",
+   "type": "B",
+   "kind": "Y",
+   "team": "BRE",
+   "player": "Vitaly Janelt",
+   "no": 27,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "79",
+   "type": "G",
+   "kind": "G",
+   "team": "LEE",
+   "player": "Dominic Calvert-Lewin",
+   "no": 9,
+   "other": "Lukas Nmecha",
+   "otherNo": 14,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "88",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Rico Henry",
+   "no": 3,
+   "other": "Keane Lewis-Potter",
+   "otherNo": 23,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "88",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Callum Wilson",
+   "no": 13,
+   "other": "Michael Kayode",
+   "otherNo": 33,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "88",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Aaron Hickey",
+   "no": 2,
+   "other": "Kevin Schade",
+   "otherNo": 7,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "90+3",
+   "type": "B",
+   "kind": "Y",
+   "team": "BRE",
+   "player": "Nathan Collins",
+   "no": 22,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  }
+ ],
+ "updated": 1788102204640
+}

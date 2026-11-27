@@ -1,0 +1,633 @@
+{
+ "id": 128956,
+ "mw": 4,
+ "home": "COV",
+ "away": "BHA",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+7'00",
+ "score": [
+  0,
+  5
+ ],
+ "ht": [
+  0,
+  1
+ ],
+ "kickoff": 1789304400000,
+ "ground": "Coventry Building Society Arena",
+ "attendance": 31492,
+ "referee": "Tony Harrington",
+ "lineups": {
+  "COV": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     19
+    ],
+    [
+     24,
+     4,
+     2
+    ],
+    [
+     27,
+     16,
+     6,
+     3
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     14
+    ]
+   ],
+   "xi": [
+    {
+     "no": 27,
+     "name": "Milan van Ewijk",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 19,
+     "name": "Carl Rushworth",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 5,
+     "name": "Jack Rudoni",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 2,
+     "name": "Ethan Pinnock",
+     "pos": "D",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 4,
+     "name": "Bobby Thomas",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Ephron Mason-Clark",
+     "pos": "F",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 6,
+     "name": "Matt Grimes",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 3,
+     "name": "Jay Dasilva",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 14,
+     "name": "Taiwo Awoniyi",
+     "pos": "F",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 16,
+     "name": "Frank Onyeka",
+     "pos": "M",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 24,
+     "name": "Aurèle Amenda",
+     "pos": "D",
+     "iso": "CH",
+     "country": "Switzerland"
+    }
+   ],
+   "subs": [
+    {
+     "no": 8,
+     "name": "Caleb Yirenkyi",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 29,
+     "name": "Victor Torp",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 7,
+     "name": "Tatsuhiro Sakamoto",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 23,
+     "name": "Brandon Thomas-Asante",
+     "pos": "F",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 25,
+     "name": "Dan Bentley",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 12,
+     "name": "Stephen Mfuni",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 49,
+     "name": "Sidiki Cherif",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 17,
+     "name": "Loum Tchaouna",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 38,
+     "name": "Gustavo Hamer",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    }
+   ]
+  },
+  "BHA": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     24,
+     44,
+     5,
+     21
+    ],
+    [
+     13,
+     26
+    ],
+    [
+     25,
+     35,
+     29
+    ],
+    [
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 13,
+     "name": "Pascal Groß",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 24,
+     "name": "Ferdi Kadioglu",
+     "pos": "D",
+     "iso": "TR",
+     "country": "Turkiye"
+    },
+    {
+     "no": 25,
+     "name": "Diego Gómez",
+     "pos": "M",
+     "iso": "PY",
+     "country": "Paraguay"
+    },
+    {
+     "no": 1,
+     "name": "Bart Verbruggen",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 21,
+     "name": "Olivier Boscagli",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 19,
+     "name": "Charalampos Kostoulas",
+     "pos": "F",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 26,
+     "name": "Yasin Ayari",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 35,
+     "name": "Malick Yalcouyé",
+     "pos": "M",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 5,
+     "name": "Lewis Dunk",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 44,
+     "name": "Luka Vuskovic",
+     "pos": "D",
+     "iso": "HR",
+     "country": "Croatia"
+    },
+    {
+     "no": 29,
+     "name": "Maxim De Cuyper",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    }
+   ],
+   "subs": [
+    {
+     "no": 15,
+     "name": "Ibrahim Osman",
+     "pos": "F",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 23,
+     "name": "Jason Steele",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 14,
+     "name": "Chema Andrés",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 20,
+     "name": "Costinha",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 12,
+     "name": "Promise David",
+     "pos": "F",
+     "iso": "CA",
+     "country": "Canada"
+    },
+    {
+     "no": 3,
+     "name": "Jaouen Hadjam",
+     "pos": "D",
+     "iso": "DZ",
+     "country": "Algeria"
+    },
+    {
+     "no": 4,
+     "name": "Pascal Struijk",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 33,
+     "name": "Matt O'Riley",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 59,
+     "name": "Younes Ibrahim",
+     "pos": "M",
+     "iso": "AU",
+     "country": "Australia"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "COV": {
+   "possession_percentage": 31.1,
+   "total_pass": 237,
+   "duel_won": 51,
+   "touches": 388,
+   "aerial_won": 31,
+   "total_clearance": 31,
+   "duel_lost": 38,
+   "aerial_lost": 16,
+   "fk_foul_lost": 9,
+   "accurate_pass": 168,
+   "total_tackle": 6,
+   "won_tackle": 3,
+   "total_cross": 12,
+   "interception": 5,
+   "touches_in_opp_box": 29,
+   "saves": 2,
+   "ontarget_scoring_att": 5,
+   "total_scoring_att": 13,
+   "accurate_cross": 5,
+   "total_offside": 2,
+   "corner_taken": 5,
+   "big_chance_created": 1,
+   "big_chance_missed": 1,
+   "blocked_scoring_att": 2,
+   "total_red_card": 1
+  },
+  "BHA": {
+   "possession_percentage": 68.9,
+   "duel_lost": 51,
+   "accurate_pass": 482,
+   "total_cross": 16,
+   "total_pass": 538,
+   "touches": 698,
+   "aerial_lost": 31,
+   "fk_foul_lost": 14,
+   "aerial_won": 16,
+   "duel_won": 38,
+   "touches_in_opp_box": 26,
+   "corner_taken": 3,
+   "total_clearance": 34,
+   "total_scoring_att": 21,
+   "blocked_scoring_att": 5,
+   "accurate_cross": 3,
+   "big_chance_missed": 1,
+   "ontarget_scoring_att": 6,
+   "interception": 3,
+   "saves": 5,
+   "total_tackle": 9,
+   "won_tackle": 6,
+   "big_chance_created": 2,
+   "total_offside": 2
+  }
+ },
+ "events": [
+  {
+   "min": "35",
+   "type": "G",
+   "kind": "G",
+   "team": "BHA",
+   "player": "Charalampos Kostoulas",
+   "no": 19,
+   "other": "Pascal Groß",
+   "otherNo": 13,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "51",
+   "type": "G",
+   "kind": "G",
+   "team": "BHA",
+   "player": "Malick Yalcouyé",
+   "no": 35,
+   "other": "Maxim De Cuyper",
+   "otherNo": 29,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "53",
+   "type": "B",
+   "kind": "R",
+   "team": "COV",
+   "player": "Taiwo Awoniyi",
+   "no": 14,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "60",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Sidiki Cherif",
+   "no": 49,
+   "other": "Ephron Mason-Clark",
+   "otherNo": 10,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "65",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Chema Andrés",
+   "no": 14,
+   "other": "Malick Yalcouyé",
+   "otherNo": 35,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "70",
+   "type": "P",
+   "kind": "P",
+   "team": "BHA",
+   "player": "Pascal Groß",
+   "no": 13,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    3
+   ]
+  },
+  {
+   "min": "73",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Brandon Thomas-Asante",
+   "no": 23,
+   "other": "Jack Rudoni",
+   "otherNo": 5,
+   "score": [
+    0,
+    3
+   ]
+  },
+  {
+   "min": "73",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Caleb Yirenkyi",
+   "no": 8,
+   "other": "Frank Onyeka",
+   "otherNo": 16,
+   "score": [
+    0,
+    3
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Ibrahim Osman",
+   "no": 15,
+   "other": "Olivier Boscagli",
+   "otherNo": 21,
+   "score": [
+    0,
+    3
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Pascal Struijk",
+   "no": 4,
+   "other": "Luka Vuskovic",
+   "otherNo": 44,
+   "score": [
+    0,
+    3
+   ]
+  },
+  {
+   "min": "83",
+   "type": "G",
+   "kind": "G",
+   "team": "BHA",
+   "player": "Lewis Dunk",
+   "no": 5,
+   "other": "Chema Andrés",
+   "otherNo": 14,
+   "score": [
+    0,
+    4
+   ]
+  },
+  {
+   "min": "84",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Victor Torp",
+   "no": 29,
+   "other": "Matt Grimes",
+   "otherNo": 6,
+   "score": [
+    0,
+    4
+   ]
+  },
+  {
+   "min": "84",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Matt O'Riley",
+   "no": 33,
+   "other": "Charalampos Kostoulas",
+   "otherNo": 19,
+   "score": [
+    0,
+    4
+   ]
+  },
+  {
+   "min": "84",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Costinha",
+   "no": 20,
+   "other": "Diego Gómez",
+   "otherNo": 25,
+   "score": [
+    0,
+    4
+   ]
+  },
+  {
+   "min": "90+4",
+   "type": "G",
+   "kind": "G",
+   "team": "BHA",
+   "player": "Yasin Ayari",
+   "no": 26,
+   "other": "Pascal Groß",
+   "otherNo": 13,
+   "score": [
+    0,
+    5
+   ]
+  }
+ ],
+ "updated": 1789311294088
+}

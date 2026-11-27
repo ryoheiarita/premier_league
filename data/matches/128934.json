@@ -1,0 +1,646 @@
+{
+ "id": 128934,
+ "mw": 2,
+ "home": "BOU",
+ "away": "EVE",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+5'00",
+ "score": [
+  1,
+  1
+ ],
+ "ht": [
+  1,
+  0
+ ],
+ "kickoff": 1788012000000,
+ "ground": "Vitality Stadium",
+ "attendance": null,
+ "referee": "Chris Kavanagh",
+ "lineups": {
+  "BOU": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     15,
+     5,
+     14,
+     3
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     37,
+     19,
+     16
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 1,
+     "name": "Djordje Petrovic",
+     "pos": "G",
+     "iso": "RS",
+     "country": "Serbia"
+    },
+    {
+     "no": 4,
+     "name": "Lewis Cook",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Evanilson",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 3,
+     "name": "Adrien Truffert",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 8,
+     "name": "Alex Scott",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 19,
+     "name": "Justin Kluivert",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 37,
+     "name": "Rayan",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 16,
+     "name": "Marcus Tavernier",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 5,
+     "name": "James Hill",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 15,
+     "name": "Adam Smith",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 14,
+     "name": "António Silva",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal"
+    }
+   ],
+   "subs": [
+    {
+     "no": 30,
+     "name": "Álvaro Rodríguez",
+     "pos": "F",
+     "iso": "UY",
+     "country": "Uruguay"
+    },
+    {
+     "no": 20,
+     "name": "Michele Di Gregorio",
+     "pos": "G",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 11,
+     "name": "Ben Gannon-Doak",
+     "pos": "F",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 12,
+     "name": "Tyler Adams",
+     "pos": "M",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 29,
+     "name": "Daniel Jebbison",
+     "pos": "F",
+     "iso": "CA",
+     "country": "Canada"
+    },
+    {
+     "no": 7,
+     "name": "David Brooks",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 10,
+     "name": "Ryan Christie",
+     "pos": "M",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 6,
+     "name": "Julio Soler",
+     "pos": "D",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 18,
+     "name": "Bafodé Diakité",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    }
+   ]
+  },
+  "EVE": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     34,
+     6,
+     4,
+     16
+    ],
+    [
+     45,
+     37
+    ],
+    [
+     10,
+     8,
+     19
+    ],
+    [
+     11
+    ]
+   ],
+   "xi": [
+    {
+     "no": 6,
+     "name": "James Tarkowski",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 11,
+     "name": "Thierno Barry",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 37,
+     "name": "James Garner",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 45,
+     "name": "Harrison Armstrong",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Kiernan Dewsbury-Hall",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 34,
+     "name": "Merlin Röhl",
+     "pos": "D",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 19,
+     "name": "Tyrique George",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 4,
+     "name": "Jarrad Branthwaite",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "Jordan Pickford",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 16,
+     "name": "Vitalii Mykolenko",
+     "pos": "D",
+     "iso": "UA",
+     "country": "Ukraine"
+    },
+    {
+     "no": 10,
+     "name": "Iliman Ndiaye",
+     "pos": "M",
+     "iso": "SN",
+     "country": "Senegal"
+    }
+   ],
+   "subs": [
+    {
+     "no": 42,
+     "name": "Tim Iroegbunam",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 12,
+     "name": "Mark Travers",
+     "pos": "G",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 9,
+     "name": "Beto",
+     "pos": "F",
+     "iso": "GW",
+     "country": "Guinea-Bissau"
+    },
+    {
+     "no": 15,
+     "name": "Jake O'Brien",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 24,
+     "name": "Charly Alcaraz",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 5,
+     "name": "Michael Keane",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 22,
+     "name": "Brennan Johnson",
+     "pos": "F",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 20,
+     "name": "Tyler Dibling",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 30,
+     "name": "Hayden Hackney",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "EVE": {
+   "total_pass": 313,
+   "possession_percentage": 41.1,
+   "touches": 526,
+   "accurate_pass": 242,
+   "duel_lost": 61,
+   "aerial_lost": 24,
+   "total_clearance": 32,
+   "touches_in_opp_box": 20,
+   "total_cross": 20,
+   "interception": 11,
+   "duel_won": 48,
+   "won_tackle": 11,
+   "total_tackle": 18,
+   "total_scoring_att": 13,
+   "aerial_won": 15,
+   "ontarget_scoring_att": 7,
+   "big_chance_missed": 3,
+   "big_chance_created": 2,
+   "accurate_cross": 2,
+   "corner_taken": 7,
+   "fk_foul_lost": 14,
+   "saves": 4,
+   "total_yel_card": 2,
+   "total_offside": 1
+  },
+  "BOU": {
+   "accurate_pass": 374,
+   "possession_percentage": 58.9,
+   "total_pass": 453,
+   "touches": 663,
+   "aerial_won": 24,
+   "duel_won": 61,
+   "touches_in_opp_box": 28,
+   "total_scoring_att": 17,
+   "total_cross": 23,
+   "accurate_cross": 6,
+   "interception": 9,
+   "total_clearance": 27,
+   "won_tackle": 10,
+   "total_tackle": 18,
+   "duel_lost": 48,
+   "fk_foul_lost": 11,
+   "aerial_lost": 15,
+   "saves": 5,
+   "corner_taken": 10,
+   "big_chance_missed": 6,
+   "big_chance_created": 4,
+   "ontarget_scoring_att": 5,
+   "total_yel_card": 3,
+   "blocked_scoring_att": 7
+  }
+ },
+ "events": [
+  {
+   "min": "21",
+   "type": "B",
+   "kind": "Y",
+   "team": "BOU",
+   "player": "Alex Scott",
+   "no": 8,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "23",
+   "type": "B",
+   "kind": "Y",
+   "team": "BOU",
+   "player": "Adam Smith",
+   "no": 15,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "41",
+   "type": "G",
+   "kind": "G",
+   "team": "BOU",
+   "player": "Alex Scott",
+   "no": 8,
+   "other": "Evanilson",
+   "otherNo": 9,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "53",
+   "type": "B",
+   "kind": "Y",
+   "team": "BOU",
+   "player": "Marcus Tavernier",
+   "no": 16,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "59",
+   "type": "B",
+   "kind": "Y",
+   "team": "EVE",
+   "player": "James Garner",
+   "no": 37,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "62",
+   "type": "S",
+   "kind": null,
+   "team": "EVE",
+   "player": "Hayden Hackney",
+   "no": 30,
+   "other": "James Garner",
+   "otherNo": 37,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "62",
+   "type": "S",
+   "kind": null,
+   "team": "EVE",
+   "player": "Brennan Johnson",
+   "no": 22,
+   "other": "Tyrique George",
+   "otherNo": 19,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "69",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Tyler Adams",
+   "no": 12,
+   "other": "Lewis Cook",
+   "otherNo": 4,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "70",
+   "type": "S",
+   "kind": null,
+   "team": "EVE",
+   "player": "Beto",
+   "no": 9,
+   "other": "Thierno Barry",
+   "otherNo": 11,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "81",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "David Brooks",
+   "no": 7,
+   "other": "Justin Kluivert",
+   "otherNo": 19,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "81",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Álvaro Rodríguez",
+   "no": 30,
+   "other": "Evanilson",
+   "otherNo": 9,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "86",
+   "type": "S",
+   "kind": null,
+   "team": "EVE",
+   "player": "Tim Iroegbunam",
+   "no": 42,
+   "other": "Merlin Röhl",
+   "otherNo": 34,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "86",
+   "type": "S",
+   "kind": null,
+   "team": "EVE",
+   "player": "Charly Alcaraz",
+   "no": 24,
+   "other": "Harrison Armstrong",
+   "otherNo": 45,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "87",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Ryan Christie",
+   "no": 10,
+   "other": "Alex Scott",
+   "otherNo": 8,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "90+1",
+   "type": "G",
+   "kind": "G",
+   "team": "EVE",
+   "player": "James Tarkowski",
+   "no": 6,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "90+5",
+   "type": "B",
+   "kind": "Y",
+   "team": "EVE",
+   "player": "Charly Alcaraz",
+   "no": 24,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  }
+ ],
+ "updated": 1788068126607
+}

@@ -1,0 +1,631 @@
+{
+ "id": 128926,
+ "mw": 1,
+ "home": "HUL",
+ "away": "MUN",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+7'00",
+ "score": [
+  2,
+  0
+ ],
+ "ht": [
+  2,
+  0
+ ],
+ "kickoff": 1787398200000,
+ "ground": "The MKM Stadium",
+ "attendance": 24470,
+ "referee": "Darren England",
+ "lineups": {
+  "HUL": {
+   "formation": "5-4-1",
+   "rows": [
+    [
+     19
+    ],
+    [
+     2,
+     6,
+     15,
+     32,
+     3
+    ],
+    [
+     10,
+     25,
+     27,
+     21
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 15,
+     "name": "John Egan",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 19,
+     "name": "Konstantinos Tzolakis",
+     "pos": "G",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 25,
+     "name": "Matt Crooks",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Oliver McBurnie",
+     "pos": "F",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 27,
+     "name": "Regan Slater",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 32,
+     "name": "Nobel Mendy",
+     "pos": "D",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 6,
+     "name": "Semi Ajayi",
+     "pos": "D",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 10,
+     "name": "Mohamed Belloumi",
+     "pos": "M",
+     "iso": "DZ",
+     "country": "Algeria"
+    },
+    {
+     "no": 21,
+     "name": "Elliot Stroud",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 3,
+     "name": "Ryan Giles",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 2,
+     "name": "Lewie Coyle",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    }
+   ],
+   "subs": [
+    {
+     "no": 22,
+     "name": "Lucas Herrington",
+     "pos": "D",
+     "iso": "AU",
+     "country": "Australia"
+    },
+    {
+     "no": 26,
+     "name": "Kieran Dowell",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 18,
+     "name": "Cody Drameh",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "Liam Millar",
+     "pos": "F",
+     "iso": "CA",
+     "country": "Canada"
+    },
+    {
+     "no": 23,
+     "name": "Matt Targett",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 29,
+     "name": "Lucas Gourna-Douath",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 14,
+     "name": "Jens Hjertø-Dahl",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 12,
+     "name": "Dillon Phillips",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 17,
+     "name": "Paddy McNair",
+     "pos": "D",
+     "iso": "GB-NIR",
+     "country": "Northern Ireland"
+    }
+   ]
+  },
+  "MUN": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     3,
+     5,
+     26,
+     23
+    ],
+    [
+     18,
+     17
+    ],
+    [
+     19,
+     8,
+     13
+    ],
+    [
+     10
+    ]
+   ],
+   "xi": [
+    {
+     "no": 10,
+     "name": "Matheus Cunha",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 13,
+     "name": "Patrick Dorgu",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 26,
+     "name": "Ayden Heaven",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Bruno Fernandes",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal",
+     "c": true
+    },
+    {
+     "no": 18,
+     "name": "Youri Tielemans",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 17,
+     "name": "Andrey Santos",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 19,
+     "name": "Bryan Mbeumo",
+     "pos": "M",
+     "iso": "CM",
+     "country": "Cameroon"
+    },
+    {
+     "no": 1,
+     "name": "Senne Lammens",
+     "pos": "G",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 5,
+     "name": "Harry Maguire",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 23,
+     "name": "Luke Shaw",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 3,
+     "name": "Noussair Mazraoui",
+     "pos": "D",
+     "iso": "MA",
+     "country": "Morocco"
+    }
+   ],
+   "subs": [
+    {
+     "no": 11,
+     "name": "Joshua Zirkzee",
+     "pos": "F",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 2,
+     "name": "Diogo Dalot",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 9,
+     "name": "Marcus Rashford",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 37,
+     "name": "Kobbie Mainoo",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Lisandro Martínez",
+     "pos": "D",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 15,
+     "name": "Leny Yoro",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 31,
+     "name": "Shea Lacey",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 30,
+     "name": "Benjamin Sesko",
+     "pos": "F",
+     "iso": "SI",
+     "country": "Slovenia"
+    },
+    {
+     "no": 12,
+     "name": "Karl Darlow",
+     "pos": "G",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "MUN": {
+   "possession_percentage": 71.3,
+   "total_pass": 631,
+   "accurate_pass": 555,
+   "touches": 818,
+   "duel_won": 35,
+   "duel_lost": 47,
+   "aerial_lost": 20,
+   "aerial_won": 17,
+   "total_offside": 3,
+   "total_cross": 39,
+   "fk_foul_lost": 9,
+   "total_clearance": 16,
+   "total_tackle": 5,
+   "accurate_cross": 9,
+   "touches_in_opp_box": 39,
+   "total_scoring_att": 20,
+   "ontarget_scoring_att": 5,
+   "saves": 2,
+   "blocked_scoring_att": 8,
+   "won_tackle": 3,
+   "big_chance_missed": 2,
+   "big_chance_created": 2,
+   "total_yel_card": 1,
+   "corner_taken": 6,
+   "interception": 2
+  },
+  "HUL": {
+   "touches": 442,
+   "duel_lost": 34,
+   "aerial_lost": 16,
+   "aerial_won": 20,
+   "total_pass": 247,
+   "duel_won": 47,
+   "total_clearance": 54,
+   "possession_percentage": 28.7,
+   "accurate_pass": 175,
+   "won_tackle": 12,
+   "total_cross": 15,
+   "total_tackle": 16,
+   "fk_foul_lost": 9,
+   "interception": 6,
+   "saves": 5,
+   "total_scoring_att": 8,
+   "ontarget_scoring_att": 4,
+   "touches_in_opp_box": 11,
+   "accurate_cross": 5,
+   "corner_taken": 1,
+   "big_chance_missed": 1,
+   "big_chance_created": 1,
+   "total_yel_card": 1,
+   "blocked_scoring_att": 1
+  }
+ },
+ "events": [
+  {
+   "min": "17",
+   "type": "G",
+   "kind": "G",
+   "team": "HUL",
+   "player": "Semi Ajayi",
+   "no": 6,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "34",
+   "type": "B",
+   "kind": "Y",
+   "team": "MUN",
+   "player": "Patrick Dorgu",
+   "no": 13,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "38",
+   "type": "G",
+   "kind": "G",
+   "team": "HUL",
+   "player": "Nobel Mendy",
+   "no": 32,
+   "other": "Regan Slater",
+   "otherNo": 27,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "42",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Matt Crooks",
+   "no": 25,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Marcus Rashford",
+   "no": 9,
+   "other": "Patrick Dorgu",
+   "otherNo": 13,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "64",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Lucas Herrington",
+   "no": 22,
+   "other": "Nobel Mendy",
+   "otherNo": 32,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "64",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Paddy McNair",
+   "no": 17,
+   "other": "Semi Ajayi",
+   "otherNo": 6,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "67",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Benjamin Sesko",
+   "no": 30,
+   "other": "Andrey Santos",
+   "otherNo": 17,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "67",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Kobbie Mainoo",
+   "no": 37,
+   "other": "Youri Tielemans",
+   "otherNo": 18,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "70",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Cody Drameh",
+   "no": 18,
+   "other": "Lewie Coyle",
+   "otherNo": 2,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Liam Millar",
+   "no": 7,
+   "other": "Elliot Stroud",
+   "otherNo": 21,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "80",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Diogo Dalot",
+   "no": 2,
+   "other": "Noussair Mazraoui",
+   "otherNo": 3,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "80",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Shea Lacey",
+   "no": 31,
+   "other": "Matheus Cunha",
+   "otherNo": 10,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "85",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Matt Targett",
+   "no": 23,
+   "other": "Ryan Giles",
+   "otherNo": 3,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "90+6",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Liam Millar",
+   "no": 7,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  }
+ ],
+ "updated": 1787405107784
+}

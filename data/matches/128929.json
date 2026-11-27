@@ -1,0 +1,700 @@
+{
+ "id": 128929,
+ "mw": 1,
+ "home": "BHA",
+ "away": "AVL",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+5'00",
+ "score": [
+  4,
+  0
+ ],
+ "ht": [
+  4,
+  0
+ ],
+ "kickoff": 1787490000000,
+ "ground": "American Express Stadium",
+ "attendance": null,
+ "referee": "Peter Bankes",
+ "lineups": {
+  "BHA": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     27,
+     44,
+     5,
+     21
+    ],
+    [
+     13,
+     26
+    ],
+    [
+     25,
+     8,
+     29
+    ],
+    [
+     10
+    ]
+   ],
+   "xi": [
+    {
+     "no": 1,
+     "name": "Bart Verbruggen",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 26,
+     "name": "Yasin Ayari",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 13,
+     "name": "Pascal Groß",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 21,
+     "name": "Olivier Boscagli",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 25,
+     "name": "Diego Gómez",
+     "pos": "M",
+     "iso": "PY",
+     "country": "Paraguay"
+    },
+    {
+     "no": 44,
+     "name": "Luka Vuskovic",
+     "pos": "D",
+     "iso": "HR",
+     "country": "Croatia"
+    },
+    {
+     "no": 8,
+     "name": "Jack Hinshelwood",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 27,
+     "name": "Mats Wieffer",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 10,
+     "name": "Georginio Rutter",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 5,
+     "name": "Lewis Dunk",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 29,
+     "name": "Maxim De Cuyper",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    }
+   ],
+   "subs": [
+    {
+     "no": 23,
+     "name": "Jason Steele",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 30,
+     "name": "Michael Svoboda",
+     "pos": "D",
+     "iso": "AT",
+     "country": "Austria"
+    },
+    {
+     "no": 4,
+     "name": "Pascal Struijk",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 20,
+     "name": "Costinha",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 15,
+     "name": "Ibrahim Osman",
+     "pos": "F",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 19,
+     "name": "Charalampos Kostoulas",
+     "pos": "F",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 35,
+     "name": "Malick Yalcouyé",
+     "pos": "M",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 12,
+     "name": "Promise David",
+     "pos": "F",
+     "iso": "CA",
+     "country": "Canada"
+    },
+    {
+     "no": 36,
+     "name": "Zadok Yohanna",
+     "pos": "F",
+     "iso": "NG",
+     "country": "Nigeria"
+    }
+   ]
+  },
+  "AVL": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     40
+    ],
+    [
+     2,
+     3,
+     14,
+     22
+    ],
+    [
+     8,
+     35
+    ],
+    [
+     7,
+     6,
+     53
+    ],
+    [
+     10
+    ]
+   ],
+   "xi": [
+    {
+     "no": 22,
+     "name": "Ian Maatsen",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 40,
+     "name": "Marco Bizot",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 14,
+     "name": "Pau Torres",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 8,
+     "name": "Boubacar Kamara",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 6,
+     "name": "Ross Barkley",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 53,
+     "name": "George Hemmings",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "John McGinn",
+     "pos": "M",
+     "iso": "GB-SCT",
+     "country": "Scotland",
+     "c": true
+    },
+    {
+     "no": 35,
+     "name": "João Gomes",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 10,
+     "name": "Emiliano Buendía",
+     "pos": "F",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 2,
+     "name": "Matty Cash",
+     "pos": "D",
+     "iso": "PL",
+     "country": "Poland"
+    },
+    {
+     "no": 3,
+     "name": "Victor Lindelöf",
+     "pos": "D",
+     "iso": "SE",
+     "country": "Sweden"
+    }
+   ],
+   "subs": [
+    {
+     "no": 17,
+     "name": "Alejandro Garnacho",
+     "pos": "F",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 1,
+     "name": "Zion Suzuki",
+     "pos": "G",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 13,
+     "name": "Matteo Ruggeri",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 49,
+     "name": "Bradley Burrowes",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 26,
+     "name": "Lamare Bogarde",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 5,
+     "name": "Tyrone Mings",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 45,
+     "name": "Triston Rowe",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 47,
+     "name": "Alysson",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 74,
+     "name": "Luka Lynch",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "AVL": {
+   "possession_percentage": 27.4,
+   "touches": 410,
+   "total_pass": 240,
+   "accurate_pass": 183,
+   "total_cross": 4,
+   "corner_taken": 2,
+   "touches_in_opp_box": 4,
+   "duel_won": 46,
+   "won_tackle": 9,
+   "total_scoring_att": 6,
+   "total_tackle": 20,
+   "duel_lost": 50,
+   "total_yel_card": 3,
+   "fk_foul_lost": 9,
+   "aerial_lost": 17,
+   "total_clearance": 23,
+   "interception": 8,
+   "aerial_won": 7,
+   "total_offside": 2,
+   "total_red_card": 1,
+   "saves": 3,
+   "accurate_cross": 1
+  },
+  "BHA": {
+   "touches": 812,
+   "interception": 11,
+   "total_clearance": 12,
+   "accurate_pass": 587,
+   "duel_lost": 46,
+   "total_pass": 630,
+   "possession_percentage": 72.6,
+   "fk_foul_lost": 12,
+   "duel_won": 50,
+   "total_scoring_att": 21,
+   "touches_in_opp_box": 35,
+   "big_chance_missed": 2,
+   "total_yel_card": 2,
+   "total_cross": 23,
+   "total_tackle": 21,
+   "aerial_won": 17,
+   "total_offside": 6,
+   "ontarget_scoring_att": 6,
+   "big_chance_created": 2,
+   "won_tackle": 14,
+   "aerial_lost": 7,
+   "corner_taken": 5,
+   "accurate_cross": 5,
+   "blocked_scoring_att": 3
+  }
+ },
+ "events": [
+  {
+   "min": "08",
+   "type": "O",
+   "kind": "O",
+   "team": "BHA",
+   "player": "Victor Lindelöf",
+   "no": 3,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "09",
+   "type": "B",
+   "kind": "Y",
+   "team": "AVL",
+   "player": "João Gomes",
+   "no": 35,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "09",
+   "type": "B",
+   "kind": "Y",
+   "team": "BHA",
+   "player": "Pascal Groß",
+   "no": 13,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "11",
+   "type": "B",
+   "kind": "Y",
+   "team": "BHA",
+   "player": "Yasin Ayari",
+   "no": 26,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "18",
+   "type": "G",
+   "kind": "G",
+   "team": "BHA",
+   "player": "Maxim De Cuyper",
+   "no": 29,
+   "other": "Georginio Rutter",
+   "otherNo": 10,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "30",
+   "type": "G",
+   "kind": "G",
+   "team": "BHA",
+   "player": "Jack Hinshelwood",
+   "no": 8,
+   "other": "Diego Gómez",
+   "otherNo": 25,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "31",
+   "type": "G",
+   "kind": "G",
+   "team": "BHA",
+   "player": "Jack Hinshelwood",
+   "no": 8,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "33",
+   "type": "B",
+   "kind": "Y",
+   "team": "AVL",
+   "player": "John McGinn",
+   "no": 7,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "40",
+   "type": "B",
+   "kind": "R",
+   "team": "AVL",
+   "player": "João Gomes",
+   "no": 35,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "64",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Costinha",
+   "no": 20,
+   "other": "Yasin Ayari",
+   "otherNo": 26,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "64",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Charalampos Kostoulas",
+   "no": 19,
+   "other": "Jack Hinshelwood",
+   "otherNo": 8,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "74",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Tyrone Mings",
+   "no": 5,
+   "other": "Pau Torres",
+   "otherNo": 14,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "74",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Lamare Bogarde",
+   "no": 26,
+   "other": "Ross Barkley",
+   "otherNo": 6,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Zadok Yohanna",
+   "no": 36,
+   "other": "Mats Wieffer",
+   "otherNo": 27,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Ibrahim Osman",
+   "no": 15,
+   "other": "Maxim De Cuyper",
+   "otherNo": 29,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Matteo Ruggeri",
+   "no": 13,
+   "other": "Ian Maatsen",
+   "otherNo": 22,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Alysson",
+   "no": 47,
+   "other": "John McGinn",
+   "otherNo": 7,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "86",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Malick Yalcouyé",
+   "no": 35,
+   "other": "Diego Gómez",
+   "otherNo": 25,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "86",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Alejandro Garnacho",
+   "no": 17,
+   "other": "Emiliano Buendía",
+   "otherNo": 10,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "90+5",
+   "type": "B",
+   "kind": "Y",
+   "team": "AVL",
+   "player": "Matty Cash",
+   "no": 2,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    4,
+    0
+   ]
+  }
+ ],
+ "updated": 1787496966429
+}

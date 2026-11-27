@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@600&display=swap" rel="stylesheet">
 <link rel="preload" href="assets/fonts/FigtreeJP-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/styles.css?v=1786879761">
+<link rel="stylesheet" href="assets/styles.css?v=1789003807">
 </head>
 <body>
 
@@ -19,39 +19,40 @@
       <img class="pl-logo" src="assets/figma/pl-logo.svg" alt="Premier League" width="80" height="34">
       <span class="season">2627</span>
     </div>
-    <nav class="tabs">
-      <button class="tab active" data-view="squad">Teams</button>
-      <button class="tab" data-view="fixtures">Matchs</button>
-    </nav>
+    <button class="teamsel" id="teamsel" aria-label="クラブを選択"></button>
   </div>
 </header>
-
-<nav class="clubbar" id="rail" aria-label="クラブ選択"></nav>
 
 <div class="wrap">
   <main id="view"></main>
 
   <footer class="src">
-    データ出典：premierleague.com（2026/27 全380試合の日程／クラブエンブレム・ブランドカラー／選手写真）／ Wikipedia 各クラブおよび 2026-27 シーズン記事（スクワッド・国籍）／ 経歴は主要な所属クラブを抜粋。<br>
+    日程の日付・キックオフ時刻は<strong>日本時間</strong>です。原データのイギリス現地時間（夏時間 BST ＝ +8 時間／冬時間 GMT ＝ +9 時間）から換算しているため、現地の夜の試合は日本では翌日になります。<br>
+    データ出典：premierleague.com（2026/27 全380試合の日程・キックオフ時刻／クラブエンブレム・ブランドカラー／選手写真／生年月日）／ fantasy.premierleague.com（生年月日・現クラブへの加入日）／ Wikipedia 各クラブおよび 2026-27 シーズン記事（スクワッド・国籍）／ 経歴は主要な所属クラブを抜粋。<br>
     エンブレムと選手の宣材写真は Premier League のCDNを直接参照しています（オフライン時は代替表示）。著作権は各権利者に帰属します。公式CDNに宣材写真が無い選手は Wikimedia Commons の自由利用写真（CC / パブリックドメイン）で補完し、プロフィール内に撮影者とライセンスを明記しています。全563名中493名に写真あり、残りはイニシャル表示。<br>
     過去所属クラブに併記したリーグ・ディビジョンは<strong>そのクラブの現在の所属階層</strong>で、在籍当時とは異なる場合があり、昇降格でも変動します。<br>
-    スターティングメンバーとフォーメーションは登録スクワッドを基にした<strong>予想布陣</strong>であり、公式発表ではありません。夏の移籍で加入した一部選手の背番号は暫定です。<br>
+    Teams タブのスターティングメンバーとフォーメーションは登録スクワッドを基にした<strong>予想布陣</strong>であり、公式発表ではありません。夏の移籍で加入した一部選手の背番号は暫定です。<br>
+    対戦表のスコアと各試合のマッチページ（スタメン・控え・チームスタッツ）は premierleague.com の公式データを取り込んだ<strong>実データ</strong>です。試合中に表示する経過時間はキックオフからの単純な経過分で、<strong>アディショナルタイムは含みません</strong>（公式の時計とは数分ずれます）。<br>
     データ基準日：2026年8月中旬。
   </footer>
 </div>
+
+<nav class="tabbar" id="tabbar" aria-label="画面切り替え"></nav>
 
 <div class="overlay" id="overlay">
   <div class="card" id="card"></div>
 </div>
 
-<script src="data/nations.js?v=1786879761"></script>
-<script src="data/formations.js?v=1786879761"></script>
-<script src="data/leagues.js?v=1786879761"></script>
-<script src="data/names-ja.js?v=1786879761"></script>
-<script src="data/brand.js?v=1786879761"></script>
-<script src="data/photos.js?v=1786879761"></script>
-<script src="data/teams.js?v=1786879761"></script>
-<script src="data/fixtures.js?v=1786879761"></script>
-<script src="assets/app.js?v=1786879761"></script>
+<script src="data/nations.js?v=1789003807"></script>
+<script src="data/formations.js?v=1789003807"></script>
+<script src="data/leagues.js?v=1789003807"></script>
+<script src="data/names-ja.js?v=1789003807"></script>
+<script src="data/brand.js?v=1789003807"></script>
+<script src="data/photos.js?v=1789003807"></script>
+<script src="data/players-meta.js?v=1789003807"></script>
+<script src="data/teams.js?v=1789003807"></script>
+<script src="data/fixtures.js?v=1789003807"></script>
+<script src="data/results.js?v=1789003807"></script>
+<script src="assets/app.js?v=1789003807"></script>
 </body>
 </html>

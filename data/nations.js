@@ -67,3 +67,18 @@ const NATIONS = {
   UZB: ['ウズベキスタン', '🇺🇿'],
   IRQ: ['イラク', '🇮🇶'],
 };
+
+// 公式APIの ISO コード（GB-ENG / ES …）→ 上の3文字コード。
+// 表に無い国は ISO2 から絵文字フラグを組み立てて、国名は英語のまま出す。
+const NATION_ISO2 = {
+  'GB-ENG': 'ENG', 'GB-SCT': 'SCO', 'GB-WLS': 'WAL', 'GB-NIR': 'NIR',
+  IE: 'IRL', ES: 'ESP', FR: 'FRA', DE: 'GER', IT: 'ITA', NL: 'NED', PT: 'POR',
+  BE: 'BEL', BR: 'BRA', AR: 'ARG', UY: 'URU', CO: 'COL', EC: 'ECU', PY: 'PAR',
+  CL: 'CHI', MX: 'MEX', US: 'USA', CA: 'CAN', JP: 'JPN', KR: 'KOR', AU: 'AUS',
+  NZ: 'NZL', SE: 'SWE', NO: 'NOR', DK: 'DEN', IS: 'ISL', CH: 'SUI', AT: 'AUT',
+  CZ: 'CZE', SK: 'SVK', SI: 'SVN', HR: 'CRO', RS: 'SRB', BA: 'BIH', BG: 'BUL',
+  HU: 'HUN', PL: 'POL', UA: 'UKR', GE: 'GEO', TR: 'TUR', GR: 'GRE', AL: 'ALB',
+  IL: 'ISR', MA: 'MAR', DZ: 'ALG', EG: 'EGY', SN: 'SEN', CI: 'CIV', GH: 'GHA',
+  NG: 'NGA', CM: 'CMR', ML: 'MLI', CD: 'COD', GW: 'GNB', GM: 'GAM', BF: 'BFA',
+  MZ: 'MOZ', JM: 'JAM', HT: 'HAI', SR: 'SUR', UZ: 'UZB', IQ: 'IRQ',
+};

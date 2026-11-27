@@ -1,0 +1,615 @@
+{
+ "id": 128933,
+ "mw": 2,
+ "home": "AVL",
+ "away": "ARS",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+10'00",
+ "score": [
+  0,
+  1
+ ],
+ "ht": [
+  0,
+  0
+ ],
+ "kickoff": 1788202800000,
+ "ground": "Villa Park",
+ "attendance": 36804,
+ "referee": "Jarred Gillett",
+ "lineups": {
+  "AVL": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     2,
+     3,
+     14,
+     22
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     7,
+     10,
+     53
+    ],
+    [
+     11
+    ]
+   ],
+   "xi": [
+    {
+     "no": 1,
+     "name": "Zion Suzuki",
+     "pos": "G",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 14,
+     "name": "Pau Torres",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 8,
+     "name": "Boubacar Kamara",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 7,
+     "name": "John McGinn",
+     "pos": "M",
+     "iso": "GB-SCT",
+     "country": "Scotland",
+     "c": true
+    },
+    {
+     "no": 2,
+     "name": "Matty Cash",
+     "pos": "D",
+     "iso": "PL",
+     "country": "Poland"
+    },
+    {
+     "no": 11,
+     "name": "Nicolas Jackson",
+     "pos": "F",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 6,
+     "name": "Ross Barkley",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Emiliano Buendía",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 53,
+     "name": "George Hemmings",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 3,
+     "name": "Victor Lindelöf",
+     "pos": "D",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 22,
+     "name": "Ian Maatsen",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    }
+   ],
+   "subs": [
+    {
+     "no": 47,
+     "name": "Alysson",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 17,
+     "name": "Alejandro Garnacho",
+     "pos": "F",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 5,
+     "name": "Tyrone Mings",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 26,
+     "name": "Lamare Bogarde",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 29,
+     "name": "Aaron Wan-Bissaka",
+     "pos": "D",
+     "iso": "CD",
+     "country": "DR Congo"
+    },
+    {
+     "no": 74,
+     "name": "Luka Lynch",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 18,
+     "name": "Tammy Abraham",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 40,
+     "name": "Marco Bizot",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 13,
+     "name": "Matteo Ruggeri",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    }
+   ]
+  },
+  "ARS": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     4,
+     3,
+     6,
+     33
+    ],
+    [
+     41,
+     49
+    ],
+    [
+     7,
+     8,
+     17
+    ],
+    [
+     29
+    ]
+   ],
+   "xi": [
+    {
+     "no": 3,
+     "name": "Cristhian Mosquera",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 8,
+     "name": "Martin Ødegaard",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway",
+     "c": true
+    },
+    {
+     "no": 7,
+     "name": "Bukayo Saka",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 29,
+     "name": "Kai Havertz",
+     "pos": "F",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 49,
+     "name": "Myles Lewis-Skelly",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 33,
+     "name": "Riccardo Calafiori",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 1,
+     "name": "David Raya",
+     "pos": "G",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 4,
+     "name": "Ben White",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 41,
+     "name": "Declan Rice",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Gabriel Magalhães",
+     "pos": "D",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 17,
+     "name": "Christos Tzolis",
+     "pos": "M",
+     "iso": "GR",
+     "country": "Greece"
+    }
+   ],
+   "subs": [
+    {
+     "no": 5,
+     "name": "Piero Hincapié",
+     "pos": "D",
+     "iso": "EC",
+     "country": "Ecuador"
+    },
+    {
+     "no": 20,
+     "name": "Noni Madueke",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 23,
+     "name": "Mikel Merino",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 14,
+     "name": "Viktor Gyökeres",
+     "pos": "F",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 10,
+     "name": "Eberechi Eze",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 36,
+     "name": "Martín Zubimendi",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 15,
+     "name": "Ezri Konsa",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 13,
+     "name": "Kepa Arrizabalaga",
+     "pos": "G",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 39,
+     "name": "Bruno Guimarães",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ARS": {
+   "accurate_pass": 465,
+   "total_pass": 530,
+   "touches": 710,
+   "possession_percentage": 60.8,
+   "interception": 9,
+   "total_clearance": 20,
+   "aerial_won": 14,
+   "duel_lost": 40,
+   "aerial_lost": 9,
+   "duel_won": 51,
+   "fk_foul_lost": 6,
+   "won_tackle": 7,
+   "total_tackle": 13,
+   "total_scoring_att": 7,
+   "blocked_scoring_att": 1,
+   "total_cross": 16,
+   "total_offside": 8,
+   "corner_taken": 4,
+   "touches_in_opp_box": 21,
+   "accurate_cross": 3,
+   "total_yel_card": 1,
+   "big_chance_missed": 1,
+   "ontarget_scoring_att": 2,
+   "big_chance_created": 1
+  },
+  "AVL": {
+   "touches": 493,
+   "total_pass": 339,
+   "possession_percentage": 39.2,
+   "duel_lost": 51,
+   "accurate_pass": 273,
+   "aerial_lost": 14,
+   "touches_in_opp_box": 16,
+   "aerial_won": 9,
+   "duel_won": 40,
+   "total_tackle": 20,
+   "total_scoring_att": 7,
+   "interception": 3,
+   "total_clearance": 19,
+   "won_tackle": 11,
+   "fk_foul_lost": 17,
+   "total_cross": 11,
+   "corner_taken": 2,
+   "accurate_cross": 1,
+   "blocked_scoring_att": 2,
+   "saves": 1,
+   "total_yel_card": 3
+  }
+ },
+ "events": [
+  {
+   "min": "29",
+   "type": "B",
+   "kind": "Y",
+   "team": "ARS",
+   "player": "Christos Tzolis",
+   "no": 17,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Eberechi Eze",
+   "no": 10,
+   "other": "Christos Tzolis",
+   "otherNo": 17,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "59",
+   "type": "G",
+   "kind": "G",
+   "team": "ARS",
+   "player": "Bukayo Saka",
+   "no": 7,
+   "other": "Riccardo Calafiori",
+   "otherNo": 33,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Mikel Merino",
+   "no": 23,
+   "other": "Martin Ødegaard",
+   "otherNo": 8,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Tammy Abraham",
+   "no": 18,
+   "other": "Nicolas Jackson",
+   "otherNo": 11,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Bruno Guimarães",
+   "no": 39,
+   "other": "Myles Lewis-Skelly",
+   "otherNo": 49,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Alysson",
+   "no": 47,
+   "other": "George Hemmings",
+   "otherNo": 53,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Aaron Wan-Bissaka",
+   "no": 29,
+   "other": "Matty Cash",
+   "otherNo": 2,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Alejandro Garnacho",
+   "no": 17,
+   "other": "Ross Barkley",
+   "otherNo": 6,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "79",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Ezri Konsa",
+   "no": 15,
+   "other": "Cristhian Mosquera",
+   "otherNo": 3,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "80",
+   "type": "B",
+   "kind": "Y",
+   "team": "AVL",
+   "player": "Alysson",
+   "no": 47,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "81",
+   "type": "B",
+   "kind": "Y",
+   "team": "AVL",
+   "player": "John McGinn",
+   "no": 7,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "85",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Martín Zubimendi",
+   "no": 36,
+   "other": "Declan Rice",
+   "otherNo": 41,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "90+6",
+   "type": "B",
+   "kind": "Y",
+   "team": "AVL",
+   "player": "Ian Maatsen",
+   "no": 22,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  }
+ ],
+ "updated": 1789003480562
+}

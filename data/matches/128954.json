@@ -1,0 +1,688 @@
+{
+ "id": 128954,
+ "mw": 4,
+ "home": "BOU",
+ "away": "BRE",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+6'00",
+ "score": [
+  2,
+  2
+ ],
+ "ht": [
+  1,
+  1
+ ],
+ "kickoff": 1789221600000,
+ "ground": "Vitality Stadium",
+ "attendance": null,
+ "referee": "Jarred Gillett",
+ "lineups": {
+  "BOU": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     15,
+     5,
+     14,
+     3
+    ],
+    [
+     12,
+     8
+    ],
+    [
+     37,
+     19,
+     16
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 9,
+     "name": "Evanilson",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 37,
+     "name": "Rayan",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 19,
+     "name": "Justin Kluivert",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 5,
+     "name": "James Hill",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 3,
+     "name": "Adrien Truffert",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 12,
+     "name": "Tyler Adams",
+     "pos": "M",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 16,
+     "name": "Marcus Tavernier",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "Djordje Petrovic",
+     "pos": "G",
+     "iso": "RS",
+     "country": "Serbia"
+    },
+    {
+     "no": 8,
+     "name": "Alex Scott",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 15,
+     "name": "Adam Smith",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 14,
+     "name": "António Silva",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal"
+    }
+   ],
+   "subs": [
+    {
+     "no": 10,
+     "name": "Ryan Christie",
+     "pos": "M",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 4,
+     "name": "Lewis Cook",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Julio Soler",
+     "pos": "D",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 7,
+     "name": "David Brooks",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 18,
+     "name": "Bafodé Diakité",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 30,
+     "name": "Álvaro Rodríguez",
+     "pos": "F",
+     "iso": "UY",
+     "country": "Uruguay"
+    },
+    {
+     "no": 11,
+     "name": "Ben Gannon-Doak",
+     "pos": "F",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 20,
+     "name": "Michele Di Gregorio",
+     "pos": "G",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 27,
+     "name": "Alex Tóth",
+     "pos": "M",
+     "iso": "HU",
+     "country": "Hungary"
+    }
+   ]
+  },
+  "BRE": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     2,
+     44,
+     20,
+     23
+    ],
+    [
+     18,
+     27
+    ],
+    [
+     19,
+     6,
+     7
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 1,
+     "name": "Caoimhín Kelleher",
+     "pos": "G",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 23,
+     "name": "Keane Lewis-Potter",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Igor Thiago",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 18,
+     "name": "Mamadou Sangaré",
+     "pos": "M",
+     "iso": "ML",
+     "country": "Mali"
+    },
+    {
+     "no": 2,
+     "name": "Aaron Hickey",
+     "pos": "D",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 19,
+     "name": "Jaidon Anthony",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 44,
+     "name": "Jannik Schuster",
+     "pos": "D",
+     "iso": "AT",
+     "country": "Austria"
+    },
+    {
+     "no": 20,
+     "name": "Kristoffer Ajer",
+     "pos": "D",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 27,
+     "name": "Vitaly Janelt",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany",
+     "c": true
+    },
+    {
+     "no": 6,
+     "name": "Yehor Yarmoliuk",
+     "pos": "M",
+     "iso": "UA",
+     "country": "Ukraine"
+    },
+    {
+     "no": 7,
+     "name": "Kevin Schade",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    }
+   ],
+   "subs": [
+    {
+     "no": 24,
+     "name": "Mikkel Damsgaard",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 3,
+     "name": "Rico Henry",
+     "pos": "D",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 13,
+     "name": "Callum Wilson",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 14,
+     "name": "Fábio Carvalho",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 11,
+     "name": "Dango Ouattara",
+     "pos": "F",
+     "iso": "BF",
+     "country": "Burkina Faso"
+    },
+    {
+     "no": 25,
+     "name": "El Hadji Malick Diouf",
+     "pos": "D",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 12,
+     "name": "Hákon Valdimarsson",
+     "pos": "G",
+     "iso": "IS",
+     "country": "Iceland"
+    },
+    {
+     "no": 39,
+     "name": "Gustavo Nunes",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 33,
+     "name": "Michael Kayode",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "BOU": {
+   "total_pass": 476,
+   "duel_won": 57,
+   "accurate_pass": 391,
+   "aerial_won": 26,
+   "touches": 720,
+   "interception": 21,
+   "possession_percentage": 56.5,
+   "won_tackle": 8,
+   "total_tackle": 14,
+   "duel_lost": 64,
+   "aerial_lost": 25,
+   "total_clearance": 35,
+   "touches_in_opp_box": 28,
+   "big_chance_missed": 4,
+   "total_scoring_att": 20,
+   "accurate_cross": 6,
+   "total_cross": 20,
+   "big_chance_created": 3,
+   "total_offside": 3,
+   "fk_foul_lost": 10,
+   "corner_taken": 2,
+   "blocked_scoring_att": 2,
+   "ontarget_scoring_att": 10,
+   "total_yel_card": 5
+  },
+  "BRE": {
+   "total_cross": 13,
+   "possession_percentage": 43.5,
+   "total_pass": 368,
+   "aerial_lost": 26,
+   "interception": 10,
+   "touches_in_opp_box": 24,
+   "accurate_pass": 260,
+   "total_scoring_att": 8,
+   "touches": 586,
+   "duel_lost": 60,
+   "accurate_cross": 4,
+   "duel_won": 64,
+   "aerial_won": 25,
+   "fk_foul_lost": 13,
+   "total_tackle": 20,
+   "won_tackle": 10,
+   "total_clearance": 35,
+   "total_offside": 1,
+   "ontarget_scoring_att": 2,
+   "big_chance_created": 1,
+   "saves": 8,
+   "total_yel_card": 1,
+   "corner_taken": 1,
+   "blocked_scoring_att": 1
+  }
+ },
+ "events": [
+  {
+   "min": "34",
+   "type": "G",
+   "kind": "G",
+   "team": "BRE",
+   "player": "Kevin Schade",
+   "no": 7,
+   "other": "Yehor Yarmoliuk",
+   "otherNo": 6,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "38",
+   "type": "G",
+   "kind": "G",
+   "team": "BOU",
+   "player": "Justin Kluivert",
+   "no": 19,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "45+3",
+   "type": "B",
+   "kind": "Y",
+   "team": "BRE",
+   "player": "Igor Thiago",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "45+4",
+   "type": "B",
+   "kind": "Y",
+   "team": "BOU",
+   "player": "Marcus Tavernier",
+   "no": 16,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "52",
+   "type": "G",
+   "kind": "G",
+   "team": "BOU",
+   "player": "Marcus Tavernier",
+   "no": 16,
+   "other": "Evanilson",
+   "otherNo": 9,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "56",
+   "type": "G",
+   "kind": "G",
+   "team": "BRE",
+   "player": "Kevin Schade",
+   "no": 7,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "60",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "El Hadji Malick Diouf",
+   "no": 25,
+   "other": "Keane Lewis-Potter",
+   "otherNo": 23,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "60",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Mikkel Damsgaard",
+   "no": 24,
+   "other": "Yehor Yarmoliuk",
+   "otherNo": 6,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "60",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Dango Ouattara",
+   "no": 11,
+   "other": "Jaidon Anthony",
+   "otherNo": 19,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "63",
+   "type": "B",
+   "kind": "Y",
+   "team": "BOU",
+   "player": "James Hill",
+   "no": 5,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "66",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Ryan Christie",
+   "no": 10,
+   "other": "Justin Kluivert",
+   "otherNo": 19,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Michael Kayode",
+   "no": 33,
+   "other": "Aaron Hickey",
+   "otherNo": 2,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Ben Gannon-Doak",
+   "no": 11,
+   "other": "Rayan",
+   "otherNo": 37,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Lewis Cook",
+   "no": 4,
+   "other": "Tyler Adams",
+   "otherNo": 12,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "83",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "David Brooks",
+   "no": 7,
+   "other": "Marcus Tavernier",
+   "otherNo": 16,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "85",
+   "type": "B",
+   "kind": "Y",
+   "team": "BOU",
+   "player": "Lewis Cook",
+   "no": 4,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "87",
+   "type": "B",
+   "kind": "Y",
+   "team": "BOU",
+   "player": "Adam Smith",
+   "no": 15,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "89",
+   "type": "B",
+   "kind": "Y",
+   "team": "BOU",
+   "player": "David Brooks",
+   "no": 7,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "90+1",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Álvaro Rodríguez",
+   "no": 30,
+   "other": "Evanilson",
+   "otherNo": 9,
+   "score": [
+    2,
+    2
+   ]
+  }
+ ],
+ "updated": 1789228845194
+}

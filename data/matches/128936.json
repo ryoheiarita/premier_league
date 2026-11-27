@@ -1,0 +1,642 @@
+{
+ "id": 128936,
+ "mw": 2,
+ "home": "COV",
+ "away": "HUL",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+6'00",
+ "score": [
+  0,
+  1
+ ],
+ "ht": [
+  0,
+  0
+ ],
+ "kickoff": 1788012000000,
+ "ground": "Coventry Building Society Arena",
+ "attendance": 31239,
+ "referee": "Josh Smith",
+ "lineups": {
+  "COV": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     19
+    ],
+    [
+     27,
+     4,
+     24,
+     3
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     18,
+     5,
+     10
+    ],
+    [
+     14
+    ]
+   ],
+   "xi": [
+    {
+     "no": 6,
+     "name": "Matt Grimes",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 3,
+     "name": "Jay Dasilva",
+     "pos": "D",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 8,
+     "name": "Caleb Yirenkyi",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 4,
+     "name": "Bobby Thomas",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Ephron Mason-Clark",
+     "pos": "M",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 14,
+     "name": "Taiwo Awoniyi",
+     "pos": "F",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 5,
+     "name": "Jack Rudoni",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 27,
+     "name": "Milan van Ewijk",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 18,
+     "name": "Loum Tchaouna",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 24,
+     "name": "Aurèle Amenda",
+     "pos": "D",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 19,
+     "name": "Carl Rushworth",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 22,
+     "name": "Joel Latibeaudiere",
+     "pos": "D",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 38,
+     "name": "Gustavo Hamer",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 23,
+     "name": "Brandon Thomas-Asante",
+     "pos": "F",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 29,
+     "name": "Victor Torp",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 7,
+     "name": "Tatsuhiro Sakamoto",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 25,
+     "name": "Dan Bentley",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Ellis Simms",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 2,
+     "name": "Ethan Pinnock",
+     "pos": "D",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 15,
+     "name": "Liam Kitching",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "HUL": {
+   "formation": "5-4-1",
+   "rows": [
+    [
+     19
+    ],
+    [
+     2,
+     6,
+     15,
+     32,
+     3
+    ],
+    [
+     10,
+     27,
+     5,
+     21
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 3,
+     "name": "Ryan Giles",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 27,
+     "name": "Regan Slater",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 2,
+     "name": "Lewie Coyle",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 6,
+     "name": "Semi Ajayi",
+     "pos": "D",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 15,
+     "name": "John Egan",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 5,
+     "name": "Hidemasa Morita",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 10,
+     "name": "Mohamed Belloumi",
+     "pos": "M",
+     "iso": "DZ",
+     "country": "Algeria"
+    },
+    {
+     "no": 32,
+     "name": "Nobel Mendy",
+     "pos": "D",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 19,
+     "name": "Konstantinos Tzolakis",
+     "pos": "G",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 21,
+     "name": "Elliot Stroud",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 9,
+     "name": "Oliver McBurnie",
+     "pos": "F",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    }
+   ],
+   "subs": [
+    {
+     "no": 18,
+     "name": "Cody Drameh",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 22,
+     "name": "Lucas Herrington",
+     "pos": "D",
+     "iso": "AU",
+     "country": "Australia"
+    },
+    {
+     "no": 29,
+     "name": "Lucas Gourna-Douath",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 23,
+     "name": "Matt Targett",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 50,
+     "name": "Mohamed-Ali Cho",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 17,
+     "name": "Paddy McNair",
+     "pos": "D",
+     "iso": "GB-NIR",
+     "country": "Northern Ireland"
+    },
+    {
+     "no": 12,
+     "name": "Dillon Phillips",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 14,
+     "name": "Jens Hjertø-Dahl",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 7,
+     "name": "Liam Millar",
+     "pos": "F",
+     "iso": "CA",
+     "country": "Canada"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "COV": {
+   "total_tackle": 7,
+   "accurate_pass": 501,
+   "total_pass": 584,
+   "touches": 774,
+   "possession_percentage": 68.5,
+   "fk_foul_lost": 11,
+   "won_tackle": 6,
+   "duel_lost": 45,
+   "aerial_won": 17,
+   "total_clearance": 26,
+   "duel_won": 39,
+   "touches_in_opp_box": 20,
+   "blocked_scoring_att": 5,
+   "corner_taken": 6,
+   "aerial_lost": 17,
+   "total_cross": 34,
+   "total_scoring_att": 11,
+   "total_offside": 3,
+   "accurate_cross": 7,
+   "ontarget_scoring_att": 3,
+   "big_chance_missed": 1,
+   "interception": 2,
+   "saves": 1,
+   "total_yel_card": 1
+  },
+  "HUL": {
+   "aerial_lost": 17,
+   "duel_won": 45,
+   "possession_percentage": 31.5,
+   "accurate_pass": 182,
+   "total_pass": 271,
+   "duel_lost": 39,
+   "total_tackle": 15,
+   "touches": 445,
+   "won_tackle": 7,
+   "total_clearance": 32,
+   "aerial_won": 17,
+   "total_cross": 11,
+   "total_yel_card": 4,
+   "fk_foul_lost": 8,
+   "interception": 7,
+   "total_scoring_att": 6,
+   "saves": 3,
+   "touches_in_opp_box": 13,
+   "corner_taken": 2,
+   "ontarget_scoring_att": 2,
+   "accurate_cross": 1,
+   "big_chance_created": 1
+  }
+ },
+ "events": [
+  {
+   "min": "10",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Lewie Coyle",
+   "no": 2,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Lucas Gourna-Douath",
+   "no": 29,
+   "other": "Hidemasa Morita",
+   "otherNo": 5,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Cody Drameh",
+   "no": 18,
+   "other": "Lewie Coyle",
+   "otherNo": 2,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "51",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Regan Slater",
+   "no": 27,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "54",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Elliot Stroud",
+   "no": 21,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "58",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Brandon Thomas-Asante",
+   "no": 23,
+   "other": "Ephron Mason-Clark",
+   "otherNo": 10,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "59",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Tatsuhiro Sakamoto",
+   "no": 7,
+   "other": "Loum Tchaouna",
+   "otherNo": 18,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "59",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Lucas Herrington",
+   "no": 22,
+   "other": "Nobel Mendy",
+   "otherNo": 32,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "59",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Liam Millar",
+   "no": 7,
+   "other": "Elliot Stroud",
+   "otherNo": 21,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "68",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Oliver McBurnie",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Victor Torp",
+   "no": 29,
+   "other": "Caleb Yirenkyi",
+   "otherNo": 8,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Gustavo Hamer",
+   "no": 38,
+   "other": "Jack Rudoni",
+   "otherNo": 5,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Ethan Pinnock",
+   "no": 2,
+   "other": "Bobby Thomas",
+   "otherNo": 4,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "82",
+   "type": "G",
+   "kind": "G",
+   "team": "HUL",
+   "player": "Liam Millar",
+   "no": 7,
+   "other": "Mohamed Belloumi",
+   "otherNo": 10,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "83",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Mohamed-Ali Cho",
+   "no": 50,
+   "other": "Mohamed Belloumi",
+   "otherNo": 10,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "84",
+   "type": "B",
+   "kind": "Y",
+   "team": "COV",
+   "player": "Aurèle Amenda",
+   "no": 24,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  }
+ ],
+ "updated": 1788068128362
+}

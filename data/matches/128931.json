@@ -1,0 +1,717 @@
+{
+ "id": 128931,
+ "mw": 1,
+ "home": "NEW",
+ "away": "LIV",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+10'00",
+ "score": [
+  2,
+  2
+ ],
+ "ht": [
+  1,
+  0
+ ],
+ "kickoff": 1787499000000,
+ "ground": "St. James' Park",
+ "attendance": 52630,
+ "referee": "Stuart Attwell",
+ "lineups": {
+  "NEW": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     21
+    ],
+    [
+     37,
+     12,
+     4,
+     3
+    ],
+    [
+     14,
+     67
+    ],
+    [
+     19,
+     9,
+     11
+    ],
+    [
+     10
+    ]
+   ],
+   "xi": [
+    {
+     "no": 10,
+     "name": "William Osula",
+     "pos": "F",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 9,
+     "name": "Yoane Wissa",
+     "pos": "M",
+     "iso": "CD",
+     "country": "DR Congo"
+    },
+    {
+     "no": 21,
+     "name": "Lukás Hornícek",
+     "pos": "G",
+     "iso": "CZ",
+     "country": "Czech Republic"
+    },
+    {
+     "no": 3,
+     "name": "Lewis Hall",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 67,
+     "name": "Lewis Miley",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 12,
+     "name": "Malick Thiaw",
+     "pos": "D",
+     "iso": "DE",
+     "country": "Germany",
+     "c": true
+    },
+    {
+     "no": 4,
+     "name": "Sven Botman",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 11,
+     "name": "Harvey Barnes",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 14,
+     "name": "Sean Steur",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 37,
+     "name": "Amar Dedic",
+     "pos": "D",
+     "iso": "BA",
+     "country": "Bosnia & Herzegovina"
+    },
+    {
+     "no": 19,
+     "name": "Anthony Elanga",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    }
+   ],
+   "subs": [
+    {
+     "no": 23,
+     "name": "Jacob Murphy",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 5,
+     "name": "Fabian Schär",
+     "pos": "D",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 17,
+     "name": "Bazoumana Touré",
+     "pos": "F",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 51,
+     "name": "Leo Shahar",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 27,
+     "name": "Nick Woltemade",
+     "pos": "F",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 8,
+     "name": "Aladji Bamba",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 28,
+     "name": "Joe Willock",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 41,
+     "name": "Jacob Ramsey",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 24,
+     "name": "Ewen Jaouen",
+     "pos": "G",
+     "iso": "FR",
+     "country": "France"
+    }
+   ]
+  },
+  "LIV": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     30,
+     5,
+     4,
+     6
+    ],
+    [
+     8,
+     38
+    ],
+    [
+     73,
+     7,
+     18
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 1,
+     "name": "Alisson Becker",
+     "pos": "G",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 8,
+     "name": "Dominik Szoboszlai",
+     "pos": "M",
+     "iso": "HU",
+     "country": "Hungary"
+    },
+    {
+     "no": 9,
+     "name": "Alexander Isak",
+     "pos": "F",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 6,
+     "name": "Milos Kerkez",
+     "pos": "D",
+     "iso": "HU",
+     "country": "Hungary"
+    },
+    {
+     "no": 73,
+     "name": "Rio Ngumoha",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 4,
+     "name": "Virgil van Dijk",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands",
+     "c": true
+    },
+    {
+     "no": 5,
+     "name": "Jérémy Jacquet",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 30,
+     "name": "Jeremie Frimpong",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 38,
+     "name": "Ryan Gravenberch",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 18,
+     "name": "Cody Gakpo",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 7,
+     "name": "Florian Wirtz",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    }
+   ],
+   "subs": [
+    {
+     "no": 21,
+     "name": "Kostas Tsimikas",
+     "pos": "D",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 3,
+     "name": "Wataru Endo",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 10,
+     "name": "Alexis Mac Allister",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 53,
+     "name": "James McConnell",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 23,
+     "name": "Víctor Muñoz",
+     "pos": "F",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 25,
+     "name": "Giorgi Mamardashvili",
+     "pos": "G",
+     "iso": "GE",
+     "country": "Georgia"
+    },
+    {
+     "no": 42,
+     "name": "Trey Nyoni",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 33,
+     "name": "Ronald Araujo",
+     "pos": "D",
+     "iso": "UY",
+     "country": "Uruguay"
+    },
+    {
+     "no": 67,
+     "name": "Lewis Koumas",
+     "pos": "F",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "LIV": {
+   "accurate_pass": 370,
+   "possession_percentage": 60.9,
+   "total_pass": 440,
+   "touches": 651,
+   "fk_foul_lost": 15,
+   "duel_lost": 48,
+   "aerial_lost": 11,
+   "total_clearance": 18,
+   "blocked_scoring_att": 16,
+   "touches_in_opp_box": 36,
+   "total_scoring_att": 27,
+   "duel_won": 50,
+   "aerial_won": 13,
+   "won_tackle": 9,
+   "total_tackle": 16,
+   "total_cross": 27,
+   "corner_taken": 6,
+   "accurate_cross": 7,
+   "ontarget_scoring_att": 7,
+   "interception": 6,
+   "saves": 3,
+   "total_yel_card": 3,
+   "total_offside": 1,
+   "big_chance_missed": 2
+  },
+  "NEW": {
+   "touches": 500,
+   "total_pass": 291,
+   "total_clearance": 41,
+   "accurate_pass": 222,
+   "duel_won": 47,
+   "possession_percentage": 39.1,
+   "aerial_won": 11,
+   "touches_in_opp_box": 16,
+   "duel_lost": 49,
+   "aerial_lost": 13,
+   "total_tackle": 18,
+   "won_tackle": 6,
+   "ontarget_scoring_att": 4,
+   "total_scoring_att": 13,
+   "big_chance_created": 3,
+   "fk_foul_lost": 16,
+   "saves": 5,
+   "total_cross": 8,
+   "corner_taken": 2,
+   "blocked_scoring_att": 4,
+   "total_yel_card": 5,
+   "interception": 4,
+   "accurate_cross": 1,
+   "big_chance_missed": 2,
+   "total_offside": 2
+  }
+ },
+ "events": [
+  {
+   "min": "05",
+   "type": "G",
+   "kind": "G",
+   "team": "NEW",
+   "player": "Anthony Elanga",
+   "no": 19,
+   "other": "William Osula",
+   "otherNo": 10,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "25",
+   "type": "B",
+   "kind": "Y",
+   "team": "NEW",
+   "player": "Yoane Wissa",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "30",
+   "type": "B",
+   "kind": "Y",
+   "team": "LIV",
+   "player": "Milos Kerkez",
+   "no": 6,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "30",
+   "type": "B",
+   "kind": "Y",
+   "team": "LIV",
+   "player": "Jeremie Frimpong",
+   "no": 30,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "34",
+   "type": "B",
+   "kind": "Y",
+   "team": "NEW",
+   "player": "Lewis Miley",
+   "no": 67,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "55",
+   "type": "G",
+   "kind": "G",
+   "team": "LIV",
+   "player": "Cody Gakpo",
+   "no": 18,
+   "other": "Ryan Gravenberch",
+   "otherNo": 38,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "56",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Jacob Ramsey",
+   "no": 41,
+   "other": "Sean Steur",
+   "otherNo": 14,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "56",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Joe Willock",
+   "no": 28,
+   "other": "William Osula",
+   "otherNo": 10,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "57",
+   "type": "G",
+   "kind": "G",
+   "team": "NEW",
+   "player": "Joe Willock",
+   "no": 28,
+   "other": "Yoane Wissa",
+   "otherNo": 9,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "LIV",
+   "player": "Víctor Muñoz",
+   "no": 23,
+   "other": "Rio Ngumoha",
+   "otherNo": 73,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "LIV",
+   "player": "Alexis Mac Allister",
+   "no": 10,
+   "other": "Florian Wirtz",
+   "otherNo": 7,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "65",
+   "type": "B",
+   "kind": "Y",
+   "team": "NEW",
+   "player": "Jacob Ramsey",
+   "no": 41,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "70",
+   "type": "S",
+   "kind": null,
+   "team": "LIV",
+   "player": "Ronald Araujo",
+   "no": 33,
+   "other": "Jérémy Jacquet",
+   "otherNo": 5,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "76",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Aladji Bamba",
+   "no": 8,
+   "other": "Lewis Miley",
+   "otherNo": 67,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "76",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Jacob Murphy",
+   "no": 23,
+   "other": "Anthony Elanga",
+   "otherNo": 19,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "LIV",
+   "player": "Lewis Koumas",
+   "no": 67,
+   "other": "Ryan Gravenberch",
+   "otherNo": 38,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "79",
+   "type": "B",
+   "kind": "Y",
+   "team": "NEW",
+   "player": "Jacob Murphy",
+   "no": 23,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "90",
+   "type": "B",
+   "kind": "Y",
+   "team": "LIV",
+   "player": "Virgil van Dijk",
+   "no": 4,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "90+3",
+   "type": "B",
+   "kind": "Y",
+   "team": "NEW",
+   "player": "Lukás Hornícek",
+   "no": 21,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "90+5",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Fabian Schär",
+   "no": 5,
+   "other": "Yoane Wissa",
+   "otherNo": 9,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "90+9",
+   "type": "P",
+   "kind": "P",
+   "team": "LIV",
+   "player": "Dominik Szoboszlai",
+   "no": 8,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    2
+   ]
+  }
+ ],
+ "updated": 1787506122689
+}

@@ -1,0 +1,562 @@
+{
+ "id": 128971,
+ "mw": 5,
+ "home": "NFO",
+ "away": "COV",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+7'00",
+ "score": [
+  0,
+  1
+ ],
+ "ht": [
+  0,
+  0
+ ],
+ "kickoff": 1789835400000,
+ "ground": "The City Ground",
+ "attendance": 30666,
+ "referee": "Jarred Gillett",
+ "lineups": {
+  "NFO": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     26
+    ],
+    [
+     23,
+     2,
+     5
+    ],
+    [
+     27,
+     24,
+     21,
+     3
+    ],
+    [
+     10,
+     14
+    ],
+    [
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 14,
+     "name": "Dan Ndoye",
+     "pos": "F",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 21,
+     "name": "Xaver Schlager",
+     "pos": "M",
+     "iso": "AT",
+     "country": "Austria"
+    },
+    {
+     "no": 19,
+     "name": "Liam Delap",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 2,
+     "name": "Ousmane Diomande",
+     "pos": "D",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 3,
+     "name": "Neco Williams",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 27,
+     "name": "Daniel Muñoz",
+     "pos": "M",
+     "iso": "CO",
+     "country": "Colombia"
+    },
+    {
+     "no": 26,
+     "name": "Matz Sels",
+     "pos": "G",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 23,
+     "name": "Jair Cunha",
+     "pos": "D",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 5,
+     "name": "Murillo",
+     "pos": "D",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 10,
+     "name": "Morgan Gibbs-White",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 24,
+     "name": "James McAtee",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 8,
+     "name": "Nicolás Domínguez",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 11,
+     "name": "Igor Jesus",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 7,
+     "name": "Callum Hudson-Odoi",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 22,
+     "name": "Ryan Yates",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Ibrahim Sangaré",
+     "pos": "M",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 34,
+     "name": "Ola Aina",
+     "pos": "D",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 12,
+     "name": "John Victor",
+     "pos": "G",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 9,
+     "name": "Chris Wood",
+     "pos": "F",
+     "iso": "NZ",
+     "country": "New Zealand"
+    },
+    {
+     "no": 25,
+     "name": "Luca Netz",
+     "pos": "D",
+     "iso": "DE",
+     "country": "Germany"
+    }
+   ]
+  },
+  "COV": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     19
+    ],
+    [
+     12,
+     4,
+     2
+    ],
+    [
+     8,
+     16,
+     6,
+     3
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     23
+    ]
+   ],
+   "xi": [
+    {
+     "no": 10,
+     "name": "Ephron Mason-Clark",
+     "pos": "F",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 12,
+     "name": "Stephen Mfuni",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 19,
+     "name": "Carl Rushworth",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 3,
+     "name": "Jay Dasilva",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 4,
+     "name": "Bobby Thomas",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 5,
+     "name": "Jack Rudoni",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Caleb Yirenkyi",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 16,
+     "name": "Frank Onyeka",
+     "pos": "M",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 2,
+     "name": "Ethan Pinnock",
+     "pos": "D",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 6,
+     "name": "Matt Grimes",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 23,
+     "name": "Brandon Thomas-Asante",
+     "pos": "F",
+     "iso": "GH",
+     "country": "Ghana"
+    }
+   ],
+   "subs": [
+    {
+     "no": 38,
+     "name": "Gustavo Hamer",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 17,
+     "name": "Loum Tchaouna",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 9,
+     "name": "Ellis Simms",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 29,
+     "name": "Victor Torp",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 49,
+     "name": "Sidiki Cherif",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 7,
+     "name": "Tatsuhiro Sakamoto",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 34,
+     "name": "Yann Gboho",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 22,
+     "name": "Joel Latibeaudiere",
+     "pos": "D",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 25,
+     "name": "Dan Bentley",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "COV": {
+   "accurate_pass": 233,
+   "aerial_won": 21,
+   "saves": 2,
+   "touches": 491,
+   "total_pass": 308,
+   "duel_won": 48,
+   "total_clearance": 38,
+   "possession_percentage": 37.4,
+   "total_tackle": 11,
+   "duel_lost": 46,
+   "total_scoring_att": 10,
+   "touches_in_opp_box": 13,
+   "interception": 16,
+   "won_tackle": 4,
+   "total_cross": 13,
+   "aerial_lost": 20,
+   "fk_foul_lost": 10,
+   "ontarget_scoring_att": 3,
+   "accurate_cross": 4,
+   "blocked_scoring_att": 1,
+   "corner_taken": 2,
+   "total_offside": 2,
+   "big_chance_created": 1
+  },
+  "NFO": {
+   "touches_in_opp_box": 31,
+   "accurate_pass": 427,
+   "total_cross": 31,
+   "total_scoring_att": 24,
+   "possession_percentage": 62.6,
+   "duel_lost": 48,
+   "ontarget_scoring_att": 3,
+   "touches": 706,
+   "aerial_lost": 21,
+   "total_pass": 506,
+   "won_tackle": 7,
+   "total_tackle": 9,
+   "duel_won": 47,
+   "total_clearance": 26,
+   "fk_foul_lost": 12,
+   "aerial_won": 21,
+   "accurate_cross": 9,
+   "blocked_scoring_att": 12,
+   "saves": 2,
+   "interception": 2,
+   "total_offside": 2,
+   "corner_taken": 6,
+   "total_yel_card": 2,
+   "big_chance_created": 1,
+   "big_chance_missed": 1
+  }
+ },
+ "events": [
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Loum Tchaouna",
+   "no": 17,
+   "other": "Ephron Mason-Clark",
+   "otherNo": 10,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "55",
+   "type": "G",
+   "kind": "G",
+   "team": "COV",
+   "player": "Jay Dasilva",
+   "no": 3,
+   "other": "Carl Rushworth",
+   "otherNo": 19,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "59",
+   "type": "B",
+   "kind": "Y",
+   "team": "NFO",
+   "player": "Liam Delap",
+   "no": 19,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "59",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Igor Jesus",
+   "no": 11,
+   "other": "Dan Ndoye",
+   "otherNo": 14,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "73",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Chris Wood",
+   "no": 9,
+   "other": "Ousmane Diomande",
+   "otherNo": 2,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "74",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Ellis Simms",
+   "no": 9,
+   "other": "Jack Rudoni",
+   "otherNo": 5,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "83",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Luca Netz",
+   "no": 25,
+   "other": "Daniel Muñoz",
+   "otherNo": 27,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "83",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Ibrahim Sangaré",
+   "no": 6,
+   "other": "James McAtee",
+   "otherNo": 24,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "90+1",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Joel Latibeaudiere",
+   "no": 22,
+   "other": "Caleb Yirenkyi",
+   "otherNo": 8,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "90+4",
+   "type": "B",
+   "kind": "Y",
+   "team": "NFO",
+   "player": "Jair Cunha",
+   "no": 23,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  }
+ ],
+ "updated": 1789842389137
+}

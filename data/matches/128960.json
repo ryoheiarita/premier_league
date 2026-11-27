@@ -1,0 +1,565 @@
+{
+ "id": 128960,
+ "mw": 4,
+ "home": "MUN",
+ "away": "MCI",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+6'00",
+ "score": [
+  0,
+  1
+ ],
+ "ht": [
+  0,
+  0
+ ],
+ "kickoff": 1789313400000,
+ "ground": "Old Trafford",
+ "attendance": 74161,
+ "referee": "Michael Oliver",
+ "lineups": {
+  "MUN": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     2,
+     5,
+     6,
+     13
+    ],
+    [
+     18,
+     37
+    ],
+    [
+     19,
+     8,
+     9
+    ],
+    [
+     10
+    ]
+   ],
+   "xi": [
+    {
+     "no": 37,
+     "name": "Kobbie Mainoo",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 18,
+     "name": "Youri Tielemans",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 1,
+     "name": "Senne Lammens",
+     "pos": "G",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 6,
+     "name": "Lisandro Martínez",
+     "pos": "D",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 5,
+     "name": "Harry Maguire",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Bruno Fernandes",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal",
+     "c": true
+    },
+    {
+     "no": 2,
+     "name": "Diogo Dalot",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 19,
+     "name": "Bryan Mbeumo",
+     "pos": "M",
+     "iso": "CM",
+     "country": "Cameroon"
+    },
+    {
+     "no": 9,
+     "name": "Marcus Rashford",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Matheus Cunha",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 13,
+     "name": "Patrick Dorgu",
+     "pos": "D",
+     "iso": "DK",
+     "country": "Denmark"
+    }
+   ],
+   "subs": [
+    {
+     "no": 7,
+     "name": "Mason Mount",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 12,
+     "name": "Karl Darlow",
+     "pos": "G",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 26,
+     "name": "Ayden Heaven",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 11,
+     "name": "Joshua Zirkzee",
+     "pos": "F",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 30,
+     "name": "Benjamin Sesko",
+     "pos": "F",
+     "iso": "SI",
+     "country": "Slovenia"
+    },
+    {
+     "no": 15,
+     "name": "Leny Yoro",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 17,
+     "name": "Andrey Santos",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 3,
+     "name": "Noussair Mazraoui",
+     "pos": "D",
+     "iso": "MA",
+     "country": "Morocco"
+    },
+    {
+     "no": 31,
+     "name": "Shea Lacey",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "MCI": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     27,
+     6,
+     3,
+     24
+    ],
+    [
+     5,
+     17
+    ],
+    [
+     47,
+     10,
+     42
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 5,
+     "name": "Elliot Anderson",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Erling Haaland",
+     "pos": "F",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 10,
+     "name": "Rayan Cherki",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 17,
+     "name": "Enzo Fernández",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 27,
+     "name": "Matheus Nunes",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 6,
+     "name": "Marc Guéhi",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "Gianluigi Donnarumma",
+     "pos": "G",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 47,
+     "name": "Phil Foden",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 42,
+     "name": "Antoine Semenyo",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 3,
+     "name": "Rúben Dias",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal",
+     "c": true
+    },
+    {
+     "no": 24,
+     "name": "Josko Gvardiol",
+     "pos": "D",
+     "iso": "HR",
+     "country": "Croatia"
+    }
+   ],
+   "subs": [
+    {
+     "no": 37,
+     "name": "Allan",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 7,
+     "name": "Iliman Ndiaye",
+     "pos": "F",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 28,
+     "name": "Gerónimo Rulli",
+     "pos": "G",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 8,
+     "name": "Mateo Kovacic",
+     "pos": "M",
+     "iso": "HR",
+     "country": "Croatia"
+    },
+    {
+     "no": 45,
+     "name": "Abdukodir Khusanov",
+     "pos": "D",
+     "iso": "UZ",
+     "country": "Uzbekistan"
+    },
+    {
+     "no": 32,
+     "name": "Ayyoub Bouaddi",
+     "pos": "M",
+     "iso": "MA",
+     "country": "Morocco"
+    },
+    {
+     "no": 33,
+     "name": "Nico O'Reilly",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 22,
+     "name": "Vitor Reis",
+     "pos": "D",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 82,
+     "name": "Rico Lewis",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "MCI": {
+   "accurate_pass": 326,
+   "total_tackle": 13,
+   "duel_won": 52,
+   "won_tackle": 8,
+   "total_pass": 396,
+   "touches": 576,
+   "possession_percentage": 45.4,
+   "duel_lost": 46,
+   "total_cross": 14,
+   "total_offside": 1,
+   "corner_taken": 7,
+   "total_scoring_att": 6,
+   "blocked_scoring_att": 3,
+   "aerial_won": 12,
+   "accurate_cross": 3,
+   "touches_in_opp_box": 16,
+   "saves": 3,
+   "fk_foul_lost": 10,
+   "interception": 9,
+   "total_clearance": 25,
+   "total_red_card": 1,
+   "aerial_lost": 10,
+   "ontarget_scoring_att": 2,
+   "big_chance_created": 1,
+   "big_chance_missed": 1,
+   "total_yel_card": 2
+  },
+  "MUN": {
+   "possession_percentage": 54.6,
+   "touches": 651,
+   "accurate_pass": 411,
+   "total_pass": 472,
+   "duel_lost": 52,
+   "fk_foul_lost": 17,
+   "interception": 8,
+   "duel_won": 46,
+   "total_tackle": 18,
+   "total_clearance": 14,
+   "aerial_lost": 12,
+   "total_scoring_att": 16,
+   "ontarget_scoring_att": 3,
+   "accurate_cross": 6,
+   "total_cross": 26,
+   "total_offside": 4,
+   "won_tackle": 10,
+   "touches_in_opp_box": 27,
+   "blocked_scoring_att": 4,
+   "aerial_won": 10,
+   "corner_taken": 6,
+   "saves": 1,
+   "total_yel_card": 1,
+   "big_chance_missed": 1,
+   "big_chance_created": 1
+  }
+ },
+ "events": [
+  {
+   "min": "23",
+   "type": "B",
+   "kind": "R",
+   "team": "MCI",
+   "player": "Phil Foden",
+   "no": 47,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45+1",
+   "type": "B",
+   "kind": "Y",
+   "team": "MCI",
+   "player": null,
+   "no": null,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "MCI",
+   "player": "Iliman Ndiaye",
+   "no": 7,
+   "other": "Rayan Cherki",
+   "otherNo": 10,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "60",
+   "type": "G",
+   "kind": "G",
+   "team": "MCI",
+   "player": "Erling Haaland",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "67",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Benjamin Sesko",
+   "no": 30,
+   "other": "Youri Tielemans",
+   "otherNo": 18,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "79",
+   "type": "B",
+   "kind": "Y",
+   "team": "MCI",
+   "player": "Josko Gvardiol",
+   "no": 24,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "80",
+   "type": "B",
+   "kind": "Y",
+   "team": "MCI",
+   "player": "Enzo Fernández",
+   "no": 17,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "81",
+   "type": "B",
+   "kind": "Y",
+   "team": "MUN",
+   "player": "Harry Maguire",
+   "no": 5,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "MCI",
+   "player": "Nico O'Reilly",
+   "no": 33,
+   "other": "Enzo Fernández",
+   "otherNo": 17,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "83",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Joshua Zirkzee",
+   "no": 11,
+   "other": "Marcus Rashford",
+   "otherNo": 9,
+   "score": [
+    0,
+    1
+   ]
+  }
+ ],
+ "updated": 1789320315850
+}

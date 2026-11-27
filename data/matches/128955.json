@@ -1,0 +1,716 @@
+{
+ "id": 128955,
+ "mw": 4,
+ "home": "CHE",
+ "away": "HUL",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+7'00",
+ "score": [
+  2,
+  2
+ ],
+ "ht": [
+  1,
+  2
+ ],
+ "kickoff": 1789221600000,
+ "ground": "Stamford Bridge",
+ "attendance": 39352,
+ "referee": "Farai Hallam",
+ "lineups": {
+  "CHE": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     27,
+     3,
+     6,
+     21
+    ],
+    [
+     24,
+     45
+    ],
+    [
+     7,
+     10,
+     17
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 7,
+     "name": "Pedro Neto",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 9,
+     "name": "João Pedro",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 45,
+     "name": "Roméo Lavia",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 1,
+     "name": "Emiliano Martínez",
+     "pos": "G",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 17,
+     "name": "Morgan Rogers",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 27,
+     "name": "Malo Gusto",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 3,
+     "name": "Wesley Fofana",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 24,
+     "name": "Reece James",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 10,
+     "name": "Cole Palmer",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 21,
+     "name": "Jorrel Hato",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 6,
+     "name": "Levi Colwill",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 39,
+     "name": "Mike Penders",
+     "pos": "G",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 4,
+     "name": "Valentín Barco",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 29,
+     "name": "Pep Chavarría",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 18,
+     "name": "Danny Welbeck",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 34,
+     "name": "Josh Acheampong",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 41,
+     "name": "Estêvão",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 11,
+     "name": "Jamie Gittens",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 23,
+     "name": "Geovany Quenda",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 5,
+     "name": "Maxence Lacroix",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    }
+   ]
+  },
+  "HUL": {
+   "formation": "5-4-1",
+   "rows": [
+    [
+     19
+    ],
+    [
+     2,
+     6,
+     15,
+     32,
+     3
+    ],
+    [
+     10,
+     25,
+     27,
+     21
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 21,
+     "name": "Elliot Stroud",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 10,
+     "name": "Mohamed Belloumi",
+     "pos": "M",
+     "iso": "DZ",
+     "country": "Algeria"
+    },
+    {
+     "no": 6,
+     "name": "Semi Ajayi",
+     "pos": "D",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 25,
+     "name": "Matt Crooks",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 15,
+     "name": "John Egan",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 19,
+     "name": "Konstantinos Tzolakis",
+     "pos": "G",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 9,
+     "name": "Oliver McBurnie",
+     "pos": "F",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 2,
+     "name": "Lewie Coyle",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 3,
+     "name": "Ryan Giles",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 32,
+     "name": "Nobel Mendy",
+     "pos": "D",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 27,
+     "name": "Regan Slater",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 29,
+     "name": "Lucas Gourna-Douath",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 50,
+     "name": "Mohamed-Ali Cho",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 7,
+     "name": "Sorba Thomas",
+     "pos": "F",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 18,
+     "name": "Brooke Norton-Cuffy",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 12,
+     "name": "Dillon Phillips",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 23,
+     "name": "Matt Targett",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 22,
+     "name": "Lucas Herrington",
+     "pos": "D",
+     "iso": "AU",
+     "country": "Australia"
+    },
+    {
+     "no": 47,
+     "name": "Robinio Vaz",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 42,
+     "name": "Tim Iroegbunam",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "CHE": {
+   "touches": 762,
+   "possession_percentage": 67.7,
+   "accurate_pass": 479,
+   "duel_lost": 38,
+   "aerial_lost": 13,
+   "total_pass": 552,
+   "duel_won": 44,
+   "aerial_won": 15,
+   "total_tackle": 10,
+   "touches_in_opp_box": 36,
+   "ontarget_scoring_att": 7,
+   "total_clearance": 15,
+   "total_scoring_att": 11,
+   "corner_taken": 10,
+   "total_cross": 28,
+   "accurate_cross": 6,
+   "interception": 12,
+   "won_tackle": 3,
+   "fk_foul_lost": 7,
+   "total_offside": 1,
+   "blocked_scoring_att": 1,
+   "saves": 3,
+   "big_chance_created": 2,
+   "total_yel_card": 1,
+   "big_chance_missed": 1
+  },
+  "HUL": {
+   "aerial_won": 13,
+   "total_pass": 258,
+   "duel_lost": 44,
+   "touches": 449,
+   "possession_percentage": 32.3,
+   "accurate_pass": 179,
+   "duel_won": 38,
+   "fk_foul_lost": 11,
+   "total_clearance": 32,
+   "total_tackle": 17,
+   "aerial_lost": 15,
+   "corner_taken": 3,
+   "touches_in_opp_box": 16,
+   "total_scoring_att": 13,
+   "total_cross": 12,
+   "blocked_scoring_att": 4,
+   "interception": 9,
+   "won_tackle": 9,
+   "total_yel_card": 4,
+   "saves": 5,
+   "accurate_cross": 7,
+   "ontarget_scoring_att": 5,
+   "big_chance_created": 3,
+   "big_chance_missed": 3,
+   "total_offside": 1
+  }
+ },
+ "events": [
+  {
+   "min": "07",
+   "type": "G",
+   "kind": "G",
+   "team": "CHE",
+   "player": "Morgan Rogers",
+   "no": 17,
+   "other": "João Pedro",
+   "otherNo": 9,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "17",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Oliver McBurnie",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "28",
+   "type": "G",
+   "kind": "G",
+   "team": "HUL",
+   "player": "Mohamed Belloumi",
+   "no": 10,
+   "other": "Ryan Giles",
+   "otherNo": 3,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "34",
+   "type": "G",
+   "kind": "G",
+   "team": "HUL",
+   "player": "Mohamed Belloumi",
+   "no": 10,
+   "other": "Oliver McBurnie",
+   "otherNo": 9,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Pep Chavarría",
+   "no": 29,
+   "other": "Jorrel Hato",
+   "otherNo": 21,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "50",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "John Egan",
+   "no": 15,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "52",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Matt Crooks",
+   "no": 25,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "59",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Lucas Herrington",
+   "no": 22,
+   "other": "Nobel Mendy",
+   "otherNo": 32,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "60",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Sorba Thomas",
+   "no": 7,
+   "other": "Elliot Stroud",
+   "otherNo": 21,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "60",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Mohamed-Ali Cho",
+   "no": 50,
+   "other": "Mohamed Belloumi",
+   "otherNo": 10,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "66",
+   "type": "G",
+   "kind": "G",
+   "team": "CHE",
+   "player": "João Pedro",
+   "no": 9,
+   "other": "Cole Palmer",
+   "otherNo": 10,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "69",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Tim Iroegbunam",
+   "no": 42,
+   "other": "Matt Crooks",
+   "otherNo": 25,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "70",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Valentín Barco",
+   "no": 4,
+   "other": "Roméo Lavia",
+   "otherNo": 45,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Danny Welbeck",
+   "no": 18,
+   "other": "Malo Gusto",
+   "otherNo": 27,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "80",
+   "type": "B",
+   "kind": "Y",
+   "team": "CHE",
+   "player": "Valentín Barco",
+   "no": 4,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Robinio Vaz",
+   "no": 47,
+   "other": "Oliver McBurnie",
+   "otherNo": 9,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Brooke Norton-Cuffy",
+   "no": 18,
+   "other": "Lewie Coyle",
+   "otherNo": 2,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "86",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Estêvão",
+   "no": 41,
+   "other": "Pedro Neto",
+   "otherNo": 7,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "86",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Maxence Lacroix",
+   "no": 5,
+   "other": "Wesley Fofana",
+   "otherNo": 3,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "88",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Tim Iroegbunam",
+   "no": 42,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "90+6",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Brooke Norton-Cuffy",
+   "no": 18,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    2
+   ]
+  }
+ ],
+ "updated": 1789228553526
+}

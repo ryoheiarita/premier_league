@@ -1,0 +1,676 @@
+{
+ "id": 128961,
+ "mw": 4,
+ "home": "SUN",
+ "away": "ARS",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+9'00",
+ "score": [
+  0,
+  2
+ ],
+ "ht": [
+  0,
+  0
+ ],
+ "kickoff": 1789239600000,
+ "ground": "Stadium of Light",
+ "attendance": null,
+ "referee": "John Brooks",
+ "lineups": {
+  "SUN": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     22
+    ],
+    [
+     20,
+     4,
+     5,
+     17
+    ],
+    [
+     34,
+     27
+    ],
+    [
+     12,
+     28,
+     10
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 22,
+     "name": "Robin Roefs",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 5,
+     "name": "Dan Ballard",
+     "pos": "D",
+     "iso": "GB-NIR",
+     "country": "Northern Ireland"
+    },
+    {
+     "no": 9,
+     "name": "Brian Brobbey",
+     "pos": "F",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 28,
+     "name": "Enzo Le Fée",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 20,
+     "name": "Nordi Mukiele",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 12,
+     "name": "Thomas Meunier",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 17,
+     "name": "Reinildo Mandava",
+     "pos": "D",
+     "iso": "MZ",
+     "country": "Mozambique"
+    },
+    {
+     "no": 27,
+     "name": "Noah Sadiki",
+     "pos": "M",
+     "iso": "CD",
+     "country": "DR Congo"
+    },
+    {
+     "no": 10,
+     "name": "Nilson Angulo",
+     "pos": "M",
+     "iso": "EC",
+     "country": "Ecuador"
+    },
+    {
+     "no": 4,
+     "name": "Kevin Danso",
+     "pos": "D",
+     "iso": "AT",
+     "country": "Austria"
+    },
+    {
+     "no": 34,
+     "name": "Granit Xhaka",
+     "pos": "M",
+     "iso": "CH",
+     "country": "Switzerland",
+     "c": true
+    }
+   ],
+   "subs": [
+    {
+     "no": 13,
+     "name": "Luke O'Nien",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "Chemsdine Talbi",
+     "pos": "F",
+     "iso": "MA",
+     "country": "Morocco"
+    },
+    {
+     "no": 31,
+     "name": "Melker Ellborg",
+     "pos": "G",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 32,
+     "name": "Trai Hume",
+     "pos": "D",
+     "iso": "GB-NIR",
+     "country": "Northern Ireland"
+    },
+    {
+     "no": 6,
+     "name": "Dayann Méthalie",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 11,
+     "name": "Chris Rigg",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 18,
+     "name": "Wilson Isidor",
+     "pos": "F",
+     "iso": "HT",
+     "country": "Haiti"
+    },
+    {
+     "no": 39,
+     "name": "Malick Fofana",
+     "pos": "F",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 15,
+     "name": "Omar Alderete",
+     "pos": "D",
+     "iso": "PY",
+     "country": "Paraguay"
+    }
+   ]
+  },
+  "ARS": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     4,
+     15,
+     6,
+     33
+    ],
+    [
+     41,
+     49
+    ],
+    [
+     7,
+     8,
+     17
+    ],
+    [
+     29
+    ]
+   ],
+   "xi": [
+    {
+     "no": 33,
+     "name": "Riccardo Calafiori",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 41,
+     "name": "Declan Rice",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "David Raya",
+     "pos": "G",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 17,
+     "name": "Christos Tzolis",
+     "pos": "M",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 8,
+     "name": "Martin Ødegaard",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway",
+     "c": true
+    },
+    {
+     "no": 15,
+     "name": "Ezri Konsa",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 29,
+     "name": "Kai Havertz",
+     "pos": "F",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 49,
+     "name": "Myles Lewis-Skelly",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "Bukayo Saka",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 4,
+     "name": "Ben White",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Gabriel Magalhães",
+     "pos": "D",
+     "iso": "BR",
+     "country": "Brazil"
+    }
+   ],
+   "subs": [
+    {
+     "no": 13,
+     "name": "Kepa Arrizabalaga",
+     "pos": "G",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 14,
+     "name": "Viktor Gyökeres",
+     "pos": "F",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 5,
+     "name": "Piero Hincapié",
+     "pos": "D",
+     "iso": "EC",
+     "country": "Ecuador"
+    },
+    {
+     "no": 39,
+     "name": "Bruno Guimarães",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 12,
+     "name": "Jurriën Timber",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 10,
+     "name": "Eberechi Eze",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 36,
+     "name": "Martín Zubimendi",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 23,
+     "name": "Mikel Merino",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 20,
+     "name": "Noni Madueke",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ARS": {
+   "accurate_pass": 317,
+   "touches": 556,
+   "duel_lost": 37,
+   "total_pass": 382,
+   "possession_percentage": 57.6,
+   "duel_won": 48,
+   "touches_in_opp_box": 17,
+   "interception": 9,
+   "blocked_scoring_att": 2,
+   "total_scoring_att": 10,
+   "fk_foul_lost": 10,
+   "total_cross": 7,
+   "aerial_won": 18,
+   "total_clearance": 22,
+   "aerial_lost": 14,
+   "big_chance_missed": 2,
+   "total_tackle": 13,
+   "won_tackle": 6,
+   "big_chance_created": 2,
+   "ontarget_scoring_att": 4,
+   "total_offside": 2,
+   "accurate_cross": 3,
+   "corner_taken": 2,
+   "saves": 2,
+   "total_yel_card": 2
+  },
+  "SUN": {
+   "duel_won": 37,
+   "total_pass": 276,
+   "possession_percentage": 42.4,
+   "total_tackle": 12,
+   "touches": 441,
+   "duel_lost": 49,
+   "accurate_pass": 213,
+   "won_tackle": 7,
+   "fk_foul_lost": 16,
+   "total_clearance": 20,
+   "total_scoring_att": 12,
+   "total_cross": 15,
+   "aerial_lost": 18,
+   "aerial_won": 14,
+   "saves": 3,
+   "interception": 5,
+   "accurate_cross": 6,
+   "touches_in_opp_box": 25,
+   "total_offside": 2,
+   "total_yel_card": 5,
+   "blocked_scoring_att": 4,
+   "corner_taken": 4,
+   "ontarget_scoring_att": 3,
+   "big_chance_missed": 3,
+   "big_chance_created": 2
+  }
+ },
+ "events": [
+  {
+   "min": "28",
+   "type": "B",
+   "kind": "Y",
+   "team": "SUN",
+   "player": "Reinildo Mandava",
+   "no": 17,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "39",
+   "type": "B",
+   "kind": "Y",
+   "team": "ARS",
+   "player": null,
+   "no": null,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Jurriën Timber",
+   "no": 12,
+   "other": "Ben White",
+   "otherNo": 4,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Bruno Guimarães",
+   "no": 39,
+   "other": "Myles Lewis-Skelly",
+   "otherNo": 49,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "58",
+   "type": "G",
+   "kind": "G",
+   "team": "ARS",
+   "player": "Bruno Guimarães",
+   "no": 39,
+   "other": "Declan Rice",
+   "otherNo": 41,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "66",
+   "type": "B",
+   "kind": "Y",
+   "team": "SUN",
+   "player": "Dan Ballard",
+   "no": 5,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "69",
+   "type": "B",
+   "kind": "Y",
+   "team": "SUN",
+   "player": "Granit Xhaka",
+   "no": 34,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "70",
+   "type": "S",
+   "kind": null,
+   "team": "SUN",
+   "player": "Wilson Isidor",
+   "no": 18,
+   "other": "Nilson Angulo",
+   "otherNo": 10,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "76",
+   "type": "S",
+   "kind": null,
+   "team": "SUN",
+   "player": "Malick Fofana",
+   "no": 39,
+   "other": "Thomas Meunier",
+   "otherNo": 12,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "81",
+   "type": "B",
+   "kind": "Y",
+   "team": "SUN",
+   "player": "Brian Brobbey",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "81",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Martín Zubimendi",
+   "no": 36,
+   "other": "Declan Rice",
+   "otherNo": 41,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "81",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Eberechi Eze",
+   "no": 10,
+   "other": "Christos Tzolis",
+   "otherNo": 17,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "85",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Mikel Merino",
+   "no": 23,
+   "other": "Martin Ødegaard",
+   "otherNo": 8,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "90+1",
+   "type": "B",
+   "kind": "Y",
+   "team": "ARS",
+   "player": "Gabriel Magalhães",
+   "no": 6,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "90+1",
+   "type": "B",
+   "kind": "Y",
+   "team": "SUN",
+   "player": "Nordi Mukiele",
+   "no": 20,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "90+3",
+   "type": "B",
+   "kind": "Y",
+   "team": "ARS",
+   "player": "Kai Havertz",
+   "no": 29,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "90+6",
+   "type": "B",
+   "kind": "YR",
+   "team": "SUN",
+   "player": "Reinildo Mandava",
+   "no": 17,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "90+7",
+   "type": "P",
+   "kind": "P",
+   "team": "ARS",
+   "player": "Bukayo Saka",
+   "no": 7,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    2
+   ]
+  }
+ ],
+ "updated": 1789246559532
+}

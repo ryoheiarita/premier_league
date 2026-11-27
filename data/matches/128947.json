@@ -1,0 +1,631 @@
+{
+ "id": 128947,
+ "mw": 3,
+ "home": "FUL",
+ "away": "CRY",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+5'00",
+ "score": [
+  2,
+  3
+ ],
+ "ht": [
+  2,
+  1
+ ],
+ "kickoff": 1788616800000,
+ "ground": "Craven Cottage",
+ "attendance": null,
+ "referee": "Samuel Barrott",
+ "lineups": {
+  "FUL": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     21,
+     5,
+     3,
+     33
+    ],
+    [
+     19,
+     17
+    ],
+    [
+     14,
+     24,
+     8
+    ],
+    [
+     7
+    ]
+   ],
+   "xi": [
+    {
+     "no": 3,
+     "name": "Calvin Bassey",
+     "pos": "D",
+     "iso": "NG",
+     "country": "Nigeria",
+     "c": true
+    },
+    {
+     "no": 19,
+     "name": "Shea Charles",
+     "pos": "M",
+     "iso": "GB-NIR",
+     "country": "Northern Ireland"
+    },
+    {
+     "no": 1,
+     "name": "Bernd Leno",
+     "pos": "G",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 33,
+     "name": "Antonee Robinson",
+     "pos": "D",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 5,
+     "name": "Joachim Andersen",
+     "pos": "D",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 24,
+     "name": "Josh King",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "César Palacios",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 21,
+     "name": "Timothy Castagne",
+     "pos": "D",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 17,
+     "name": "Alex Iwobi",
+     "pos": "M",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 7,
+     "name": "Gonzalo García",
+     "pos": "F",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 14,
+     "name": "Oscar Bobb",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway"
+    }
+   ],
+   "subs": [
+    {
+     "no": 11,
+     "name": "Kevin",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 16,
+     "name": "Sander Berge",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 20,
+     "name": "Manuel Ángel",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 23,
+     "name": "Benjamin Lecomte",
+     "pos": "G",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 30,
+     "name": "Ryan Sessegnon",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Rodrigo Muniz",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 22,
+     "name": "David Affengruber",
+     "pos": "D",
+     "iso": "AT",
+     "country": "Austria"
+    },
+    {
+     "no": 15,
+     "name": "Hugo Larsson",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 32,
+     "name": "Emile Smith Rowe",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "CRY": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     26,
+     5,
+     6
+    ],
+    [
+     25,
+     23,
+     20,
+     3
+    ],
+    [
+     18,
+     10
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 26,
+     "name": "Chris Richards",
+     "pos": "D",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 23,
+     "name": "Quinten Timber",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 9,
+     "name": "Eddie Nketiah",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "Dean Henderson",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 3,
+     "name": "Tyrick Mitchell",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 18,
+     "name": "Daichi Kamada",
+     "pos": "F",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 25,
+     "name": "Anan Khalaili",
+     "pos": "M",
+     "iso": "IL",
+     "country": "Israel"
+    },
+    {
+     "no": 20,
+     "name": "Adam Wharton",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Yéremy Pino",
+     "pos": "F",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 6,
+     "name": "Jaydee Canvot",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 5,
+     "name": "Axel Disasi",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    }
+   ],
+   "subs": [
+    {
+     "no": 28,
+     "name": "Cheick Doucouré",
+     "pos": "M",
+     "iso": "ML",
+     "country": "Mali"
+    },
+    {
+     "no": 44,
+     "name": "Walter Benítez",
+     "pos": "G",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 19,
+     "name": "Will Hughes",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 33,
+     "name": "Ben Chilwell",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 30,
+     "name": "Óscar Mingueza",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 12,
+     "name": "Zavier Gozo",
+     "pos": "F",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 24,
+     "name": "Darío Osorio",
+     "pos": "M",
+     "iso": "CL",
+     "country": "Chile"
+    },
+    {
+     "no": 17,
+     "name": "Takehiro Tomiyasu",
+     "pos": "D",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 22,
+     "name": "Jørgen Strand Larsen",
+     "pos": "F",
+     "iso": "NO",
+     "country": "Norway"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "CRY": {
+   "total_pass": 377,
+   "touches": 566,
+   "accurate_pass": 297,
+   "possession_percentage": 35.6,
+   "aerial_won": 15,
+   "duel_won": 44,
+   "interception": 12,
+   "duel_lost": 36,
+   "total_tackle": 18,
+   "fk_foul_lost": 7,
+   "aerial_lost": 8,
+   "total_clearance": 29,
+   "won_tackle": 12,
+   "total_offside": 6,
+   "touches_in_opp_box": 19,
+   "total_cross": 7,
+   "corner_taken": 1,
+   "total_scoring_att": 10,
+   "ontarget_scoring_att": 5,
+   "big_chance_missed": 3,
+   "big_chance_created": 4,
+   "saves": 5,
+   "blocked_scoring_att": 2
+  },
+  "FUL": {
+   "total_clearance": 12,
+   "accurate_pass": 602,
+   "aerial_lost": 15,
+   "duel_lost": 44,
+   "total_pass": 678,
+   "touches": 871,
+   "possession_percentage": 64.4,
+   "touches_in_opp_box": 64,
+   "duel_won": 36,
+   "won_tackle": 6,
+   "total_tackle": 11,
+   "total_scoring_att": 25,
+   "aerial_won": 8,
+   "total_cross": 16,
+   "corner_taken": 7,
+   "interception": 9,
+   "fk_foul_lost": 6,
+   "ontarget_scoring_att": 6,
+   "saves": 2,
+   "blocked_scoring_att": 9,
+   "accurate_cross": 4,
+   "big_chance_created": 1,
+   "big_chance_missed": 1,
+   "total_offside": 1
+  }
+ },
+ "events": [
+  {
+   "min": "11",
+   "type": "G",
+   "kind": "G",
+   "team": "FUL",
+   "player": "Josh King",
+   "no": 24,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "35",
+   "type": "G",
+   "kind": "G",
+   "team": "CRY",
+   "player": "Tyrick Mitchell",
+   "no": 3,
+   "other": "Eddie Nketiah",
+   "otherNo": 9,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "42",
+   "type": "G",
+   "kind": "G",
+   "team": "FUL",
+   "player": "César Palacios",
+   "no": 8,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Jørgen Strand Larsen",
+   "no": 22,
+   "other": "Eddie Nketiah",
+   "otherNo": 9,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "54",
+   "type": "G",
+   "kind": "G",
+   "team": "CRY",
+   "player": "Tyrick Mitchell",
+   "no": 3,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "61",
+   "type": "S",
+   "kind": null,
+   "team": "FUL",
+   "player": "Sander Berge",
+   "no": 16,
+   "other": "César Palacios",
+   "otherNo": 8,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "74",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Ben Chilwell",
+   "no": 33,
+   "other": "Tyrick Mitchell",
+   "otherNo": 3,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "74",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Will Hughes",
+   "no": 19,
+   "other": "Quinten Timber",
+   "otherNo": 23,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "77",
+   "type": "G",
+   "kind": "G",
+   "team": "CRY",
+   "player": "Ben Chilwell",
+   "no": 33,
+   "other": "Daichi Kamada",
+   "otherNo": 18,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "79",
+   "type": "S",
+   "kind": null,
+   "team": "FUL",
+   "player": "Ryan Sessegnon",
+   "no": 30,
+   "other": "Antonee Robinson",
+   "otherNo": 33,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "79",
+   "type": "S",
+   "kind": null,
+   "team": "FUL",
+   "player": "Emile Smith Rowe",
+   "no": 32,
+   "other": "Shea Charles",
+   "otherNo": 19,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "79",
+   "type": "S",
+   "kind": null,
+   "team": "FUL",
+   "player": "Hugo Larsson",
+   "no": 15,
+   "other": "Oscar Bobb",
+   "otherNo": 14,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "83",
+   "type": "S",
+   "kind": null,
+   "team": "FUL",
+   "player": "Rodrigo Muniz",
+   "no": 9,
+   "other": "Alex Iwobi",
+   "otherNo": 17,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "89",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Óscar Mingueza",
+   "no": 30,
+   "other": "Yéremy Pino",
+   "otherNo": 10,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "89",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Darío Osorio",
+   "no": 24,
+   "other": "Daichi Kamada",
+   "otherNo": 18,
+   "score": [
+    2,
+    3
+   ]
+  }
+ ],
+ "updated": 1789003487591
+}

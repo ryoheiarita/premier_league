@@ -1,0 +1,632 @@
+{
+ "id": 128945,
+ "mw": 3,
+ "home": "BHA",
+ "away": "LEE",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+5'00",
+ "score": [
+  1,
+  1
+ ],
+ "ht": [
+  0,
+  1
+ ],
+ "kickoff": 1788616800000,
+ "ground": "American Express Stadium",
+ "attendance": 31661,
+ "referee": "Stuart Attwell",
+ "lineups": {
+  "BHA": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     24,
+     44,
+     5,
+     21
+    ],
+    [
+     13,
+     26
+    ],
+    [
+     25,
+     35,
+     29
+    ],
+    [
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 5,
+     "name": "Lewis Dunk",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 13,
+     "name": "Pascal Groß",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 25,
+     "name": "Diego Gómez",
+     "pos": "M",
+     "iso": "PY",
+     "country": "Paraguay"
+    },
+    {
+     "no": 1,
+     "name": "Bart Verbruggen",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 35,
+     "name": "Malick Yalcouyé",
+     "pos": "M",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 29,
+     "name": "Maxim De Cuyper",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 26,
+     "name": "Yasin Ayari",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 19,
+     "name": "Charalampos Kostoulas",
+     "pos": "F",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 21,
+     "name": "Olivier Boscagli",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 24,
+     "name": "Ferdi Kadioglu",
+     "pos": "D",
+     "iso": "TR",
+     "country": "Turkiye"
+    },
+    {
+     "no": 44,
+     "name": "Luka Vuskovic",
+     "pos": "D",
+     "iso": "HR",
+     "country": "Croatia"
+    }
+   ],
+   "subs": [
+    {
+     "no": 14,
+     "name": "Chema Andrés",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 4,
+     "name": "Pascal Struijk",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 23,
+     "name": "Jason Steele",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 49,
+     "name": "Nehemiah Oriola",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 20,
+     "name": "Costinha",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 12,
+     "name": "Promise David",
+     "pos": "F",
+     "iso": "CA",
+     "country": "Canada"
+    },
+    {
+     "no": 3,
+     "name": "Jaouen Hadjam",
+     "pos": "D",
+     "iso": "DZ",
+     "country": "Algeria"
+    },
+    {
+     "no": 15,
+     "name": "Ibrahim Osman",
+     "pos": "F",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 33,
+     "name": "Matt O'Riley",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    }
+   ]
+  },
+  "LEE": {
+   "formation": "3-5-2",
+   "rows": [
+    [
+     1
+    ],
+    [
+     24,
+     30,
+     5
+    ],
+    [
+     2,
+     18,
+     4,
+     22,
+     3
+    ],
+    [
+     9,
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 1,
+     "name": "James Trafford",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 24,
+     "name": "James Justin",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 18,
+     "name": "Anton Stach",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 2,
+     "name": "Jayden Bogle",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 19,
+     "name": "Noah Okafor",
+     "pos": "F",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 9,
+     "name": "Dominic Calvert-Lewin",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 22,
+     "name": "Ao Tanaka",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 30,
+     "name": "Nico Elvedi",
+     "pos": "D",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 3,
+     "name": "Gabriel Gudmundsson",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 4,
+     "name": "Ethan Ampadu",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales",
+     "c": true
+    },
+    {
+     "no": 5,
+     "name": "Tarik Muharemovic",
+     "pos": "D",
+     "iso": "BA",
+     "country": "Bosnia & Herzegovina"
+    }
+   ],
+   "subs": [
+    {
+     "no": 23,
+     "name": "Jean-Mattéo Bahoya",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 8,
+     "name": "Sean Longstaff",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 11,
+     "name": "Brenden Aaronson",
+     "pos": "M",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 7,
+     "name": "Daniel James",
+     "pos": "F",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 16,
+     "name": "Michael Zetterer",
+     "pos": "G",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 26,
+     "name": "Melvin Bard",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 10,
+     "name": "Harry Wilson",
+     "pos": "F",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 14,
+     "name": "Lukas Nmecha",
+     "pos": "F",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 15,
+     "name": "Jaka Bijol",
+     "pos": "D",
+     "iso": "SI",
+     "country": "Slovenia"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "LEE": {
+   "touches": 463,
+   "possession_percentage": 32.9,
+   "total_pass": 252,
+   "accurate_pass": 171,
+   "aerial_lost": 21,
+   "fk_foul_lost": 16,
+   "aerial_won": 21,
+   "duel_lost": 54,
+   "duel_won": 58,
+   "interception": 8,
+   "total_offside": 2,
+   "total_yel_card": 3,
+   "total_clearance": 35,
+   "touches_in_opp_box": 19,
+   "total_tackle": 17,
+   "won_tackle": 9,
+   "total_cross": 13,
+   "corner_taken": 6,
+   "total_scoring_att": 10,
+   "ontarget_scoring_att": 5,
+   "big_chance_created": 3,
+   "big_chance_missed": 4,
+   "accurate_cross": 1,
+   "saves": 4,
+   "blocked_scoring_att": 1
+  },
+  "BHA": {
+   "aerial_lost": 21,
+   "accurate_pass": 437,
+   "touches": 751,
+   "aerial_won": 21,
+   "possession_percentage": 67.1,
+   "total_pass": 522,
+   "duel_won": 54,
+   "duel_lost": 58,
+   "total_tackle": 8,
+   "total_cross": 35,
+   "won_tackle": 4,
+   "fk_foul_lost": 13,
+   "total_clearance": 33,
+   "interception": 5,
+   "saves": 3,
+   "total_scoring_att": 20,
+   "touches_in_opp_box": 29,
+   "ontarget_scoring_att": 5,
+   "corner_taken": 7,
+   "total_yel_card": 3,
+   "accurate_cross": 6,
+   "blocked_scoring_att": 7,
+   "total_offside": 4,
+   "big_chance_created": 2,
+   "big_chance_missed": 3
+  }
+ },
+ "events": [
+  {
+   "min": "06",
+   "type": "B",
+   "kind": "Y",
+   "team": "LEE",
+   "player": "Jayden Bogle",
+   "no": 2,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "15",
+   "type": "G",
+   "kind": "G",
+   "team": "LEE",
+   "player": "Jayden Bogle",
+   "no": 2,
+   "other": "Ao Tanaka",
+   "otherNo": 22,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "38",
+   "type": "B",
+   "kind": "Y",
+   "team": "BHA",
+   "player": "Pascal Groß",
+   "no": 13,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "49",
+   "type": "B",
+   "kind": "Y",
+   "team": "BHA",
+   "player": "Maxim De Cuyper",
+   "no": 29,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "61",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Jaka Bijol",
+   "no": 15,
+   "other": "Jayden Bogle",
+   "otherNo": 2,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "62",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Brenden Aaronson",
+   "no": 11,
+   "other": "Noah Okafor",
+   "otherNo": 19,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "64",
+   "type": "B",
+   "kind": "Y",
+   "team": "LEE",
+   "player": "Dominic Calvert-Lewin",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "71",
+   "type": "G",
+   "kind": "G",
+   "team": "BHA",
+   "player": "Luka Vuskovic",
+   "no": 44,
+   "other": "Maxim De Cuyper",
+   "otherNo": 29,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "73",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Lukas Nmecha",
+   "no": 14,
+   "other": "Dominic Calvert-Lewin",
+   "otherNo": 9,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "73",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Harry Wilson",
+   "no": 10,
+   "other": "Ao Tanaka",
+   "otherNo": 22,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "77",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Promise David",
+   "no": 12,
+   "other": "Maxim De Cuyper",
+   "otherNo": 29,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Costinha",
+   "no": 20,
+   "other": "Ferdi Kadioglu",
+   "otherNo": 24,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "85",
+   "type": "B",
+   "kind": "Y",
+   "team": "LEE",
+   "player": "Harry Wilson",
+   "no": 10,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "88",
+   "type": "B",
+   "kind": "Y",
+   "team": "BHA",
+   "player": "Promise David",
+   "no": 12,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "90+3",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Pascal Struijk",
+   "no": 4,
+   "other": "Olivier Boscagli",
+   "otherNo": 21,
+   "score": [
+    1,
+    1
+   ]
+  }
+ ],
+ "updated": 1789003486038
+}

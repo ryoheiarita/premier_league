@@ -1,0 +1,673 @@
+{
+ "id": 128943,
+ "mw": 3,
+ "home": "ARS",
+ "away": "CHE",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+5'00",
+ "score": [
+  2,
+  1
+ ],
+ "ht": [
+  1,
+  1
+ ],
+ "kickoff": 1788708600000,
+ "ground": "Emirates Stadium",
+ "attendance": 60240,
+ "referee": "Chris Kavanagh",
+ "lineups": {
+  "ARS": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     4,
+     15,
+     6,
+     33
+    ],
+    [
+     41,
+     49
+    ],
+    [
+     7,
+     8,
+     17
+    ],
+    [
+     29
+    ]
+   ],
+   "xi": [
+    {
+     "no": 15,
+     "name": "Ezri Konsa",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 41,
+     "name": "Declan Rice",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "David Raya",
+     "pos": "G",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 49,
+     "name": "Myles Lewis-Skelly",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "Bukayo Saka",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Martin Ødegaard",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway",
+     "c": true
+    },
+    {
+     "no": 4,
+     "name": "Ben White",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 33,
+     "name": "Riccardo Calafiori",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 17,
+     "name": "Christos Tzolis",
+     "pos": "M",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 6,
+     "name": "Gabriel Magalhães",
+     "pos": "D",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 29,
+     "name": "Kai Havertz",
+     "pos": "F",
+     "iso": "DE",
+     "country": "Germany"
+    }
+   ],
+   "subs": [
+    {
+     "no": 13,
+     "name": "Kepa Arrizabalaga",
+     "pos": "G",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 5,
+     "name": "Piero Hincapié",
+     "pos": "D",
+     "iso": "EC",
+     "country": "Ecuador"
+    },
+    {
+     "no": 56,
+     "name": "Max Dowman",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 39,
+     "name": "Bruno Guimarães",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 23,
+     "name": "Mikel Merino",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 10,
+     "name": "Eberechi Eze",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 14,
+     "name": "Viktor Gyökeres",
+     "pos": "F",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 36,
+     "name": "Martín Zubimendi",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 20,
+     "name": "Noni Madueke",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "CHE": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     34,
+     5,
+     3
+    ],
+    [
+     7,
+     45,
+     24,
+     21
+    ],
+    [
+     10,
+     17
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 1,
+     "name": "Emiliano Martínez",
+     "pos": "G",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 21,
+     "name": "Jorrel Hato",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 5,
+     "name": "Maxence Lacroix",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 9,
+     "name": "João Pedro",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 3,
+     "name": "Wesley Fofana",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 17,
+     "name": "Morgan Rogers",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 24,
+     "name": "Reece James",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 34,
+     "name": "Josh Acheampong",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "Pedro Neto",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 10,
+     "name": "Cole Palmer",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 45,
+     "name": "Roméo Lavia",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    }
+   ],
+   "subs": [
+    {
+     "no": 18,
+     "name": "Danny Welbeck",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 23,
+     "name": "Geovany Quenda",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 39,
+     "name": "Mike Penders",
+     "pos": "G",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 27,
+     "name": "Malo Gusto",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 4,
+     "name": "Valentín Barco",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 29,
+     "name": "Pep Chavarría",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 6,
+     "name": "Levi Colwill",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 41,
+     "name": "Estêvão",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 11,
+     "name": "Jamie Gittens",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ARS": {
+   "possession_percentage": 54.5,
+   "fk_foul_lost": 13,
+   "duel_lost": 43,
+   "total_clearance": 24,
+   "aerial_lost": 16,
+   "touches": 634,
+   "total_pass": 461,
+   "accurate_pass": 390,
+   "duel_won": 42,
+   "total_scoring_att": 16,
+   "total_cross": 16,
+   "touches_in_opp_box": 44,
+   "accurate_cross": 4,
+   "ontarget_scoring_att": 9,
+   "aerial_won": 13,
+   "corner_taken": 5,
+   "total_offside": 3,
+   "big_chance_missed": 3,
+   "total_tackle": 10,
+   "won_tackle": 5,
+   "big_chance_created": 3,
+   "blocked_scoring_att": 6,
+   "saves": 4,
+   "interception": 9,
+   "total_yel_card": 2
+  },
+  "CHE": {
+   "duel_won": 43,
+   "total_pass": 384,
+   "touches": 549,
+   "possession_percentage": 45.5,
+   "total_clearance": 23,
+   "aerial_won": 16,
+   "accurate_pass": 314,
+   "total_scoring_att": 13,
+   "ontarget_scoring_att": 5,
+   "touches_in_opp_box": 26,
+   "duel_lost": 42,
+   "fk_foul_lost": 16,
+   "saves": 8,
+   "aerial_lost": 13,
+   "total_yel_card": 4,
+   "interception": 7,
+   "won_tackle": 6,
+   "total_tackle": 12,
+   "total_cross": 14,
+   "corner_taken": 3,
+   "blocked_scoring_att": 2,
+   "accurate_cross": 1
+  }
+ },
+ "events": [
+  {
+   "min": "02",
+   "type": "G",
+   "kind": "G",
+   "team": "CHE",
+   "player": "Morgan Rogers",
+   "no": 17,
+   "other": "Jorrel Hato",
+   "otherNo": 21,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "14",
+   "type": "B",
+   "kind": "Y",
+   "team": "CHE",
+   "player": "João Pedro",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "25",
+   "type": "G",
+   "kind": "G",
+   "team": "ARS",
+   "player": "Kai Havertz",
+   "no": 29,
+   "other": "Declan Rice",
+   "otherNo": 41,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "45",
+   "type": "B",
+   "kind": "Y",
+   "team": "CHE",
+   "player": "Cole Palmer",
+   "no": 10,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "50",
+   "type": "G",
+   "kind": "G",
+   "team": "ARS",
+   "player": "Martin Ødegaard",
+   "no": 8,
+   "other": "Christos Tzolis",
+   "otherNo": 17,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "58",
+   "type": "B",
+   "kind": "Y",
+   "team": "CHE",
+   "player": "Maxence Lacroix",
+   "no": 5,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "58",
+   "type": "B",
+   "kind": "Y",
+   "team": "ARS",
+   "player": "Christos Tzolis",
+   "no": 17,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "60",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Pep Chavarría",
+   "no": 29,
+   "other": "Jorrel Hato",
+   "otherNo": 21,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "60",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Malo Gusto",
+   "no": 27,
+   "other": "Roméo Lavia",
+   "otherNo": 45,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "67",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Piero Hincapié",
+   "no": 5,
+   "other": "Riccardo Calafiori",
+   "otherNo": 33,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "67",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Martín Zubimendi",
+   "no": 36,
+   "other": "Myles Lewis-Skelly",
+   "otherNo": 49,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "77",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Mikel Merino",
+   "no": 23,
+   "other": "Martin Ødegaard",
+   "otherNo": 8,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Viktor Gyökeres",
+   "no": 14,
+   "other": "Kai Havertz",
+   "otherNo": 29,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "81",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Estêvão",
+   "no": 41,
+   "other": "Pedro Neto",
+   "otherNo": 7,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "83",
+   "type": "B",
+   "kind": "Y",
+   "team": "CHE",
+   "player": "Morgan Rogers",
+   "no": 17,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "87",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Danny Welbeck",
+   "no": 18,
+   "other": "Morgan Rogers",
+   "otherNo": 17,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "90",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Noni Madueke",
+   "no": 20,
+   "other": "Bukayo Saka",
+   "otherNo": 7,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "90+5",
+   "type": "B",
+   "kind": "Y",
+   "team": "ARS",
+   "player": "Mikel Merino",
+   "no": 23,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    1
+   ]
+  }
+ ],
+ "updated": 1789003494863
+}

@@ -1,0 +1,702 @@
+{
+ "id": 128951,
+ "mw": 3,
+ "home": "NEW",
+ "away": "BOU",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+7'00",
+ "score": [
+  2,
+  2
+ ],
+ "ht": [
+  1,
+  2
+ ],
+ "kickoff": 1788607800000,
+ "ground": "St. James' Park",
+ "attendance": 52643,
+ "referee": "Robert Jones",
+ "lineups": {
+  "NEW": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     21
+    ],
+    [
+     37,
+     12,
+     4,
+     3
+    ],
+    [
+     6,
+     67
+    ],
+    [
+     19,
+     28,
+     11
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 21,
+     "name": "Lukás Hornícek",
+     "pos": "G",
+     "iso": "CZ",
+     "country": "Czech Republic"
+    },
+    {
+     "no": 9,
+     "name": "Yoane Wissa",
+     "pos": "F",
+     "iso": "CD",
+     "country": "DR Congo"
+    },
+    {
+     "no": 37,
+     "name": "Amar Dedic",
+     "pos": "D",
+     "iso": "BA",
+     "country": "Bosnia & Herzegovina"
+    },
+    {
+     "no": 67,
+     "name": "Lewis Miley",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 19,
+     "name": "Anthony Elanga",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 6,
+     "name": "Nico González",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 4,
+     "name": "Sven Botman",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 11,
+     "name": "Harvey Barnes",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 28,
+     "name": "Joe Willock",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 3,
+     "name": "Lewis Hall",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 12,
+     "name": "Malick Thiaw",
+     "pos": "D",
+     "iso": "DE",
+     "country": "Germany",
+     "c": true
+    }
+   ],
+   "subs": [
+    {
+     "no": 41,
+     "name": "Jacob Ramsey",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 2,
+     "name": "Tino Livramento",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 14,
+     "name": "Sean Steur",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 5,
+     "name": "Fabian Schär",
+     "pos": "D",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 23,
+     "name": "Jacob Murphy",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "Nick Pope",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Aladji Bamba",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 17,
+     "name": "Bazoumana Touré",
+     "pos": "F",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 20,
+     "name": "Matias Fernandez-Pardo",
+     "pos": "F",
+     "iso": "BE",
+     "country": "Belgium"
+    }
+   ]
+  },
+  "BOU": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     15,
+     5,
+     14,
+     3
+    ],
+    [
+     12,
+     8
+    ],
+    [
+     37,
+     19,
+     16
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 19,
+     "name": "Justin Kluivert",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 5,
+     "name": "James Hill",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 3,
+     "name": "Adrien Truffert",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 16,
+     "name": "Marcus Tavernier",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Evanilson",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 8,
+     "name": "Alex Scott",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 15,
+     "name": "Adam Smith",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 12,
+     "name": "Tyler Adams",
+     "pos": "M",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 37,
+     "name": "Rayan",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 1,
+     "name": "Djordje Petrovic",
+     "pos": "G",
+     "iso": "RS",
+     "country": "Serbia"
+    },
+    {
+     "no": 14,
+     "name": "António Silva",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal"
+    }
+   ],
+   "subs": [
+    {
+     "no": 20,
+     "name": "Michele Di Gregorio",
+     "pos": "G",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 11,
+     "name": "Ben Gannon-Doak",
+     "pos": "F",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 10,
+     "name": "Ryan Christie",
+     "pos": "M",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 6,
+     "name": "Julio Soler",
+     "pos": "D",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 18,
+     "name": "Bafodé Diakité",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 24,
+     "name": "Juanlu Sánchez",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 7,
+     "name": "David Brooks",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 29,
+     "name": "Daniel Jebbison",
+     "pos": "F",
+     "iso": "CA",
+     "country": "Canada"
+    },
+    {
+     "no": 4,
+     "name": "Lewis Cook",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "NEW": {
+   "duel_lost": 61,
+   "duel_won": 55,
+   "total_pass": 459,
+   "touches": 632,
+   "aerial_won": 20,
+   "accurate_pass": 377,
+   "fk_foul_lost": 19,
+   "possession_percentage": 57.6,
+   "total_clearance": 13,
+   "saves": 4,
+   "interception": 6,
+   "touches_in_opp_box": 20,
+   "total_scoring_att": 8,
+   "blocked_scoring_att": 2,
+   "total_tackle": 5,
+   "won_tackle": 2,
+   "aerial_lost": 22,
+   "total_cross": 11,
+   "corner_taken": 4,
+   "total_yel_card": 2,
+   "ontarget_scoring_att": 2,
+   "total_offside": 1,
+   "accurate_cross": 2,
+   "big_chance_missed": 1,
+   "big_chance_created": 1
+  },
+  "BOU": {
+   "touches": 499,
+   "total_pass": 335,
+   "accurate_pass": 256,
+   "possession_percentage": 42.4,
+   "aerial_lost": 20,
+   "duel_lost": 55,
+   "duel_won": 61,
+   "won_tackle": 5,
+   "total_tackle": 12,
+   "ontarget_scoring_att": 5,
+   "total_scoring_att": 17,
+   "interception": 8,
+   "touches_in_opp_box": 23,
+   "total_cross": 12,
+   "blocked_scoring_att": 7,
+   "total_clearance": 22,
+   "big_chance_missed": 1,
+   "aerial_won": 22,
+   "accurate_cross": 2,
+   "fk_foul_lost": 17,
+   "corner_taken": 3,
+   "total_offside": 1,
+   "total_yel_card": 3
+  }
+ },
+ "events": [
+  {
+   "min": "09",
+   "type": "G",
+   "kind": "G",
+   "team": "BOU",
+   "player": "Marcus Tavernier",
+   "no": 16,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "28",
+   "type": "B",
+   "kind": "Y",
+   "team": "NEW",
+   "player": "Anthony Elanga",
+   "no": 19,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "35",
+   "type": "O",
+   "kind": "O",
+   "team": "BOU",
+   "player": "Malick Thiaw",
+   "no": 12,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "37",
+   "type": "G",
+   "kind": "G",
+   "team": "NEW",
+   "player": "Harvey Barnes",
+   "no": 11,
+   "other": "Lewis Hall",
+   "otherNo": 3,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "57",
+   "type": "B",
+   "kind": "Y",
+   "team": "NEW",
+   "player": "Yoane Wissa",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Matias Fernandez-Pardo",
+   "no": 20,
+   "other": "Joe Willock",
+   "otherNo": 28,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Jacob Ramsey",
+   "no": 41,
+   "other": "Lewis Miley",
+   "otherNo": 67,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "66",
+   "type": "B",
+   "kind": "Y",
+   "team": "BOU",
+   "player": "Justin Kluivert",
+   "no": 19,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "71",
+   "type": "B",
+   "kind": "Y",
+   "team": "NEW",
+   "player": null,
+   "no": null,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "76",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Lewis Cook",
+   "no": 4,
+   "other": "Tyler Adams",
+   "otherNo": 12,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "76",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "David Brooks",
+   "no": 7,
+   "other": "Justin Kluivert",
+   "otherNo": 19,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "77",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Sean Steur",
+   "no": 14,
+   "other": "Nico González",
+   "otherNo": 6,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "77",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Jacob Murphy",
+   "no": 23,
+   "other": "Anthony Elanga",
+   "otherNo": 19,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "87",
+   "type": "B",
+   "kind": "Y",
+   "team": "BOU",
+   "player": "Adrien Truffert",
+   "no": 3,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "88",
+   "type": "G",
+   "kind": "G",
+   "team": "NEW",
+   "player": "Jacob Ramsey",
+   "no": 41,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "89",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Ben Gannon-Doak",
+   "no": 11,
+   "other": "Rayan",
+   "otherNo": 37,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "89",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Daniel Jebbison",
+   "no": 29,
+   "other": "Marcus Tavernier",
+   "otherNo": 16,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "90",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Tino Livramento",
+   "no": 2,
+   "other": "Lewis Hall",
+   "otherNo": 3,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "90+4",
+   "type": "B",
+   "kind": "Y",
+   "team": "BOU",
+   "player": "Adam Smith",
+   "no": 15,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "90+6",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Ryan Christie",
+   "no": 10,
+   "other": "Alex Scott",
+   "otherNo": 8,
+   "score": [
+    2,
+    2
+   ]
+  }
+ ],
+ "updated": 1789003483280
+}

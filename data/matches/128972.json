@@ -1,0 +1,690 @@
+{
+ "id": 128972,
+ "mw": 5,
+ "home": "TOT",
+ "away": "AVL",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+9'00",
+ "score": [
+  2,
+  3
+ ],
+ "ht": [
+  0,
+  1
+ ],
+ "kickoff": 1789817400000,
+ "ground": "Tottenham Hotspur Stadium",
+ "attendance": 60920,
+ "referee": "Samuel Barrott",
+ "lineups": {
+  "TOT": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     31
+    ],
+    [
+     23,
+     6,
+     37,
+     3
+    ],
+    [
+     30,
+     16
+    ],
+    [
+     17,
+     18,
+     22
+    ],
+    [
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 19,
+     "name": "Dominic Solanke",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 30,
+     "name": "Rodrigo Bentancur",
+     "pos": "M",
+     "iso": "UY",
+     "country": "Uruguay"
+    },
+    {
+     "no": 18,
+     "name": "Mateus Fernandes",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 37,
+     "name": "Micky van de Ven",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands",
+     "c": true
+    },
+    {
+     "no": 6,
+     "name": "Jan Paul van Hecke",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 22,
+     "name": "Omar Marmoush",
+     "pos": "M",
+     "iso": "EG",
+     "country": "Egypt"
+    },
+    {
+     "no": 16,
+     "name": "Sandro Tonali",
+     "pos": "M",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 17,
+     "name": "Sávio",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 3,
+     "name": "Andy Robertson",
+     "pos": "D",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 23,
+     "name": "Pedro Porro",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 31,
+     "name": "Antonín Kinsky",
+     "pos": "G",
+     "iso": "CZ",
+     "country": "Czech Republic"
+    }
+   ],
+   "subs": [
+    {
+     "no": 39,
+     "name": "Martin Dúbravka",
+     "pos": "G",
+     "iso": "SK",
+     "country": "Slovakia"
+    },
+    {
+     "no": 15,
+     "name": "Lucas Bergvall",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 20,
+     "name": "Mohammed Kudus",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 10,
+     "name": "James Maddison",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Conor Gallagher",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 14,
+     "name": "Archie Gray",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 5,
+     "name": "Marcos Senesi",
+     "pos": "D",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 4,
+     "name": "Tosin Adarabioyo",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 13,
+     "name": "Destiny Udogie",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    }
+   ]
+  },
+  "AVL": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     29,
+     3,
+     5,
+     13
+    ],
+    [
+     8,
+     35
+    ],
+    [
+     7,
+     44,
+     10
+    ],
+    [
+     11
+    ]
+   ],
+   "xi": [
+    {
+     "no": 44,
+     "name": "Johan Manzambi",
+     "pos": "M",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 29,
+     "name": "Aaron Wan-Bissaka",
+     "pos": "D",
+     "iso": "CD",
+     "country": "DR Congo"
+    },
+    {
+     "no": 8,
+     "name": "Boubacar Kamara",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 35,
+     "name": "João Gomes",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 10,
+     "name": "Emiliano Buendía",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 3,
+     "name": "Victor Lindelöf",
+     "pos": "D",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 7,
+     "name": "John McGinn",
+     "pos": "M",
+     "iso": "GB-SCT",
+     "country": "Scotland",
+     "c": true
+    },
+    {
+     "no": 13,
+     "name": "Matteo Ruggeri",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 5,
+     "name": "Tyrone Mings",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "Zion Suzuki",
+     "pos": "G",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 11,
+     "name": "Nicolas Jackson",
+     "pos": "F",
+     "iso": "SN",
+     "country": "Senegal"
+    }
+   ],
+   "subs": [
+    {
+     "no": 18,
+     "name": "Tammy Abraham",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 26,
+     "name": "Lamare Bogarde",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 2,
+     "name": "Matty Cash",
+     "pos": "D",
+     "iso": "PL",
+     "country": "Poland"
+    },
+    {
+     "no": 6,
+     "name": "Ross Barkley",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 53,
+     "name": "George Hemmings",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 4,
+     "name": "Taylor Harwood-Bellis",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 17,
+     "name": "Alejandro Garnacho",
+     "pos": "F",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 19,
+     "name": "Ibrahim Mbaye",
+     "pos": "F",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 42,
+     "name": "James Wright",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "AVL": {
+   "duel_lost": 57,
+   "accurate_pass": 278,
+   "touches": 555,
+   "duel_won": 42,
+   "total_pass": 332,
+   "aerial_won": 5,
+   "total_clearance": 37,
+   "aerial_lost": 4,
+   "interception": 15,
+   "possession_percentage": 36.3,
+   "total_tackle": 18,
+   "won_tackle": 9,
+   "fk_foul_lost": 13,
+   "saves": 5,
+   "touches_in_opp_box": 18,
+   "total_cross": 6,
+   "ontarget_scoring_att": 6,
+   "total_scoring_att": 15,
+   "corner_taken": 1,
+   "accurate_cross": 1,
+   "big_chance_created": 2,
+   "blocked_scoring_att": 3,
+   "total_offside": 2,
+   "total_yel_card": 2,
+   "big_chance_missed": 1
+  },
+  "TOT": {
+   "touches": 781,
+   "possession_percentage": 63.7,
+   "duel_lost": 42,
+   "duel_won": 57,
+   "total_tackle": 33,
+   "total_pass": 570,
+   "aerial_lost": 5,
+   "interception": 9,
+   "total_cross": 28,
+   "aerial_won": 4,
+   "won_tackle": 15,
+   "accurate_pass": 495,
+   "corner_taken": 11,
+   "touches_in_opp_box": 30,
+   "fk_foul_lost": 9,
+   "ontarget_scoring_att": 6,
+   "total_scoring_att": 19,
+   "total_clearance": 10,
+   "saves": 3,
+   "big_chance_missed": 1,
+   "big_chance_created": 2,
+   "total_offside": 5,
+   "blocked_scoring_att": 4,
+   "total_yel_card": 1,
+   "accurate_cross": 4
+  }
+ },
+ "events": [
+  {
+   "min": "19",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Archie Gray",
+   "no": 14,
+   "other": "Pedro Porro",
+   "otherNo": 23,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45+4",
+   "type": "G",
+   "kind": "G",
+   "team": "AVL",
+   "player": "Johan Manzambi",
+   "no": 44,
+   "other": "Boubacar Kamara",
+   "otherNo": 8,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "45+7",
+   "type": "B",
+   "kind": "Y",
+   "team": "TOT",
+   "player": "Jan Paul van Hecke",
+   "no": 6,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Matty Cash",
+   "no": 2,
+   "other": "Aaron Wan-Bissaka",
+   "otherNo": 29,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Mohammed Kudus",
+   "no": 20,
+   "other": "Mateus Fernandes",
+   "otherNo": 18,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "46",
+   "type": "B",
+   "kind": "Y",
+   "team": "AVL",
+   "player": "Nicolas Jackson",
+   "no": 11,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "66",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "James Maddison",
+   "no": 10,
+   "other": "Dominic Solanke",
+   "otherNo": 19,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "67",
+   "type": "G",
+   "kind": "G",
+   "team": "AVL",
+   "player": "Nicolas Jackson",
+   "no": 11,
+   "other": "Johan Manzambi",
+   "otherNo": 44,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "72",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "George Hemmings",
+   "no": 53,
+   "other": "Johan Manzambi",
+   "otherNo": 44,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "79",
+   "type": "G",
+   "kind": "G",
+   "team": "AVL",
+   "player": "Emiliano Buendía",
+   "no": 10,
+   "other": "John McGinn",
+   "otherNo": 7,
+   "score": [
+    0,
+    3
+   ]
+  },
+  {
+   "min": "84",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Conor Gallagher",
+   "no": 8,
+   "other": "Sandro Tonali",
+   "otherNo": 16,
+   "score": [
+    0,
+    3
+   ]
+  },
+  {
+   "min": "84",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Ross Barkley",
+   "no": 6,
+   "other": "John McGinn",
+   "otherNo": 7,
+   "score": [
+    0,
+    3
+   ]
+  },
+  {
+   "min": "84",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Ibrahim Mbaye",
+   "no": 19,
+   "other": "Boubacar Kamara",
+   "otherNo": 8,
+   "score": [
+    0,
+    3
+   ]
+  },
+  {
+   "min": "84",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Lucas Bergvall",
+   "no": 15,
+   "other": "Rodrigo Bentancur",
+   "otherNo": 30,
+   "score": [
+    0,
+    3
+   ]
+  },
+  {
+   "min": "86",
+   "type": "G",
+   "kind": "G",
+   "team": "TOT",
+   "player": "Conor Gallagher",
+   "no": 8,
+   "other": "Mohammed Kudus",
+   "otherNo": 20,
+   "score": [
+    1,
+    3
+   ]
+  },
+  {
+   "min": "88",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Tammy Abraham",
+   "no": 18,
+   "other": "Nicolas Jackson",
+   "otherNo": 11,
+   "score": [
+    1,
+    3
+   ]
+  },
+  {
+   "min": "90+2",
+   "type": "B",
+   "kind": "Y",
+   "team": "AVL",
+   "player": "Matty Cash",
+   "no": 2,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    3
+   ]
+  },
+  {
+   "min": "90+2",
+   "type": "B",
+   "kind": "Y",
+   "team": "AVL",
+   "player": null,
+   "no": null,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    3
+   ]
+  },
+  {
+   "min": "90+8",
+   "type": "G",
+   "kind": "G",
+   "team": "TOT",
+   "player": "Jan Paul van Hecke",
+   "no": 6,
+   "other": "Andy Robertson",
+   "otherNo": 3,
+   "score": [
+    2,
+    3
+   ]
+  }
+ ],
+ "updated": 1789824807934
+}

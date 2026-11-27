@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  試合前・試合開始・ハーフタイム・試合終了を自動で反映する常駐ジョブ。
+
+  導入:
+    cp tools/com.premierleague2627.watch.plist ~/Library/LaunchAgents/
+    launchctl load  ~/Library/LaunchAgents/com.premierleague2627.watch.plist
+  停止:
+    launchctl unload ~/Library/LaunchAgents/com.premierleague2627.watch.plist
+  ログ:
+    tail -f /tmp/pl2627-watch.log
+
+  ProgramArguments の node のパスは `which node` の結果に合わせて書き換えること。
+  --deploy を外すと data/ の更新だけ行い、Cloudflare Pages への反映はしない。
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.premierleague2627.watch</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/rick/.nvm/versions/node/v24.12.0/bin/node</string>
+    <string>tools/fetch-matches.js</string>
+    <string>--watch</string>
+    <string>--deploy</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/rick/Dropbox/claude/football_search</string>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>KeepAlive</key>
+  <true/>
+
+  <key>StandardOutPath</key>
+  <string>/tmp/pl2627-watch.log</string>
+  <key>StandardErrorPath</key>
+  <string>/tmp/pl2627-watch.log</string>
+</dict>
+</plist>

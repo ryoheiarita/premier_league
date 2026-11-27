@@ -1,0 +1,588 @@
+{
+ "id": 128948,
+ "mw": 3,
+ "home": "HUL",
+ "away": "AVL",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+4'00",
+ "score": [
+  0,
+  0
+ ],
+ "ht": [
+  0,
+  0
+ ],
+ "kickoff": 1788625800000,
+ "ground": "The MKM Stadium",
+ "attendance": 24425,
+ "referee": "Michael Oliver",
+ "lineups": {
+  "HUL": {
+   "formation": "5-4-1",
+   "rows": [
+    [
+     19
+    ],
+    [
+     2,
+     6,
+     15,
+     32,
+     3
+    ],
+    [
+     10,
+     27,
+     29,
+     21
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 2,
+     "name": "Lewie Coyle",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 21,
+     "name": "Elliot Stroud",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 3,
+     "name": "Ryan Giles",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Oliver McBurnie",
+     "pos": "F",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 6,
+     "name": "Semi Ajayi",
+     "pos": "D",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 15,
+     "name": "John Egan",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 27,
+     "name": "Regan Slater",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 32,
+     "name": "Nobel Mendy",
+     "pos": "D",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 19,
+     "name": "Konstantinos Tzolakis",
+     "pos": "G",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 29,
+     "name": "Lucas Gourna-Douath",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 10,
+     "name": "Mohamed Belloumi",
+     "pos": "M",
+     "iso": "DZ",
+     "country": "Algeria"
+    }
+   ],
+   "subs": [
+    {
+     "no": 14,
+     "name": "Jens Hjertø-Dahl",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 23,
+     "name": "Matt Targett",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 36,
+     "name": "Christos Mouzakitis",
+     "pos": "M",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 50,
+     "name": "Mohamed-Ali Cho",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 22,
+     "name": "Lucas Herrington",
+     "pos": "D",
+     "iso": "AU",
+     "country": "Australia"
+    },
+    {
+     "no": 7,
+     "name": "Sorba Thomas",
+     "pos": "F",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 12,
+     "name": "Dillon Phillips",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 47,
+     "name": "Robinio Vaz",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 18,
+     "name": "Brooke Norton-Cuffy",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "AVL": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     2,
+     3,
+     5,
+     22
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     7,
+     10,
+     53
+    ],
+    [
+     11
+    ]
+   ],
+   "xi": [
+    {
+     "no": 53,
+     "name": "George Hemmings",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "John McGinn",
+     "pos": "M",
+     "iso": "GB-SCT",
+     "country": "Scotland",
+     "c": true
+    },
+    {
+     "no": 11,
+     "name": "Nicolas Jackson",
+     "pos": "F",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 5,
+     "name": "Tyrone Mings",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 3,
+     "name": "Victor Lindelöf",
+     "pos": "D",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 6,
+     "name": "Ross Barkley",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 22,
+     "name": "Ian Maatsen",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 10,
+     "name": "Emiliano Buendía",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 1,
+     "name": "Zion Suzuki",
+     "pos": "G",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 8,
+     "name": "Boubacar Kamara",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 2,
+     "name": "Matty Cash",
+     "pos": "D",
+     "iso": "PL",
+     "country": "Poland"
+    }
+   ],
+   "subs": [
+    {
+     "no": 40,
+     "name": "Marco Bizot",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 26,
+     "name": "Lamare Bogarde",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 14,
+     "name": "Pau Torres",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 29,
+     "name": "Aaron Wan-Bissaka",
+     "pos": "D",
+     "iso": "CD",
+     "country": "DR Congo"
+    },
+    {
+     "no": 18,
+     "name": "Tammy Abraham",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 13,
+     "name": "Matteo Ruggeri",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 47,
+     "name": "Alysson",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 19,
+     "name": "Ibrahim Mbaye",
+     "pos": "F",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 17,
+     "name": "Alejandro Garnacho",
+     "pos": "F",
+     "iso": "AR",
+     "country": "Argentina"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "AVL": {
+   "possession_percentage": 73.8,
+   "touches": 854,
+   "total_pass": 694,
+   "accurate_pass": 624,
+   "duel_lost": 46,
+   "fk_foul_lost": 5,
+   "total_cross": 12,
+   "accurate_cross": 1,
+   "touches_in_opp_box": 24,
+   "aerial_won": 14,
+   "total_scoring_att": 13,
+   "duel_won": 38,
+   "total_clearance": 18,
+   "aerial_lost": 17,
+   "won_tackle": 3,
+   "total_tackle": 7,
+   "saves": 4,
+   "interception": 4,
+   "corner_taken": 4,
+   "big_chance_created": 2,
+   "ontarget_scoring_att": 1,
+   "blocked_scoring_att": 5,
+   "big_chance_missed": 2,
+   "total_offside": 2
+  },
+  "HUL": {
+   "total_tackle": 16,
+   "interception": 16,
+   "total_clearance": 16,
+   "possession_percentage": 26.2,
+   "touches": 378,
+   "duel_won": 46,
+   "total_pass": 229,
+   "accurate_pass": 167,
+   "aerial_lost": 14,
+   "aerial_won": 17,
+   "duel_lost": 38,
+   "total_cross": 21,
+   "fk_foul_lost": 10,
+   "won_tackle": 6,
+   "ontarget_scoring_att": 4,
+   "total_scoring_att": 11,
+   "accurate_cross": 2,
+   "touches_in_opp_box": 9,
+   "saves": 1,
+   "corner_taken": 3,
+   "total_yel_card": 2,
+   "total_offside": 2,
+   "big_chance_missed": 1,
+   "big_chance_created": 1
+  }
+ },
+ "events": [
+  {
+   "min": "39",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Semi Ajayi",
+   "no": 6,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Sorba Thomas",
+   "no": 7,
+   "other": "Elliot Stroud",
+   "otherNo": 21,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "64",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Brooke Norton-Cuffy",
+   "no": 18,
+   "other": "Lewie Coyle",
+   "otherNo": 2,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "67",
+   "type": "B",
+   "kind": "Y",
+   "team": "HUL",
+   "player": "Lucas Gourna-Douath",
+   "no": 29,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Lucas Herrington",
+   "no": 22,
+   "other": "Nobel Mendy",
+   "otherNo": 32,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "75",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Alysson",
+   "no": 47,
+   "other": "George Hemmings",
+   "otherNo": 53,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "75",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Matteo Ruggeri",
+   "no": 13,
+   "other": "Ian Maatsen",
+   "otherNo": 22,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "75",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Alejandro Garnacho",
+   "no": 17,
+   "other": "Emiliano Buendía",
+   "otherNo": 10,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Mohamed-Ali Cho",
+   "no": 50,
+   "other": "Mohamed Belloumi",
+   "otherNo": 10,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "HUL",
+   "player": "Jens Hjertø-Dahl",
+   "no": 14,
+   "other": "Lucas Gourna-Douath",
+   "otherNo": 29,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "85",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Aaron Wan-Bissaka",
+   "no": 29,
+   "other": "Matty Cash",
+   "otherNo": 2,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "85",
+   "type": "S",
+   "kind": null,
+   "team": "AVL",
+   "player": "Tammy Abraham",
+   "no": 18,
+   "other": "Nicolas Jackson",
+   "otherNo": 11,
+   "score": [
+    0,
+    0
+   ]
+  }
+ ],
+ "updated": 1789003491943
+}

@@ -1,0 +1,592 @@
+{
+ "id": 128950,
+ "mw": 3,
+ "home": "MCI",
+ "away": "COV",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+6'00",
+ "score": [
+  1,
+  0
+ ],
+ "ht": [
+  1,
+  0
+ ],
+ "kickoff": 1788616800000,
+ "ground": "Etihad Stadium",
+ "attendance": 60765,
+ "referee": "Paul Tierney",
+ "lineups": {
+  "MCI": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     45,
+     3,
+     6,
+     24
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     42,
+     10,
+     7
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 42,
+     "name": "Antoine Semenyo",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 1,
+     "name": "Gianluigi Donnarumma",
+     "pos": "G",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 6,
+     "name": "Marc Guéhi",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "Iliman Ndiaye",
+     "pos": "M",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 10,
+     "name": "Rayan Cherki",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 9,
+     "name": "Erling Haaland",
+     "pos": "F",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 17,
+     "name": "Enzo Fernández",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 24,
+     "name": "Josko Gvardiol",
+     "pos": "D",
+     "iso": "HR",
+     "country": "Croatia"
+    },
+    {
+     "no": 3,
+     "name": "Rúben Dias",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal",
+     "c": true
+    },
+    {
+     "no": 5,
+     "name": "Elliot Anderson",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 45,
+     "name": "Abdukodir Khusanov",
+     "pos": "D",
+     "iso": "UZ",
+     "country": "Uzbekistan"
+    }
+   ],
+   "subs": [
+    {
+     "no": 47,
+     "name": "Phil Foden",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 21,
+     "name": "Rayan Aït-Nouri",
+     "pos": "D",
+     "iso": "DZ",
+     "country": "Algeria"
+    },
+    {
+     "no": 56,
+     "name": "Ryan McAidoo",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 32,
+     "name": "Ayyoub Bouaddi",
+     "pos": "M",
+     "iso": "MA",
+     "country": "Morocco"
+    },
+    {
+     "no": 27,
+     "name": "Matheus Nunes",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 28,
+     "name": "Gerónimo Rulli",
+     "pos": "G",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 82,
+     "name": "Rico Lewis",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Mateo Kovacic",
+     "pos": "M",
+     "iso": "HR",
+     "country": "Croatia"
+    },
+    {
+     "no": 75,
+     "name": "Floyd Samba",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "COV": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     19
+    ],
+    [
+     24,
+     4,
+     2
+    ],
+    [
+     27,
+     16,
+     6,
+     3
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     14
+    ]
+   ],
+   "xi": [
+    {
+     "no": 14,
+     "name": "Taiwo Awoniyi",
+     "pos": "F",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 2,
+     "name": "Ethan Pinnock",
+     "pos": "D",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 3,
+     "name": "Jay Dasilva",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 5,
+     "name": "Jack Rudoni",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 16,
+     "name": "Frank Onyeka",
+     "pos": "M",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 4,
+     "name": "Bobby Thomas",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Matt Grimes",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 10,
+     "name": "Ephron Mason-Clark",
+     "pos": "F",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 19,
+     "name": "Carl Rushworth",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 24,
+     "name": "Aurèle Amenda",
+     "pos": "D",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 27,
+     "name": "Milan van Ewijk",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    }
+   ],
+   "subs": [
+    {
+     "no": 9,
+     "name": "Ellis Simms",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 29,
+     "name": "Victor Torp",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 8,
+     "name": "Caleb Yirenkyi",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 18,
+     "name": "Loum Tchaouna",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 38,
+     "name": "Gustavo Hamer",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 23,
+     "name": "Brandon Thomas-Asante",
+     "pos": "F",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 22,
+     "name": "Joel Latibeaudiere",
+     "pos": "D",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 7,
+     "name": "Tatsuhiro Sakamoto",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 25,
+     "name": "Dan Bentley",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "COV": {
+   "touches": 394,
+   "accurate_pass": 140,
+   "total_pass": 220,
+   "possession_percentage": 22.4,
+   "duel_won": 44,
+   "total_tackle": 16,
+   "aerial_lost": 21,
+   "interception": 18,
+   "total_clearance": 26,
+   "duel_lost": 63,
+   "won_tackle": 10,
+   "total_scoring_att": 12,
+   "big_chance_missed": 3,
+   "accurate_cross": 5,
+   "corner_taken": 5,
+   "total_cross": 15,
+   "touches_in_opp_box": 19,
+   "fk_foul_lost": 17,
+   "saves": 2,
+   "total_yel_card": 2,
+   "aerial_won": 16,
+   "ontarget_scoring_att": 3,
+   "big_chance_created": 1,
+   "blocked_scoring_att": 3,
+   "total_offside": 2
+  },
+  "MCI": {
+   "total_cross": 19,
+   "possession_percentage": 77.6,
+   "total_pass": 819,
+   "accurate_pass": 751,
+   "touches": 1015,
+   "interception": 5,
+   "won_tackle": 6,
+   "total_tackle": 13,
+   "aerial_won": 21,
+   "duel_won": 63,
+   "duel_lost": 44,
+   "touches_in_opp_box": 36,
+   "fk_foul_lost": 7,
+   "blocked_scoring_att": 6,
+   "total_scoring_att": 15,
+   "ontarget_scoring_att": 4,
+   "corner_taken": 4,
+   "total_offside": 5,
+   "aerial_lost": 16,
+   "total_clearance": 26,
+   "saves": 3,
+   "accurate_cross": 5,
+   "big_chance_created": 3,
+   "big_chance_missed": 2,
+   "total_yel_card": 1
+  }
+ },
+ "events": [
+  {
+   "min": "19",
+   "type": "B",
+   "kind": "Y",
+   "team": "COV",
+   "player": "Milan van Ewijk",
+   "no": 27,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "26",
+   "type": "G",
+   "kind": "G",
+   "team": "MCI",
+   "player": "Erling Haaland",
+   "no": 9,
+   "other": "Antoine Semenyo",
+   "otherNo": 42,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Loum Tchaouna",
+   "no": 18,
+   "other": "Jack Rudoni",
+   "otherNo": 5,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Caleb Yirenkyi",
+   "no": 8,
+   "other": "Frank Onyeka",
+   "otherNo": 16,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "66",
+   "type": "S",
+   "kind": null,
+   "team": "MCI",
+   "player": "Phil Foden",
+   "no": 47,
+   "other": "Rayan Cherki",
+   "otherNo": 10,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Ellis Simms",
+   "no": 9,
+   "other": "Taiwo Awoniyi",
+   "otherNo": 14,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Brandon Thomas-Asante",
+   "no": 23,
+   "other": "Ephron Mason-Clark",
+   "otherNo": 10,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "76",
+   "type": "S",
+   "kind": null,
+   "team": "MCI",
+   "player": "Ayyoub Bouaddi",
+   "no": 32,
+   "other": "Enzo Fernández",
+   "otherNo": 17,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "85",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Gustavo Hamer",
+   "no": 38,
+   "other": "Jay Dasilva",
+   "otherNo": 3,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "87",
+   "type": "S",
+   "kind": null,
+   "team": "MCI",
+   "player": "Ryan McAidoo",
+   "no": 56,
+   "other": "Iliman Ndiaye",
+   "otherNo": 7,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "90+2",
+   "type": "B",
+   "kind": "Y",
+   "team": "COV",
+   "player": "Ethan Pinnock",
+   "no": 2,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "90+5",
+   "type": "B",
+   "kind": "Y",
+   "team": "MCI",
+   "player": "Abdukodir Khusanov",
+   "no": 45,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  }
+ ],
+ "updated": 1789003488951
+}

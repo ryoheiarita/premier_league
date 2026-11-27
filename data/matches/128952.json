@@ -1,0 +1,604 @@
+{
+ "id": 128952,
+ "mw": 3,
+ "home": "NFO",
+ "away": "TOT",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+6'00",
+ "score": [
+  0,
+  0
+ ],
+ "ht": [
+  0,
+  0
+ ],
+ "kickoff": 1788616800000,
+ "ground": "The City Ground",
+ "attendance": 30686,
+ "referee": "Craig Pawson",
+ "lineups": {
+  "NFO": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     26
+    ],
+    [
+     23,
+     31,
+     5
+    ],
+    [
+     34,
+     21,
+     24,
+     3
+    ],
+    [
+     14,
+     10
+    ],
+    [
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 5,
+     "name": "Murillo",
+     "pos": "D",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 21,
+     "name": "Xaver Schlager",
+     "pos": "M",
+     "iso": "AT",
+     "country": "Austria"
+    },
+    {
+     "no": 34,
+     "name": "Ola Aina",
+     "pos": "M",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 3,
+     "name": "Neco Williams",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 31,
+     "name": "Nikola Milenkovic",
+     "pos": "D",
+     "iso": "RS",
+     "country": "Serbia"
+    },
+    {
+     "no": 26,
+     "name": "Matz Sels",
+     "pos": "G",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 14,
+     "name": "Dan Ndoye",
+     "pos": "F",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 24,
+     "name": "James McAtee",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Morgan Gibbs-White",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 19,
+     "name": "Liam Delap",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 23,
+     "name": "Jair Cunha",
+     "pos": "D",
+     "iso": "BR",
+     "country": "Brazil"
+    }
+   ],
+   "subs": [
+    {
+     "no": 11,
+     "name": "Igor Jesus",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 7,
+     "name": "Callum Hudson-Odoi",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 22,
+     "name": "Ryan Yates",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Nicolás Domínguez",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 12,
+     "name": "John Victor",
+     "pos": "G",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 9,
+     "name": "Chris Wood",
+     "pos": "F",
+     "iso": "NZ",
+     "country": "New Zealand"
+    },
+    {
+     "no": 25,
+     "name": "Luca Netz",
+     "pos": "D",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 2,
+     "name": "Ousmane Diomande",
+     "pos": "D",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 27,
+     "name": "Daniel Muñoz",
+     "pos": "D",
+     "iso": "CO",
+     "country": "Colombia"
+    }
+   ]
+  },
+  "TOT": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     31
+    ],
+    [
+     23,
+     6,
+     37,
+     13
+    ],
+    [
+     30,
+     16
+    ],
+    [
+     17,
+     8,
+     11
+    ],
+    [
+     22
+    ]
+   ],
+   "xi": [
+    {
+     "no": 13,
+     "name": "Destiny Udogie",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 8,
+     "name": "Conor Gallagher",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 23,
+     "name": "Pedro Porro",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 17,
+     "name": "Sávio",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 37,
+     "name": "Micky van de Ven",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands",
+     "c": true
+    },
+    {
+     "no": 30,
+     "name": "Rodrigo Bentancur",
+     "pos": "M",
+     "iso": "UY",
+     "country": "Uruguay"
+    },
+    {
+     "no": 6,
+     "name": "Jan Paul van Hecke",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 11,
+     "name": "Mathys Tel",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 16,
+     "name": "Sandro Tonali",
+     "pos": "M",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 31,
+     "name": "Antonín Kinsky",
+     "pos": "G",
+     "iso": "CZ",
+     "country": "Czech Republic"
+    },
+    {
+     "no": 22,
+     "name": "Omar Marmoush",
+     "pos": "F",
+     "iso": "EG",
+     "country": "Egypt"
+    }
+   ],
+   "subs": [
+    {
+     "no": 20,
+     "name": "Mohammed Kudus",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 39,
+     "name": "Martin Dúbravka",
+     "pos": "G",
+     "iso": "SK",
+     "country": "Slovakia"
+    },
+    {
+     "no": 15,
+     "name": "Lucas Bergvall",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 5,
+     "name": "Marcos Senesi",
+     "pos": "D",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 18,
+     "name": "Mateus Fernandes",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 27,
+     "name": "Mykhailo Mudryk",
+     "pos": "M",
+     "iso": "UA",
+     "country": "Ukraine"
+    },
+    {
+     "no": 3,
+     "name": "Andy Robertson",
+     "pos": "D",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 14,
+     "name": "Archie Gray",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 19,
+     "name": "Dominic Solanke",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "NFO": {
+   "aerial_lost": 15,
+   "accurate_pass": 239,
+   "touches": 503,
+   "possession_percentage": 40.7,
+   "total_pass": 311,
+   "duel_lost": 66,
+   "total_offside": 2,
+   "fk_foul_lost": 22,
+   "duel_won": 61,
+   "won_tackle": 15,
+   "total_tackle": 28,
+   "total_clearance": 26,
+   "interception": 6,
+   "total_cross": 19,
+   "touches_in_opp_box": 12,
+   "corner_taken": 2,
+   "total_scoring_att": 12,
+   "ontarget_scoring_att": 2,
+   "aerial_won": 16,
+   "accurate_cross": 1,
+   "total_yel_card": 2,
+   "big_chance_missed": 1,
+   "big_chance_created": 1,
+   "blocked_scoring_att": 3
+  },
+  "TOT": {
+   "duel_won": 66,
+   "accurate_pass": 382,
+   "aerial_won": 15,
+   "total_pass": 456,
+   "touches": 677,
+   "possession_percentage": 59.3,
+   "fk_foul_lost": 14,
+   "duel_lost": 61,
+   "corner_taken": 10,
+   "total_cross": 24,
+   "won_tackle": 8,
+   "total_tackle": 14,
+   "touches_in_opp_box": 30,
+   "accurate_cross": 6,
+   "total_scoring_att": 11,
+   "total_clearance": 25,
+   "saves": 1,
+   "big_chance_missed": 2,
+   "big_chance_created": 2,
+   "aerial_lost": 16,
+   "interception": 6,
+   "total_yel_card": 2,
+   "blocked_scoring_att": 4,
+   "total_offside": 1
+  }
+ },
+ "events": [
+  {
+   "min": "45+1",
+   "type": "B",
+   "kind": "Y",
+   "team": "TOT",
+   "player": "Destiny Udogie",
+   "no": 13,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "52",
+   "type": "B",
+   "kind": "Y",
+   "team": "NFO",
+   "player": "Nikola Milenkovic",
+   "no": 31,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "59",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Daniel Muñoz",
+   "no": 27,
+   "other": "Ola Aina",
+   "otherNo": 34,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "59",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Igor Jesus",
+   "no": 11,
+   "other": "Dan Ndoye",
+   "otherNo": 14,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "61",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Andy Robertson",
+   "no": 3,
+   "other": "Destiny Udogie",
+   "otherNo": 13,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "61",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Mohammed Kudus",
+   "no": 20,
+   "other": "Sávio",
+   "otherNo": 17,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "74",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Mykhailo Mudryk",
+   "no": 27,
+   "other": "Mathys Tel",
+   "otherNo": 11,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "74",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Chris Wood",
+   "no": 9,
+   "other": "Liam Delap",
+   "otherNo": 19,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "78",
+   "type": "B",
+   "kind": "Y",
+   "team": "NFO",
+   "player": "James McAtee",
+   "no": 24,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "83",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Mateus Fernandes",
+   "no": 18,
+   "other": "Conor Gallagher",
+   "otherNo": 8,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "84",
+   "type": "B",
+   "kind": "Y",
+   "team": "TOT",
+   "player": "Mateus Fernandes",
+   "no": 18,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "84",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Dominic Solanke",
+   "no": 19,
+   "other": "Omar Marmoush",
+   "otherNo": 22,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "90",
+   "type": "S",
+   "kind": null,
+   "team": "NFO",
+   "player": "Ousmane Diomande",
+   "no": 2,
+   "other": "Murillo",
+   "otherNo": 5,
+   "score": [
+    0,
+    0
+   ]
+  }
+ ],
+ "updated": 1789003490319
+}

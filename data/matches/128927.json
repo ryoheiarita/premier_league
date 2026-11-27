@@ -1,0 +1,647 @@
+{
+ "id": 128927,
+ "mw": 1,
+ "home": "IPS",
+ "away": "SUN",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+5'00",
+ "score": [
+  2,
+  1
+ ],
+ "ht": [
+  1,
+  1
+ ],
+ "kickoff": 1787407200000,
+ "ground": "Portman Road",
+ "attendance": 29669,
+ "referee": "Farai Hallam",
+ "lineups": {
+  "IPS": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     37
+    ],
+    [
+     26,
+     6,
+     24,
+     3
+    ],
+    [
+     32,
+     23
+    ],
+    [
+     7,
+     10,
+     38
+    ],
+    [
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 23,
+     "name": "Sasa Lukic",
+     "pos": "M",
+     "iso": "RS",
+     "country": "Serbia"
+    },
+    {
+     "no": 37,
+     "name": "Kjell Scherpen",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 6,
+     "name": "Issa Diop",
+     "pos": "D",
+     "iso": "MA",
+     "country": "Morocco"
+    },
+    {
+     "no": 3,
+     "name": "Leif Davis",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Julio Enciso",
+     "pos": "M",
+     "iso": "PY",
+     "country": "Paraguay"
+    },
+    {
+     "no": 38,
+     "name": "Daizen Maeda",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 32,
+     "name": "Marcelino Núñez",
+     "pos": "M",
+     "iso": "CL",
+     "country": "Chile"
+    },
+    {
+     "no": 7,
+     "name": "Abdul Fatawu",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 19,
+     "name": "Emersonn",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 24,
+     "name": "Jacob Greaves",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 26,
+     "name": "Dara O'Shea",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland",
+     "c": true
+    }
+   ],
+   "subs": [
+    {
+     "no": 4,
+     "name": "Cédric Kipré",
+     "pos": "D",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 28,
+     "name": "Christian Walton",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Sindre Egeli",
+     "pos": "F",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 2,
+     "name": "Darnell Furlong",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 29,
+     "name": "Chuba Akpom",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 20,
+     "name": "Kasey McAteer",
+     "pos": "M",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 42,
+     "name": "Abdoul Ouattara",
+     "pos": "D",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 30,
+     "name": "Cameron Humphreys",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 47,
+     "name": "Jack Clarke",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "SUN": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     22
+    ],
+    [
+     12,
+     5,
+     13,
+     17
+    ],
+    [
+     27,
+     34
+    ],
+    [
+     32,
+     28,
+     10
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 9,
+     "name": "Brian Brobbey",
+     "pos": "F",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 34,
+     "name": "Granit Xhaka",
+     "pos": "M",
+     "iso": "CH",
+     "country": "Switzerland",
+     "c": true
+    },
+    {
+     "no": 5,
+     "name": "Dan Ballard",
+     "pos": "D",
+     "iso": "GB-NIR",
+     "country": "Northern Ireland"
+    },
+    {
+     "no": 10,
+     "name": "Nilson Angulo",
+     "pos": "M",
+     "iso": "EC",
+     "country": "Ecuador"
+    },
+    {
+     "no": 12,
+     "name": "Thomas Meunier",
+     "pos": "D",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 28,
+     "name": "Enzo Le Fée",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 13,
+     "name": "Luke O'Nien",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 32,
+     "name": "Trai Hume",
+     "pos": "M",
+     "iso": "GB-NIR",
+     "country": "Northern Ireland"
+    },
+    {
+     "no": 22,
+     "name": "Robin Roefs",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 17,
+     "name": "Reinildo Mandava",
+     "pos": "D",
+     "iso": "MZ",
+     "country": "Mozambique"
+    },
+    {
+     "no": 27,
+     "name": "Noah Sadiki",
+     "pos": "M",
+     "iso": "CD",
+     "country": "DR Congo"
+    }
+   ],
+   "subs": [
+    {
+     "no": 7,
+     "name": "Chemsdine Talbi",
+     "pos": "F",
+     "iso": "MA",
+     "country": "Morocco"
+    },
+    {
+     "no": 20,
+     "name": "Nordi Mukiele",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 11,
+     "name": "Chris Rigg",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 18,
+     "name": "Wilson Isidor",
+     "pos": "F",
+     "iso": "HT",
+     "country": "Haiti"
+    },
+    {
+     "no": 19,
+     "name": "Habib Diarra",
+     "pos": "M",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 31,
+     "name": "Melker Ellborg",
+     "pos": "G",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 15,
+     "name": "Omar Alderete",
+     "pos": "D",
+     "iso": "PY",
+     "country": "Paraguay"
+    },
+    {
+     "no": 37,
+     "name": "Jocelin Ta Bi",
+     "pos": "F",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 14,
+     "name": "Romaine Mundle",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "IPS": {
+   "aerial_won": 14,
+   "accurate_pass": 255,
+   "total_pass": 321,
+   "touches": 510,
+   "possession_percentage": 38,
+   "duel_lost": 51,
+   "duel_won": 60,
+   "fk_foul_lost": 12,
+   "won_tackle": 15,
+   "total_tackle": 22,
+   "aerial_lost": 13,
+   "total_clearance": 29,
+   "touches_in_opp_box": 21,
+   "blocked_scoring_att": 1,
+   "interception": 7,
+   "total_cross": 14,
+   "accurate_cross": 4,
+   "total_scoring_att": 10,
+   "ontarget_scoring_att": 3,
+   "big_chance_created": 2,
+   "saves": 2,
+   "big_chance_missed": 1,
+   "total_offside": 1,
+   "corner_taken": 3
+  },
+  "SUN": {
+   "total_pass": 534,
+   "possession_percentage": 62,
+   "total_tackle": 16,
+   "touches": 721,
+   "aerial_lost": 13,
+   "accurate_pass": 471,
+   "duel_lost": 61,
+   "duel_won": 52,
+   "total_clearance": 12,
+   "aerial_won": 14,
+   "fk_foul_lost": 13,
+   "total_scoring_att": 10,
+   "blocked_scoring_att": 3,
+   "won_tackle": 8,
+   "touches_in_opp_box": 20,
+   "big_chance_missed": 2,
+   "total_cross": 20,
+   "big_chance_created": 2,
+   "corner_taken": 5,
+   "saves": 1,
+   "interception": 9,
+   "accurate_cross": 4,
+   "ontarget_scoring_att": 4,
+   "total_yel_card": 3,
+   "total_offside": 4
+  }
+ },
+ "events": [
+  {
+   "min": "24",
+   "type": "G",
+   "kind": "G",
+   "team": "IPS",
+   "player": "Emersonn",
+   "no": 19,
+   "other": "Julio Enciso",
+   "otherNo": 10,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "36",
+   "type": "B",
+   "kind": "Y",
+   "team": "SUN",
+   "player": "Dan Ballard",
+   "no": 5,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "39",
+   "type": "G",
+   "kind": "G",
+   "team": "SUN",
+   "player": "Nilson Angulo",
+   "no": 10,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "55",
+   "type": "B",
+   "kind": "Y",
+   "team": "SUN",
+   "player": "Nilson Angulo",
+   "no": 10,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "59",
+   "type": "S",
+   "kind": null,
+   "team": "SUN",
+   "player": "Chemsdine Talbi",
+   "no": 7,
+   "other": "Nilson Angulo",
+   "otherNo": 10,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "63",
+   "type": "B",
+   "kind": "Y",
+   "team": "SUN",
+   "player": "Luke O'Nien",
+   "no": 13,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "66",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Chuba Akpom",
+   "no": 29,
+   "other": "Emersonn",
+   "otherNo": 19,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "66",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Kasey McAteer",
+   "no": 20,
+   "other": "Abdul Fatawu",
+   "otherNo": 7,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "67",
+   "type": "S",
+   "kind": null,
+   "team": "SUN",
+   "player": "Omar Alderete",
+   "no": 15,
+   "other": "Luke O'Nien",
+   "otherNo": 13,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "67",
+   "type": "S",
+   "kind": null,
+   "team": "SUN",
+   "player": "Wilson Isidor",
+   "no": 18,
+   "other": "Brian Brobbey",
+   "otherNo": 9,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Jack Clarke",
+   "no": 47,
+   "other": "Julio Enciso",
+   "otherNo": 10,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "80",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Abdoul Ouattara",
+   "no": 42,
+   "other": "Daizen Maeda",
+   "otherNo": 38,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "80",
+   "type": "S",
+   "kind": null,
+   "team": "SUN",
+   "player": "Chris Rigg",
+   "no": 11,
+   "other": "Trai Hume",
+   "otherNo": 32,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "80",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Sindre Egeli",
+   "no": 8,
+   "other": "Marcelino Núñez",
+   "otherNo": 32,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "80",
+   "type": "S",
+   "kind": null,
+   "team": "SUN",
+   "player": "Habib Diarra",
+   "no": 19,
+   "other": "Enzo Le Fée",
+   "otherNo": 28,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "90",
+   "type": "G",
+   "kind": "G",
+   "team": "IPS",
+   "player": "Jack Clarke",
+   "no": 47,
+   "other": "Sasa Lukic",
+   "otherNo": 23,
+   "score": [
+    2,
+    1
+   ]
+  }
+ ],
+ "updated": 1787414087529
+}

@@ -1,0 +1,702 @@
+{
+ "id": 128957,
+ "mw": 4,
+ "home": "CRY",
+ "away": "IPS",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+6'00",
+ "score": [
+  2,
+  3
+ ],
+ "ht": [
+  1,
+  2
+ ],
+ "kickoff": 1789221600000,
+ "ground": "Selhurst Park",
+ "attendance": null,
+ "referee": "Chris Kavanagh",
+ "lineups": {
+  "CRY": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     44
+    ],
+    [
+     26,
+     5,
+     21
+    ],
+    [
+     25,
+     23,
+     20,
+     3
+    ],
+    [
+     18,
+     10
+    ],
+    [
+     22
+    ]
+   ],
+   "xi": [
+    {
+     "no": 22,
+     "name": "Jørgen Strand Larsen",
+     "pos": "F",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 23,
+     "name": "Quinten Timber",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 20,
+     "name": "Adam Wharton",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 21,
+     "name": "Honest Ahanor",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 25,
+     "name": "Anan Khalaili",
+     "pos": "M",
+     "iso": "IL",
+     "country": "Israel"
+    },
+    {
+     "no": 10,
+     "name": "Yéremy Pino",
+     "pos": "F",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 3,
+     "name": "Tyrick Mitchell",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 44,
+     "name": "Walter Benítez",
+     "pos": "G",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 26,
+     "name": "Chris Richards",
+     "pos": "D",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 5,
+     "name": "Axel Disasi",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 18,
+     "name": "Daichi Kamada",
+     "pos": "F",
+     "iso": "JP",
+     "country": "Japan"
+    }
+   ],
+   "subs": [
+    {
+     "no": 28,
+     "name": "Cheick Doucouré",
+     "pos": "M",
+     "iso": "ML",
+     "country": "Mali"
+    },
+    {
+     "no": 19,
+     "name": "Will Hughes",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 31,
+     "name": "Remi Matthews",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Jefferson Lerma",
+     "pos": "M",
+     "iso": "CO",
+     "country": "Colombia"
+    },
+    {
+     "no": 33,
+     "name": "Ben Chilwell",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 12,
+     "name": "Zavier Gozo",
+     "pos": "F",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 17,
+     "name": "Takehiro Tomiyasu",
+     "pos": "D",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 11,
+     "name": "Dwight McNeil",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 30,
+     "name": "Óscar Mingueza",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    }
+   ]
+  },
+  "IPS": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     37
+    ],
+    [
+     26,
+     6,
+     24,
+     3
+    ],
+    [
+     23,
+     25
+    ],
+    [
+     7,
+     10,
+     47
+    ],
+    [
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 24,
+     "name": "Jacob Greaves",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 37,
+     "name": "Kjell Scherpen",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 26,
+     "name": "Dara O'Shea",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland",
+     "c": true
+    },
+    {
+     "no": 6,
+     "name": "Issa Diop",
+     "pos": "D",
+     "iso": "MA",
+     "country": "Morocco"
+    },
+    {
+     "no": 7,
+     "name": "Abdul Fatawu",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 10,
+     "name": "Julio Enciso",
+     "pos": "M",
+     "iso": "PY",
+     "country": "Paraguay"
+    },
+    {
+     "no": 3,
+     "name": "Leif Davis",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 23,
+     "name": "Sasa Lukic",
+     "pos": "M",
+     "iso": "RS",
+     "country": "Serbia"
+    },
+    {
+     "no": 47,
+     "name": "Jack Clarke",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 19,
+     "name": "Emersonn",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 25,
+     "name": "Exequiel Palacios",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    }
+   ],
+   "subs": [
+    {
+     "no": 38,
+     "name": "Daizen Maeda",
+     "pos": "F",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 28,
+     "name": "Christian Walton",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 11,
+     "name": "Jaden Philogene",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 29,
+     "name": "Chuba Akpom",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Zian Flemming",
+     "pos": "F",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 12,
+     "name": "Florentino",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 42,
+     "name": "Abdoul Ouattara",
+     "pos": "D",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 32,
+     "name": "Marcelino Núñez",
+     "pos": "M",
+     "iso": "CL",
+     "country": "Chile"
+    },
+    {
+     "no": 4,
+     "name": "Cédric Kipré",
+     "pos": "D",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "CRY": {
+   "total_clearance": 34,
+   "total_cross": 20,
+   "accurate_pass": 315,
+   "interception": 7,
+   "total_pass": 388,
+   "possession_percentage": 46.5,
+   "touches": 600,
+   "duel_won": 50,
+   "duel_lost": 38,
+   "corner_taken": 6,
+   "aerial_lost": 15,
+   "total_scoring_att": 11,
+   "touches_in_opp_box": 21,
+   "accurate_cross": 2,
+   "aerial_won": 10,
+   "ontarget_scoring_att": 4,
+   "total_tackle": 17,
+   "won_tackle": 12,
+   "blocked_scoring_att": 1,
+   "fk_foul_lost": 6,
+   "total_red_card": 1,
+   "saves": 3,
+   "big_chance_missed": 1,
+   "total_yel_card": 1
+  },
+  "IPS": {
+   "total_clearance": 28,
+   "accurate_pass": 365,
+   "possession_percentage": 53.5,
+   "total_pass": 444,
+   "touches": 648,
+   "fk_foul_lost": 16,
+   "interception": 11,
+   "duel_lost": 50,
+   "duel_won": 38,
+   "total_tackle": 11,
+   "aerial_won": 15,
+   "total_cross": 21,
+   "touches_in_opp_box": 30,
+   "aerial_lost": 10,
+   "saves": 2,
+   "accurate_cross": 5,
+   "ontarget_scoring_att": 6,
+   "total_scoring_att": 12,
+   "big_chance_created": 2,
+   "won_tackle": 5,
+   "total_yel_card": 3,
+   "corner_taken": 3,
+   "blocked_scoring_att": 1,
+   "total_offside": 1
+  }
+ },
+ "events": [
+  {
+   "min": "14",
+   "type": "G",
+   "kind": "G",
+   "team": "CRY",
+   "player": "Anan Khalaili",
+   "no": 25,
+   "other": "Daichi Kamada",
+   "otherNo": 18,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "23",
+   "type": "G",
+   "kind": "G",
+   "team": "IPS",
+   "player": "Emersonn",
+   "no": 19,
+   "other": "Leif Davis",
+   "otherNo": 3,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "34",
+   "type": "B",
+   "kind": "R",
+   "team": "CRY",
+   "player": "Axel Disasi",
+   "no": 5,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "37",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Takehiro Tomiyasu",
+   "no": 17,
+   "other": "Yéremy Pino",
+   "otherNo": 10,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "43",
+   "type": "B",
+   "kind": "Y",
+   "team": "IPS",
+   "player": "Jack Clarke",
+   "no": 47,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "45",
+   "type": "G",
+   "kind": "G",
+   "team": "IPS",
+   "player": "Leif Davis",
+   "no": 3,
+   "other": "Emersonn",
+   "otherNo": 19,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "58",
+   "type": "B",
+   "kind": "Y",
+   "team": "IPS",
+   "player": "Abdul Fatawu",
+   "no": 7,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "62",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Jaden Philogene",
+   "no": 11,
+   "other": "Abdul Fatawu",
+   "otherNo": 7,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Zian Flemming",
+   "no": 9,
+   "other": "Emersonn",
+   "otherNo": 19,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Daizen Maeda",
+   "no": 38,
+   "other": "Jack Clarke",
+   "otherNo": 47,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "70",
+   "type": "B",
+   "kind": "Y",
+   "team": "IPS",
+   "player": "Sasa Lukic",
+   "no": 23,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "75",
+   "type": "G",
+   "kind": "G",
+   "team": "CRY",
+   "player": "Jørgen Strand Larsen",
+   "no": 22,
+   "other": "Daichi Kamada",
+   "otherNo": 18,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "77",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Florentino",
+   "no": 12,
+   "other": "Sasa Lukic",
+   "otherNo": 23,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "77",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Ben Chilwell",
+   "no": 33,
+   "other": "Tyrick Mitchell",
+   "otherNo": 3,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "77",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Will Hughes",
+   "no": 19,
+   "other": "Adam Wharton",
+   "otherNo": 20,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "84",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Jefferson Lerma",
+   "no": 8,
+   "other": "Daichi Kamada",
+   "otherNo": 18,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "84",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Zavier Gozo",
+   "no": 12,
+   "other": "Jørgen Strand Larsen",
+   "otherNo": 22,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "88",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Abdoul Ouattara",
+   "no": 42,
+   "other": "Jacob Greaves",
+   "otherNo": 24,
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "min": "90",
+   "type": "G",
+   "kind": "G",
+   "team": "IPS",
+   "player": "Zian Flemming",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "90+4",
+   "type": "B",
+   "kind": "Y",
+   "team": "CRY",
+   "player": "Chris Richards",
+   "no": 26,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    3
+   ]
+  }
+ ],
+ "updated": 1789228846627
+}

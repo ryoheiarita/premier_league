@@ -1,0 +1,618 @@
+{
+ "id": 128930,
+ "mw": 1,
+ "home": "MCI",
+ "away": "BOU",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+6'00",
+ "score": [
+  2,
+  1
+ ],
+ "ht": [
+  0,
+  1
+ ],
+ "kickoff": 1787490000000,
+ "ground": "Etihad Stadium",
+ "attendance": 60605,
+ "referee": "Jarred Gillett",
+ "lineups": {
+  "MCI": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     82,
+     45,
+     3,
+     24
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     47,
+     33,
+     42
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 42,
+     "name": "Antoine Semenyo",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 24,
+     "name": "Josko Gvardiol",
+     "pos": "D",
+     "iso": "HR",
+     "country": "Croatia"
+    },
+    {
+     "no": 5,
+     "name": "Elliot Anderson",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "Gianluigi Donnarumma",
+     "pos": "G",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 47,
+     "name": "Phil Foden",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 45,
+     "name": "Abdukodir Khusanov",
+     "pos": "D",
+     "iso": "UZ",
+     "country": "Uzbekistan"
+    },
+    {
+     "no": 33,
+     "name": "Nico O'Reilly",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Erling Haaland",
+     "pos": "F",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 3,
+     "name": "Rúben Dias",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal",
+     "c": true
+    },
+    {
+     "no": 82,
+     "name": "Rico Lewis",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Marc Guéhi",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 27,
+     "name": "Matheus Nunes",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 22,
+     "name": "Vitor Reis",
+     "pos": "D",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 14,
+     "name": "Nico González",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 28,
+     "name": "Gerónimo Rulli",
+     "pos": "G",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 7,
+     "name": "Omar Marmoush",
+     "pos": "F",
+     "iso": "EG",
+     "country": "Egypt"
+    },
+    {
+     "no": 8,
+     "name": "Mateo Kovacic",
+     "pos": "M",
+     "iso": "HR",
+     "country": "Croatia"
+    },
+    {
+     "no": 21,
+     "name": "Rayan Aït-Nouri",
+     "pos": "D",
+     "iso": "DZ",
+     "country": "Algeria"
+    },
+    {
+     "no": 18,
+     "name": "Jack Grealish",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Rayan Cherki",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    }
+   ]
+  },
+  "BOU": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     15,
+     5,
+     14,
+     3
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     37,
+     19,
+     16
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 9,
+     "name": "Evanilson",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 8,
+     "name": "Alex Scott",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 3,
+     "name": "Adrien Truffert",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 16,
+     "name": "Marcus Tavernier",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 19,
+     "name": "Justin Kluivert",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 1,
+     "name": "Djordje Petrovic",
+     "pos": "G",
+     "iso": "RS",
+     "country": "Serbia"
+    },
+    {
+     "no": 15,
+     "name": "Adam Smith",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 5,
+     "name": "James Hill",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 14,
+     "name": "António Silva",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 37,
+     "name": "Rayan",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 4,
+     "name": "Lewis Cook",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 7,
+     "name": "David Brooks",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 12,
+     "name": "Tyler Adams",
+     "pos": "M",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 24,
+     "name": "Juanlu Sánchez",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 27,
+     "name": "Alex Tóth",
+     "pos": "M",
+     "iso": "HU",
+     "country": "Hungary"
+    },
+    {
+     "no": 18,
+     "name": "Bafodé Diakité",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 30,
+     "name": "Álvaro Rodríguez",
+     "pos": "F",
+     "iso": "UY",
+     "country": "Uruguay"
+    },
+    {
+     "no": 11,
+     "name": "Ben Gannon-Doak",
+     "pos": "F",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 29,
+     "name": "Daniel Jebbison",
+     "pos": "F",
+     "iso": "CA",
+     "country": "Canada"
+    },
+    {
+     "no": 40,
+     "name": "Will Dennis",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "MCI": {
+   "aerial_lost": 11,
+   "duel_lost": 37,
+   "total_pass": 633,
+   "touches": 805,
+   "accurate_pass": 563,
+   "possession_percentage": 66.1,
+   "duel_won": 47,
+   "fk_foul_lost": 11,
+   "total_scoring_att": 13,
+   "ontarget_scoring_att": 6,
+   "big_chance_created": 5,
+   "aerial_won": 15,
+   "touches_in_opp_box": 37,
+   "big_chance_missed": 4,
+   "corner_taken": 8,
+   "total_cross": 24,
+   "accurate_cross": 9,
+   "total_clearance": 10,
+   "blocked_scoring_att": 3,
+   "saves": 3,
+   "interception": 8,
+   "total_tackle": 15,
+   "won_tackle": 8,
+   "total_yel_card": 1,
+   "total_offside": 2
+  },
+  "BOU": {
+   "total_pass": 328,
+   "aerial_won": 11,
+   "duel_won": 37,
+   "accurate_pass": 261,
+   "possession_percentage": 33.9,
+   "touches": 481,
+   "interception": 12,
+   "fk_foul_lost": 11,
+   "duel_lost": 46,
+   "saves": 4,
+   "aerial_lost": 14,
+   "total_clearance": 28,
+   "total_tackle": 14,
+   "total_cross": 8,
+   "corner_taken": 3,
+   "ontarget_scoring_att": 4,
+   "total_scoring_att": 5,
+   "touches_in_opp_box": 6,
+   "won_tackle": 5,
+   "big_chance_created": 1,
+   "total_yel_card": 2,
+   "accurate_cross": 1,
+   "total_offside": 1
+  }
+ },
+ "events": [
+  {
+   "min": "26",
+   "type": "G",
+   "kind": "G",
+   "team": "BOU",
+   "player": "Marcus Tavernier",
+   "no": 16,
+   "other": "Evanilson",
+   "otherNo": 9,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "45+1",
+   "type": "B",
+   "kind": "Y",
+   "team": "BOU",
+   "player": "Evanilson",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "57",
+   "type": "S",
+   "kind": null,
+   "team": "MCI",
+   "player": "Matheus Nunes",
+   "no": 27,
+   "other": "Rico Lewis",
+   "otherNo": 82,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "MCI",
+   "player": "Rayan Cherki",
+   "no": 10,
+   "other": "Nico O'Reilly",
+   "otherNo": 33,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "MCI",
+   "player": "Mateo Kovacic",
+   "no": 8,
+   "other": "Elliot Anderson",
+   "otherNo": 5,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "75",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Alex Tóth",
+   "no": 27,
+   "other": "Justin Kluivert",
+   "otherNo": 19,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "75",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Tyler Adams",
+   "no": 12,
+   "other": "Lewis Cook",
+   "otherNo": 4,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "75",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Daniel Jebbison",
+   "no": 29,
+   "other": "Evanilson",
+   "otherNo": 9,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "78",
+   "type": "B",
+   "kind": "Y",
+   "team": "MCI",
+   "player": "Phil Foden",
+   "no": 47,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "MCI",
+   "player": "Jack Grealish",
+   "no": 18,
+   "other": "Phil Foden",
+   "otherNo": 47,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "84",
+   "type": "G",
+   "kind": "G",
+   "team": "MCI",
+   "player": "Marc Guéhi",
+   "no": 6,
+   "other": "Rayan Cherki",
+   "otherNo": 10,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "85",
+   "type": "B",
+   "kind": "Y",
+   "team": "BOU",
+   "player": "António Silva",
+   "no": 14,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "89",
+   "type": "S",
+   "kind": null,
+   "team": "BOU",
+   "player": "Ben Gannon-Doak",
+   "no": 11,
+   "other": "Rayan",
+   "otherNo": 37,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "90+1",
+   "type": "G",
+   "kind": "G",
+   "team": "MCI",
+   "player": "Josko Gvardiol",
+   "no": 24,
+   "other": "Rayan Cherki",
+   "otherNo": 10,
+   "score": [
+    2,
+    1
+   ]
+  }
+ ],
+ "updated": 1787497047881
+}

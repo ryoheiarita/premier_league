@@ -1,0 +1,588 @@
+{
+ "id": 128925,
+ "mw": 1,
+ "home": "EVE",
+ "away": "CRY",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+8'00",
+ "score": [
+  2,
+  0
+ ],
+ "ht": [
+  1,
+  0
+ ],
+ "kickoff": 1787407200000,
+ "ground": "Hill Dickinson Stadium",
+ "attendance": 51820,
+ "referee": "Paul Tierney",
+ "lineups": {
+  "EVE": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     34,
+     6,
+     4,
+     16
+    ],
+    [
+     45,
+     30
+    ],
+    [
+     10,
+     8,
+     19
+    ],
+    [
+     11
+    ]
+   ],
+   "xi": [
+    {
+     "no": 34,
+     "name": "Merlin Röhl",
+     "pos": "D",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 4,
+     "name": "Jarrad Branthwaite",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 19,
+     "name": "Tyrique George",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 11,
+     "name": "Thierno Barry",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 8,
+     "name": "Kiernan Dewsbury-Hall",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 16,
+     "name": "Vitalii Mykolenko",
+     "pos": "D",
+     "iso": "UA",
+     "country": "Ukraine"
+    },
+    {
+     "no": 6,
+     "name": "James Tarkowski",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 30,
+     "name": "Hayden Hackney",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "Jordan Pickford",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Iliman Ndiaye",
+     "pos": "M",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 45,
+     "name": "Harrison Armstrong",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 5,
+     "name": "Michael Keane",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 24,
+     "name": "Charly Alcaraz",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 37,
+     "name": "James Garner",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 2,
+     "name": "Nathan Patterson",
+     "pos": "D",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 15,
+     "name": "Jake O'Brien",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 9,
+     "name": "Beto",
+     "pos": "F",
+     "iso": "GW",
+     "country": "Guinea-Bissau"
+    },
+    {
+     "no": 22,
+     "name": "Brennan Johnson",
+     "pos": "F",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 12,
+     "name": "Mark Travers",
+     "pos": "G",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 20,
+     "name": "Tyler Dibling",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "CRY": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     6,
+     26,
+     4
+    ],
+    [
+     2,
+     20,
+     18,
+     3
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     14
+    ]
+   ],
+   "xi": [
+    {
+     "no": 4,
+     "name": "Chadi Riad",
+     "pos": "D",
+     "iso": "MA",
+     "country": "Morocco"
+    },
+    {
+     "no": 14,
+     "name": "Jean-Philippe Mateta",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 20,
+     "name": "Adam Wharton",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Eddie Nketiah",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 26,
+     "name": "Chris Richards",
+     "pos": "D",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 3,
+     "name": "Tyrick Mitchell",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Jaydee Canvot",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 11,
+     "name": "Dwight McNeil",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "Dean Henderson",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 2,
+     "name": "Daniel Muñoz",
+     "pos": "M",
+     "iso": "CO",
+     "country": "Colombia"
+    },
+    {
+     "no": 18,
+     "name": "Daichi Kamada",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    }
+   ],
+   "subs": [
+    {
+     "no": 22,
+     "name": "Jørgen Strand Larsen",
+     "pos": "F",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 25,
+     "name": "Anan Khalaili",
+     "pos": "F",
+     "iso": "IL",
+     "country": "Israel"
+    },
+    {
+     "no": 29,
+     "name": "Evann Guessand",
+     "pos": "F",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 30,
+     "name": "Óscar Mingueza",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 17,
+     "name": "Takehiro Tomiyasu",
+     "pos": "D",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 19,
+     "name": "Will Hughes",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 44,
+     "name": "Walter Benítez",
+     "pos": "G",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 10,
+     "name": "Yéremy Pino",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 24,
+     "name": "Borna Sosa",
+     "pos": "D",
+     "iso": "HR",
+     "country": "Croatia"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "CRY": {
+   "accurate_pass": 480,
+   "total_pass": 555,
+   "duel_won": 44,
+   "possession_percentage": 57.4,
+   "touches": 759,
+   "total_scoring_att": 10,
+   "duel_lost": 50,
+   "touches_in_opp_box": 13,
+   "total_clearance": 36,
+   "fk_foul_lost": 15,
+   "big_chance_missed": 4,
+   "aerial_won": 13,
+   "big_chance_created": 4,
+   "total_tackle": 25,
+   "aerial_lost": 17,
+   "interception": 10,
+   "won_tackle": 16,
+   "total_cross": 13,
+   "ontarget_scoring_att": 4,
+   "blocked_scoring_att": 3,
+   "saves": 2,
+   "total_yel_card": 1,
+   "accurate_cross": 3
+  },
+  "EVE": {
+   "accurate_pass": 335,
+   "total_pass": 409,
+   "possession_percentage": 42.6,
+   "touches": 624,
+   "fk_foul_lost": 4,
+   "duel_lost": 44,
+   "duel_won": 50,
+   "total_cross": 14,
+   "aerial_lost": 13,
+   "touches_in_opp_box": 33,
+   "aerial_won": 17,
+   "interception": 10,
+   "total_clearance": 19,
+   "saves": 4,
+   "total_tackle": 15,
+   "ontarget_scoring_att": 4,
+   "total_scoring_att": 15,
+   "won_tackle": 8,
+   "total_offside": 2,
+   "corner_taken": 4,
+   "blocked_scoring_att": 7,
+   "accurate_cross": 2,
+   "big_chance_created": 1
+  }
+ },
+ "events": [
+  {
+   "min": "30",
+   "type": "B",
+   "kind": "Y",
+   "team": "CRY",
+   "player": "Daichi Kamada",
+   "no": 18,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "42",
+   "type": "G",
+   "kind": "G",
+   "team": "EVE",
+   "player": "Kiernan Dewsbury-Hall",
+   "no": 8,
+   "other": "Harrison Armstrong",
+   "otherNo": 45,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "53",
+   "type": "G",
+   "kind": "G",
+   "team": "EVE",
+   "player": "Thierno Barry",
+   "no": 11,
+   "other": "Iliman Ndiaye",
+   "otherNo": 10,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "55",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Anan Khalaili",
+   "no": 25,
+   "other": "Daniel Muñoz",
+   "otherNo": 2,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "55",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Yéremy Pino",
+   "no": 10,
+   "other": "Eddie Nketiah",
+   "otherNo": 9,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Evann Guessand",
+   "no": 29,
+   "other": "Dwight McNeil",
+   "otherNo": 11,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "63",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Jørgen Strand Larsen",
+   "no": 22,
+   "other": "Jean-Philippe Mateta",
+   "otherNo": 14,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "72",
+   "type": "S",
+   "kind": null,
+   "team": "CRY",
+   "player": "Takehiro Tomiyasu",
+   "no": 17,
+   "other": "Chadi Riad",
+   "otherNo": 4,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "79",
+   "type": "S",
+   "kind": null,
+   "team": "EVE",
+   "player": "Beto",
+   "no": 9,
+   "other": "Thierno Barry",
+   "otherNo": 11,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "79",
+   "type": "S",
+   "kind": null,
+   "team": "EVE",
+   "player": "James Garner",
+   "no": 37,
+   "other": "Hayden Hackney",
+   "otherNo": 30,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "84",
+   "type": "S",
+   "kind": null,
+   "team": "EVE",
+   "player": "Brennan Johnson",
+   "no": 22,
+   "other": "Tyrique George",
+   "otherNo": 19,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "90+4",
+   "type": "S",
+   "kind": null,
+   "team": "EVE",
+   "player": "Charly Alcaraz",
+   "no": 24,
+   "other": "Kiernan Dewsbury-Hall",
+   "otherNo": 8,
+   "score": [
+    2,
+    0
+   ]
+  }
+ ],
+ "updated": 1787414308874
+}

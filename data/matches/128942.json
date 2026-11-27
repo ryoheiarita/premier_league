@@ -1,0 +1,618 @@
+{
+ "id": 128942,
+ "mw": 2,
+ "home": "TOT",
+ "away": "NEW",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+5'00",
+ "score": [
+  0,
+  2
+ ],
+ "ht": [
+  0,
+  0
+ ],
+ "kickoff": 1788021000000,
+ "ground": "Tottenham Hotspur Stadium",
+ "attendance": 61025,
+ "referee": "Peter Bankes",
+ "lineups": {
+  "TOT": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     31
+    ],
+    [
+     14,
+     6,
+     37,
+     3
+    ],
+    [
+     30,
+     16
+    ],
+    [
+     23,
+     18,
+     11
+    ],
+    [
+     22
+    ]
+   ],
+   "xi": [
+    {
+     "no": 37,
+     "name": "Micky van de Ven",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands",
+     "c": true
+    },
+    {
+     "no": 11,
+     "name": "Mathys Tel",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 18,
+     "name": "Mateus Fernandes",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 6,
+     "name": "Jan Paul van Hecke",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 3,
+     "name": "Andy Robertson",
+     "pos": "D",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 22,
+     "name": "Omar Marmoush",
+     "pos": "F",
+     "iso": "EG",
+     "country": "Egypt"
+    },
+    {
+     "no": 31,
+     "name": "Antonín Kinsky",
+     "pos": "G",
+     "iso": "CZ",
+     "country": "Czech Republic"
+    },
+    {
+     "no": 16,
+     "name": "Sandro Tonali",
+     "pos": "M",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 23,
+     "name": "Pedro Porro",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 30,
+     "name": "Rodrigo Bentancur",
+     "pos": "M",
+     "iso": "UY",
+     "country": "Uruguay"
+    },
+    {
+     "no": 14,
+     "name": "Archie Gray",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 5,
+     "name": "Marcos Senesi",
+     "pos": "D",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 20,
+     "name": "Mohammed Kudus",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 33,
+     "name": "Ben Davies",
+     "pos": "D",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 8,
+     "name": "Conor Gallagher",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 19,
+     "name": "Dominic Solanke",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 15,
+     "name": "Lucas Bergvall",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 39,
+     "name": "Martin Dúbravka",
+     "pos": "G",
+     "iso": "SK",
+     "country": "Slovakia"
+    },
+    {
+     "no": 13,
+     "name": "Destiny Udogie",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 47,
+     "name": "Mikey Moore",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "NEW": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     21
+    ],
+    [
+     37,
+     12,
+     4,
+     3
+    ],
+    [
+     6,
+     67
+    ],
+    [
+     19,
+     28,
+     11
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 67,
+     "name": "Lewis Miley",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Nico González",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 21,
+     "name": "Lukás Hornícek",
+     "pos": "G",
+     "iso": "CZ",
+     "country": "Czech Republic"
+    },
+    {
+     "no": 37,
+     "name": "Amar Dedic",
+     "pos": "D",
+     "iso": "BA",
+     "country": "Bosnia & Herzegovina"
+    },
+    {
+     "no": 4,
+     "name": "Sven Botman",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 11,
+     "name": "Harvey Barnes",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 28,
+     "name": "Joe Willock",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Yoane Wissa",
+     "pos": "F",
+     "iso": "CD",
+     "country": "DR Congo"
+    },
+    {
+     "no": 19,
+     "name": "Anthony Elanga",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 3,
+     "name": "Lewis Hall",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 12,
+     "name": "Malick Thiaw",
+     "pos": "D",
+     "iso": "DE",
+     "country": "Germany",
+     "c": true
+    }
+   ],
+   "subs": [
+    {
+     "no": 27,
+     "name": "Nick Woltemade",
+     "pos": "F",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 23,
+     "name": "Jacob Murphy",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 17,
+     "name": "Bazoumana Touré",
+     "pos": "F",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 24,
+     "name": "Ewen Jaouen",
+     "pos": "G",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 5,
+     "name": "Fabian Schär",
+     "pos": "D",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 8,
+     "name": "Aladji Bamba",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 14,
+     "name": "Sean Steur",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 41,
+     "name": "Jacob Ramsey",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 51,
+     "name": "Leo Shahar",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "TOT": {
+   "total_clearance": 20,
+   "aerial_lost": 14,
+   "touches": 669,
+   "duel_lost": 46,
+   "possession_percentage": 57.5,
+   "total_pass": 498,
+   "accurate_pass": 442,
+   "fk_foul_lost": 15,
+   "total_yel_card": 1,
+   "won_tackle": 9,
+   "duel_won": 39,
+   "total_tackle": 13,
+   "touches_in_opp_box": 33,
+   "ontarget_scoring_att": 6,
+   "aerial_won": 10,
+   "total_scoring_att": 17,
+   "corner_taken": 9,
+   "total_cross": 25,
+   "total_offside": 2,
+   "interception": 4,
+   "accurate_cross": 5,
+   "big_chance_created": 2,
+   "big_chance_missed": 2,
+   "blocked_scoring_att": 3
+  },
+  "NEW": {
+   "touches": 541,
+   "accurate_pass": 314,
+   "possession_percentage": 42.5,
+   "total_pass": 373,
+   "aerial_won": 14,
+   "duel_won": 46,
+   "touches_in_opp_box": 21,
+   "total_cross": 14,
+   "corner_taken": 7,
+   "duel_lost": 39,
+   "accurate_cross": 6,
+   "fk_foul_lost": 9,
+   "total_scoring_att": 11,
+   "won_tackle": 4,
+   "total_tackle": 12,
+   "interception": 3,
+   "total_yel_card": 2,
+   "saves": 4,
+   "aerial_lost": 10,
+   "total_clearance": 29,
+   "blocked_scoring_att": 2,
+   "ontarget_scoring_att": 2,
+   "big_chance_created": 1,
+   "total_offside": 1
+  }
+ },
+ "events": [
+  {
+   "min": "03",
+   "type": "B",
+   "kind": "Y",
+   "team": "TOT",
+   "player": "Micky van de Ven",
+   "no": 37,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "13",
+   "type": "B",
+   "kind": "Y",
+   "team": "NEW",
+   "player": "Nico González",
+   "no": 6,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "62",
+   "type": "G",
+   "kind": "G",
+   "team": "NEW",
+   "player": "Anthony Elanga",
+   "no": 19,
+   "other": "Amar Dedic",
+   "otherNo": 37,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "68",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Destiny Udogie",
+   "no": 13,
+   "other": "Andy Robertson",
+   "otherNo": 3,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "68",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Mikey Moore",
+   "no": 47,
+   "other": "Archie Gray",
+   "otherNo": 14,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "68",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Mohammed Kudus",
+   "no": 20,
+   "other": "Mathys Tel",
+   "otherNo": 11,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Nick Woltemade",
+   "no": 27,
+   "other": "Joe Willock",
+   "otherNo": 28,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Sean Steur",
+   "no": 14,
+   "other": "Nico González",
+   "otherNo": 6,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "72",
+   "type": "G",
+   "kind": "G",
+   "team": "NEW",
+   "player": "Yoane Wissa",
+   "no": 9,
+   "other": "Nick Woltemade",
+   "otherNo": 27,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "75",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Dominic Solanke",
+   "no": 19,
+   "other": "Sandro Tonali",
+   "otherNo": 16,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "79",
+   "type": "B",
+   "kind": "Y",
+   "team": "NEW",
+   "player": "Sven Botman",
+   "no": 4,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Jacob Murphy",
+   "no": 23,
+   "other": "Anthony Elanga",
+   "otherNo": 19,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Jacob Ramsey",
+   "no": 41,
+   "other": "Yoane Wissa",
+   "otherNo": 9,
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "min": "90+3",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Bazoumana Touré",
+   "no": 17,
+   "other": "Harvey Barnes",
+   "otherNo": 11,
+   "score": [
+    0,
+    2
+   ]
+  }
+ ],
+ "updated": 1788068130117
+}

@@ -1,0 +1,605 @@
+{
+ "id": 128967,
+ "mw": 5,
+ "home": "FUL",
+ "away": "MUN",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+4'00",
+ "score": [
+  1,
+  1
+ ],
+ "ht": [
+  0,
+  0
+ ],
+ "kickoff": 1789918200000,
+ "ground": "Craven Cottage",
+ "attendance": null,
+ "referee": "Peter Bankes",
+ "lineups": {
+  "FUL": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     21,
+     22,
+     3,
+     33
+    ],
+    [
+     16,
+     19
+    ],
+    [
+     14,
+     24,
+     17
+    ],
+    [
+     7
+    ]
+   ],
+   "xi": [
+    {
+     "no": 22,
+     "name": "David Affengruber",
+     "pos": "D",
+     "iso": "AT",
+     "country": "Austria"
+    },
+    {
+     "no": 24,
+     "name": "Josh King",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 33,
+     "name": "Antonee Robinson",
+     "pos": "D",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 19,
+     "name": "Shea Charles",
+     "pos": "M",
+     "iso": "GB-NIR",
+     "country": "Northern Ireland"
+    },
+    {
+     "no": 7,
+     "name": "Gonzalo García",
+     "pos": "F",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 17,
+     "name": "Alex Iwobi",
+     "pos": "M",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 1,
+     "name": "Bernd Leno",
+     "pos": "G",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 14,
+     "name": "Oscar Bobb",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 21,
+     "name": "Timothy Castagne",
+     "pos": "D",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 3,
+     "name": "Calvin Bassey",
+     "pos": "D",
+     "iso": "NG",
+     "country": "Nigeria",
+     "c": true
+    },
+    {
+     "no": 16,
+     "name": "Sander Berge",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway"
+    }
+   ],
+   "subs": [
+    {
+     "no": 30,
+     "name": "Ryan Sessegnon",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 15,
+     "name": "Hugo Larsson",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 9,
+     "name": "Rodrigo Muniz",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 5,
+     "name": "Joachim Andersen",
+     "pos": "D",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 8,
+     "name": "César Palacios",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 23,
+     "name": "Benjamin Lecomte",
+     "pos": "G",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 32,
+     "name": "Emile Smith Rowe",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 11,
+     "name": "Kevin",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 20,
+     "name": "Manuel Ángel",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    }
+   ]
+  },
+  "MUN": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     2,
+     5,
+     6,
+     23
+    ],
+    [
+     37,
+     18
+    ],
+    [
+     19,
+     8,
+     9
+    ],
+    [
+     10
+    ]
+   ],
+   "xi": [
+    {
+     "no": 1,
+     "name": "Senne Lammens",
+     "pos": "G",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 2,
+     "name": "Diogo Dalot",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 8,
+     "name": "Bruno Fernandes",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal",
+     "c": true
+    },
+    {
+     "no": 23,
+     "name": "Luke Shaw",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 5,
+     "name": "Harry Maguire",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 18,
+     "name": "Youri Tielemans",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 10,
+     "name": "Matheus Cunha",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 9,
+     "name": "Marcus Rashford",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 37,
+     "name": "Kobbie Mainoo",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Lisandro Martínez",
+     "pos": "D",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 19,
+     "name": "Bryan Mbeumo",
+     "pos": "M",
+     "iso": "CM",
+     "country": "Cameroon"
+    }
+   ],
+   "subs": [
+    {
+     "no": 15,
+     "name": "Leny Yoro",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 20,
+     "name": "Carlos Baleba",
+     "pos": "M",
+     "iso": "CM",
+     "country": "Cameroon"
+    },
+    {
+     "no": 17,
+     "name": "Andrey Santos",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 13,
+     "name": "Patrick Dorgu",
+     "pos": "D",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 11,
+     "name": "Joshua Zirkzee",
+     "pos": "F",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 7,
+     "name": "Mason Mount",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 31,
+     "name": "Shea Lacey",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 12,
+     "name": "Karl Darlow",
+     "pos": "G",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 3,
+     "name": "Noussair Mazraoui",
+     "pos": "D",
+     "iso": "MA",
+     "country": "Morocco"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "MUN": {
+   "total_pass": 588,
+   "aerial_won": 11,
+   "accurate_pass": 527,
+   "touches": 757,
+   "duel_won": 32,
+   "possession_percentage": 57.3,
+   "interception": 9,
+   "won_tackle": 6,
+   "total_tackle": 7,
+   "total_offside": 2,
+   "total_cross": 31,
+   "touches_in_opp_box": 42,
+   "accurate_cross": 7,
+   "duel_lost": 34,
+   "aerial_lost": 8,
+   "corner_taken": 13,
+   "ontarget_scoring_att": 6,
+   "blocked_scoring_att": 13,
+   "total_scoring_att": 29,
+   "fk_foul_lost": 5,
+   "total_clearance": 11,
+   "big_chance_created": 2,
+   "big_chance_missed": 2,
+   "saves": 6
+  },
+  "FUL": {
+   "touches": 621,
+   "total_pass": 448,
+   "duel_lost": 32,
+   "possession_percentage": 42.7,
+   "accurate_pass": 394,
+   "aerial_lost": 10,
+   "total_scoring_att": 12,
+   "touches_in_opp_box": 19,
+   "total_cross": 10,
+   "aerial_won": 8,
+   "duel_won": 34,
+   "total_clearance": 39,
+   "total_tackle": 13,
+   "saves": 5,
+   "won_tackle": 8,
+   "corner_taken": 3,
+   "big_chance_missed": 3,
+   "big_chance_created": 3,
+   "interception": 6,
+   "fk_foul_lost": 9,
+   "accurate_cross": 3,
+   "ontarget_scoring_att": 6,
+   "total_offside": 1,
+   "total_yel_card": 3,
+   "blocked_scoring_att": 1
+  }
+ },
+ "events": [
+  {
+   "min": "45",
+   "type": "B",
+   "kind": "Y",
+   "team": "FUL",
+   "player": "Josh King",
+   "no": 24,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "50",
+   "type": "B",
+   "kind": "Y",
+   "team": "FUL",
+   "player": "Timothy Castagne",
+   "no": 21,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "63",
+   "type": "O",
+   "kind": "O",
+   "team": "FUL",
+   "player": "Lisandro Martínez",
+   "no": 6,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "FUL",
+   "player": "Kevin",
+   "no": 11,
+   "other": "Oscar Bobb",
+   "otherNo": 14,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "FUL",
+   "player": "César Palacios",
+   "no": 8,
+   "other": "Alex Iwobi",
+   "otherNo": 17,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "77",
+   "type": "S",
+   "kind": null,
+   "team": "FUL",
+   "player": "Hugo Larsson",
+   "no": 15,
+   "other": "Sander Berge",
+   "otherNo": 16,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "77",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Joshua Zirkzee",
+   "no": 11,
+   "other": "Marcus Rashford",
+   "otherNo": 9,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "80",
+   "type": "S",
+   "kind": null,
+   "team": "FUL",
+   "player": "Rodrigo Muniz",
+   "no": 9,
+   "other": "Gonzalo García",
+   "otherNo": 7,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "80",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Mason Mount",
+   "no": 7,
+   "other": "Kobbie Mainoo",
+   "otherNo": 37,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "80",
+   "type": "S",
+   "kind": null,
+   "team": "FUL",
+   "player": "Joachim Andersen",
+   "no": 5,
+   "other": "Josh King",
+   "otherNo": 24,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "84",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Patrick Dorgu",
+   "no": 13,
+   "other": "Luke Shaw",
+   "otherNo": 23,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "85",
+   "type": "B",
+   "kind": "Y",
+   "team": "FUL",
+   "player": "Rodrigo Muniz",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "89",
+   "type": "G",
+   "kind": "G",
+   "team": "MUN",
+   "player": "Matheus Cunha",
+   "no": 10,
+   "other": "Patrick Dorgu",
+   "otherNo": 13,
+   "score": [
+    1,
+    1
+   ]
+  }
+ ],
+ "updated": 1789924823764
+}

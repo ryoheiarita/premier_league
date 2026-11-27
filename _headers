@@ -1,0 +1,6 @@
+# Cloudflare Pages のヘッダー設定。
+# 検索エンジンに載せない（index.html の meta robots と同じ指定を全ファイルに掛ける）。
+# robots.txt で Disallow にはしない。クロール自体を止めると noindex を読んでもらえず、
+# 外部リンク経由で URL だけ検索結果に残ることがあるため。
+/*
+  X-Robots-Tag: noindex, nofollow

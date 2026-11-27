@@ -1,0 +1,674 @@
+{
+ "id": 128965,
+ "mw": 5,
+ "home": "BHA",
+ "away": "ARS",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+7'00",
+ "score": [
+  3,
+  0
+ ],
+ "ht": [
+  2,
+  0
+ ],
+ "kickoff": 1789826400000,
+ "ground": "American Express Stadium",
+ "attendance": 31944,
+ "referee": "Darren England",
+ "lineups": {
+  "BHA": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     24,
+     44,
+     4,
+     21
+    ],
+    [
+     14,
+     13
+    ],
+    [
+     25,
+     26,
+     29
+    ],
+    [
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 25,
+     "name": "Diego Gómez",
+     "pos": "M",
+     "iso": "PY",
+     "country": "Paraguay"
+    },
+    {
+     "no": 13,
+     "name": "Pascal Groß",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany",
+     "c": true
+    },
+    {
+     "no": 29,
+     "name": "Maxim De Cuyper",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 14,
+     "name": "Chema Andrés",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 44,
+     "name": "Luka Vuskovic",
+     "pos": "D",
+     "iso": "HR",
+     "country": "Croatia"
+    },
+    {
+     "no": 24,
+     "name": "Ferdi Kadioglu",
+     "pos": "D",
+     "iso": "TR",
+     "country": "Turkiye"
+    },
+    {
+     "no": 1,
+     "name": "Bart Verbruggen",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 21,
+     "name": "Olivier Boscagli",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 26,
+     "name": "Yasin Ayari",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 19,
+     "name": "Charalampos Kostoulas",
+     "pos": "F",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 4,
+     "name": "Pascal Struijk",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    }
+   ],
+   "subs": [
+    {
+     "no": 10,
+     "name": "Georginio Rutter",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 12,
+     "name": "Promise David",
+     "pos": "F",
+     "iso": "CA",
+     "country": "Canada"
+    },
+    {
+     "no": 30,
+     "name": "Michael Svoboda",
+     "pos": "D",
+     "iso": "AT",
+     "country": "Austria"
+    },
+    {
+     "no": 15,
+     "name": "Ibrahim Osman",
+     "pos": "F",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 23,
+     "name": "Jason Steele",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 35,
+     "name": "Malick Yalcouyé",
+     "pos": "M",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 33,
+     "name": "Matt O'Riley",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 20,
+     "name": "Costinha",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 3,
+     "name": "Jaouen Hadjam",
+     "pos": "D",
+     "iso": "DZ",
+     "country": "Algeria"
+    }
+   ]
+  },
+  "ARS": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     12,
+     15,
+     6,
+     33
+    ],
+    [
+     41,
+     39
+    ],
+    [
+     7,
+     8,
+     17
+    ],
+    [
+     29
+    ]
+   ],
+   "xi": [
+    {
+     "no": 8,
+     "name": "Martin Ødegaard",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway",
+     "c": true
+    },
+    {
+     "no": 33,
+     "name": "Riccardo Calafiori",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 15,
+     "name": "Ezri Konsa",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 17,
+     "name": "Christos Tzolis",
+     "pos": "M",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 1,
+     "name": "David Raya",
+     "pos": "G",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 41,
+     "name": "Declan Rice",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 39,
+     "name": "Bruno Guimarães",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 6,
+     "name": "Gabriel Magalhães",
+     "pos": "D",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 12,
+     "name": "Jurriën Timber",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 29,
+     "name": "Kai Havertz",
+     "pos": "F",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 7,
+     "name": "Bukayo Saka",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 13,
+     "name": "Kepa Arrizabalaga",
+     "pos": "G",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 23,
+     "name": "Mikel Merino",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 56,
+     "name": "Max Dowman",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 5,
+     "name": "Piero Hincapié",
+     "pos": "D",
+     "iso": "EC",
+     "country": "Ecuador"
+    },
+    {
+     "no": 20,
+     "name": "Noni Madueke",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 49,
+     "name": "Myles Lewis-Skelly",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Eberechi Eze",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 36,
+     "name": "Martín Zubimendi",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 14,
+     "name": "Viktor Gyökeres",
+     "pos": "F",
+     "iso": "SE",
+     "country": "Sweden"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ARS": {
+   "duel_won": 47,
+   "possession_percentage": 58.7,
+   "total_pass": 476,
+   "touches": 650,
+   "accurate_pass": 402,
+   "total_tackle": 13,
+   "total_clearance": 14,
+   "interception": 6,
+   "duel_lost": 45,
+   "aerial_lost": 18,
+   "total_offside": 2,
+   "won_tackle": 9,
+   "saves": 2,
+   "fk_foul_lost": 10,
+   "touches_in_opp_box": 26,
+   "total_cross": 15,
+   "blocked_scoring_att": 4,
+   "total_scoring_att": 8,
+   "accurate_cross": 5,
+   "aerial_won": 14,
+   "ontarget_scoring_att": 2,
+   "big_chance_missed": 2,
+   "corner_taken": 5,
+   "big_chance_created": 1
+  },
+  "BHA": {
+   "total_pass": 335,
+   "duel_lost": 46,
+   "accurate_pass": 255,
+   "interception": 10,
+   "possession_percentage": 41.3,
+   "touches": 492,
+   "touches_in_opp_box": 28,
+   "total_scoring_att": 17,
+   "total_tackle": 16,
+   "total_clearance": 13,
+   "duel_won": 47,
+   "won_tackle": 10,
+   "aerial_won": 19,
+   "fk_foul_lost": 13,
+   "ontarget_scoring_att": 5,
+   "corner_taken": 5,
+   "blocked_scoring_att": 3,
+   "accurate_cross": 6,
+   "total_cross": 16,
+   "total_yel_card": 4,
+   "big_chance_missed": 3,
+   "big_chance_created": 3,
+   "aerial_lost": 13,
+   "saves": 2
+  }
+ },
+ "events": [
+  {
+   "min": "31",
+   "type": "G",
+   "kind": "G",
+   "team": "BHA",
+   "player": "Pascal Groß",
+   "no": 13,
+   "other": "Charalampos Kostoulas",
+   "otherNo": 19,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "33",
+   "type": "B",
+   "kind": "Y",
+   "team": "BHA",
+   "player": "Charalampos Kostoulas",
+   "no": 19,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "G",
+   "kind": "G",
+   "team": "BHA",
+   "player": "Charalampos Kostoulas",
+   "no": 19,
+   "other": "Diego Gómez",
+   "otherNo": 25,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "45+1",
+   "type": "B",
+   "kind": "Y",
+   "team": "BHA",
+   "player": "Ferdi Kadioglu",
+   "no": 24,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "57",
+   "type": "G",
+   "kind": "G",
+   "team": "BHA",
+   "player": "Chema Andrés",
+   "no": 14,
+   "other": "Pascal Groß",
+   "otherNo": 13,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "60",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Mikel Merino",
+   "no": 23,
+   "other": "Bruno Guimarães",
+   "otherNo": 39,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "60",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Martín Zubimendi",
+   "no": 36,
+   "other": "Jurriën Timber",
+   "otherNo": 12,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "71",
+   "type": "B",
+   "kind": "Y",
+   "team": "BHA",
+   "player": "Pascal Struijk",
+   "no": 4,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "73",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Viktor Gyökeres",
+   "no": 14,
+   "other": "Martin Ødegaard",
+   "otherNo": 8,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "73",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Eberechi Eze",
+   "no": 10,
+   "other": "Christos Tzolis",
+   "otherNo": 17,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "76",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Georginio Rutter",
+   "no": 10,
+   "other": "Charalampos Kostoulas",
+   "otherNo": 19,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "76",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Costinha",
+   "no": 20,
+   "other": "Ferdi Kadioglu",
+   "otherNo": 24,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "81",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Max Dowman",
+   "no": 56,
+   "other": "Bukayo Saka",
+   "otherNo": 7,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "85",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Malick Yalcouyé",
+   "no": 35,
+   "other": "Chema Andrés",
+   "otherNo": 14,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "86",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Michael Svoboda",
+   "no": 30,
+   "other": "Pascal Struijk",
+   "otherNo": 4,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "86",
+   "type": "S",
+   "kind": null,
+   "team": "BHA",
+   "player": "Matt O'Riley",
+   "no": 33,
+   "other": "Diego Gómez",
+   "otherNo": 25,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "90+1",
+   "type": "B",
+   "kind": "Y",
+   "team": "BHA",
+   "player": "Maxim De Cuyper",
+   "no": 29,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "90+7",
+   "type": "B",
+   "kind": "Y",
+   "team": "ARS",
+   "player": "Declan Rice",
+   "no": 41,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    3,
+    0
+   ]
+  }
+ ],
+ "updated": 1789833377348
+}

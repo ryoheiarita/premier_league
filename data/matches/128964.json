@@ -1,0 +1,619 @@
+{
+ "id": 128964,
+ "mw": 5,
+ "home": "BRE",
+ "away": "CHE",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+7'00",
+ "score": [
+  3,
+  0
+ ],
+ "ht": [
+  0,
+  0
+ ],
+ "kickoff": 1789758000000,
+ "ground": "Gtech Community Stadium",
+ "attendance": null,
+ "referee": "Andy Madley",
+ "lineups": {
+  "BRE": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     33,
+     44,
+     20,
+     23
+    ],
+    [
+     6,
+     27
+    ],
+    [
+     19,
+     24,
+     7
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 23,
+     "name": "Keane Lewis-Potter",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "Kevin Schade",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 6,
+     "name": "Yehor Yarmoliuk",
+     "pos": "M",
+     "iso": "UA",
+     "country": "Ukraine"
+    },
+    {
+     "no": 1,
+     "name": "Caoimhín Kelleher",
+     "pos": "G",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 24,
+     "name": "Mikkel Damsgaard",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 20,
+     "name": "Kristoffer Ajer",
+     "pos": "D",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 44,
+     "name": "Jannik Schuster",
+     "pos": "D",
+     "iso": "AT",
+     "country": "Austria"
+    },
+    {
+     "no": 9,
+     "name": "Igor Thiago",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 27,
+     "name": "Vitaly Janelt",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany",
+     "c": true
+    },
+    {
+     "no": 33,
+     "name": "Michael Kayode",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 19,
+     "name": "Jaidon Anthony",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 11,
+     "name": "Dango Ouattara",
+     "pos": "F",
+     "iso": "BF",
+     "country": "Burkina Faso"
+    },
+    {
+     "no": 13,
+     "name": "Callum Wilson",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 3,
+     "name": "Rico Henry",
+     "pos": "D",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 48,
+     "name": "Benjamin Fredrick",
+     "pos": "D",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 25,
+     "name": "El Hadji Malick Diouf",
+     "pos": "D",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 18,
+     "name": "Mamadou Sangaré",
+     "pos": "M",
+     "iso": "ML",
+     "country": "Mali"
+    },
+    {
+     "no": 2,
+     "name": "Aaron Hickey",
+     "pos": "D",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 14,
+     "name": "Fábio Carvalho",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 31,
+     "name": "Ellery Balcombe",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "CHE": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     3,
+     5,
+     6
+    ],
+    [
+     7,
+     14,
+     4,
+     29
+    ],
+    [
+     10,
+     17
+    ],
+    [
+     18
+    ]
+   ],
+   "xi": [
+    {
+     "no": 17,
+     "name": "Morgan Rogers",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 29,
+     "name": "Pep Chavarría",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 6,
+     "name": "Levi Colwill",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 14,
+     "name": "Jordan Henderson",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 18,
+     "name": "Danny Welbeck",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "Pedro Neto",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 4,
+     "name": "Valentín Barco",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 1,
+     "name": "Emiliano Martínez",
+     "pos": "G",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 5,
+     "name": "Maxence Lacroix",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 3,
+     "name": "Wesley Fofana",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 10,
+     "name": "Cole Palmer",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 39,
+     "name": "Mike Penders",
+     "pos": "G",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 23,
+     "name": "Geovany Quenda",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 41,
+     "name": "Estêvão",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 34,
+     "name": "Josh Acheampong",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 27,
+     "name": "Malo Gusto",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 45,
+     "name": "Roméo Lavia",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 32,
+     "name": "Mahdi Nicoll-Jazuli",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 21,
+     "name": "Jorrel Hato",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 11,
+     "name": "Jamie Gittens",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "CHE": {
+   "duel_lost": 40,
+   "accurate_pass": 424,
+   "touches": 693,
+   "interception": 13,
+   "aerial_lost": 15,
+   "accurate_cross": 2,
+   "total_pass": 489,
+   "possession_percentage": 59.3,
+   "duel_won": 53,
+   "touches_in_opp_box": 28,
+   "total_cross": 27,
+   "aerial_won": 17,
+   "total_clearance": 28,
+   "total_tackle": 19,
+   "won_tackle": 14,
+   "fk_foul_lost": 7,
+   "total_scoring_att": 12,
+   "ontarget_scoring_att": 2,
+   "corner_taken": 11,
+   "total_offside": 2,
+   "saves": 3,
+   "blocked_scoring_att": 7,
+   "big_chance_created": 1,
+   "big_chance_missed": 1
+  },
+  "BRE": {
+   "accurate_pass": 271,
+   "touches": 526,
+   "fk_foul_lost": 10,
+   "total_pass": 340,
+   "total_clearance": 34,
+   "aerial_won": 15,
+   "duel_won": 40,
+   "duel_lost": 53,
+   "possession_percentage": 40.7,
+   "total_cross": 12,
+   "accurate_cross": 4,
+   "aerial_lost": 17,
+   "total_scoring_att": 13,
+   "touches_in_opp_box": 23,
+   "won_tackle": 8,
+   "total_tackle": 14,
+   "saves": 2,
+   "interception": 7,
+   "corner_taken": 4,
+   "blocked_scoring_att": 4,
+   "ontarget_scoring_att": 6,
+   "total_offside": 2,
+   "big_chance_created": 2,
+   "big_chance_missed": 1,
+   "total_yel_card": 2
+  }
+ },
+ "events": [
+  {
+   "min": "61",
+   "type": "G",
+   "kind": "G",
+   "team": "BRE",
+   "player": "Jaidon Anthony",
+   "no": 19,
+   "other": "Jannik Schuster",
+   "otherNo": 44,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "69",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Aaron Hickey",
+   "no": 2,
+   "other": "Michael Kayode",
+   "otherNo": 33,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "69",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Mamadou Sangaré",
+   "no": 18,
+   "other": "Yehor Yarmoliuk",
+   "otherNo": 6,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Geovany Quenda",
+   "no": 23,
+   "other": "Danny Welbeck",
+   "otherNo": 18,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "71",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Josh Acheampong",
+   "no": 34,
+   "other": "Wesley Fofana",
+   "otherNo": 3,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "81",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "El Hadji Malick Diouf",
+   "no": 25,
+   "other": "Keane Lewis-Potter",
+   "otherNo": 23,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "81",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Dango Ouattara",
+   "no": 11,
+   "other": "Jaidon Anthony",
+   "otherNo": 19,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "83",
+   "type": "G",
+   "kind": "G",
+   "team": "BRE",
+   "player": "Igor Thiago",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "84",
+   "type": "B",
+   "kind": "Y",
+   "team": "BRE",
+   "player": "Igor Thiago",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "85",
+   "type": "B",
+   "kind": "Y",
+   "team": "BRE",
+   "player": "Mamadou Sangaré",
+   "no": 18,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "87",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Mahdi Nicoll-Jazuli",
+   "no": 32,
+   "other": "Valentín Barco",
+   "otherNo": 4,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "87",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Estêvão",
+   "no": 41,
+   "other": "Pedro Neto",
+   "otherNo": 7,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "87",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Fábio Carvalho",
+   "no": 14,
+   "other": "Mikkel Damsgaard",
+   "otherNo": 24,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "90+4",
+   "type": "G",
+   "kind": "G",
+   "team": "BRE",
+   "player": "Fábio Carvalho",
+   "no": 14,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    3,
+    0
+   ]
+  }
+ ],
+ "updated": 1789764842966
+}

@@ -1,0 +1,689 @@
+{
+ "id": 128932,
+ "mw": 1,
+ "home": "FUL",
+ "away": "CHE",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+5'00",
+ "score": [
+  2,
+  3
+ ],
+ "ht": [
+  1,
+  2
+ ],
+ "kickoff": 1787598000000,
+ "ground": "Craven Cottage",
+ "attendance": 27461,
+ "referee": "John Brooks",
+ "lineups": {
+  "FUL": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     21,
+     3,
+     4,
+     33
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     14,
+     24,
+     8
+    ],
+    [
+     7
+    ]
+   ],
+   "xi": [
+    {
+     "no": 3,
+     "name": "Calvin Bassey",
+     "pos": "D",
+     "iso": "NG",
+     "country": "Nigeria",
+     "c": true
+    },
+    {
+     "no": 21,
+     "name": "Timothy Castagne",
+     "pos": "D",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 8,
+     "name": "César Palacios",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 7,
+     "name": "Gonzalo García",
+     "pos": "F",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 14,
+     "name": "Oscar Bobb",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 33,
+     "name": "Antonee Robinson",
+     "pos": "D",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 4,
+     "name": "Jorge Cuenca",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 16,
+     "name": "Sander Berge",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 24,
+     "name": "Josh King",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 17,
+     "name": "Alex Iwobi",
+     "pos": "M",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 1,
+     "name": "Bernd Leno",
+     "pos": "G",
+     "iso": "DE",
+     "country": "Germany"
+    }
+   ],
+   "subs": [
+    {
+     "no": 9,
+     "name": "Rodrigo Muniz",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 32,
+     "name": "Emile Smith Rowe",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Harrison Reed",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 30,
+     "name": "Ryan Sessegnon",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 23,
+     "name": "Benjamin Lecomte",
+     "pos": "G",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 2,
+     "name": "Kenny Tete",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 44,
+     "name": "Luc De Fougerolles",
+     "pos": "D",
+     "iso": "CA",
+     "country": "Canada"
+    },
+    {
+     "no": 19,
+     "name": "Shea Charles",
+     "pos": "M",
+     "iso": "GB-NIR",
+     "country": "Northern Ireland"
+    },
+    {
+     "no": 11,
+     "name": "Kevin",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    }
+   ]
+  },
+  "CHE": {
+   "formation": "3-4-2-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     34,
+     5,
+     6
+    ],
+    [
+     27,
+     24,
+     45,
+     21
+    ],
+    [
+     10,
+     17
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 9,
+     "name": "João Pedro",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 34,
+     "name": "Josh Acheampong",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Cole Palmer",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 5,
+     "name": "Maxence Lacroix",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 45,
+     "name": "Roméo Lavia",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 24,
+     "name": "Reece James",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 21,
+     "name": "Jorrel Hato",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 27,
+     "name": "Malo Gusto",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 1,
+     "name": "Robert Sánchez",
+     "pos": "G",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 17,
+     "name": "Morgan Rogers",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Levi Colwill",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 39,
+     "name": "Mike Penders",
+     "pos": "G",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 8,
+     "name": "Enzo Fernández",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 29,
+     "name": "Pep Chavarría",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 11,
+     "name": "Jamie Gittens",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 4,
+     "name": "Valentín Barco",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 23,
+     "name": "Geovany Quenda",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 41,
+     "name": "Estêvão",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 7,
+     "name": "Pedro Neto",
+     "pos": "F",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 18,
+     "name": "Danny Welbeck",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "CHE": {
+   "possession_percentage": 38.5,
+   "total_pass": 389,
+   "accurate_pass": 317,
+   "total_scoring_att": 18,
+   "touches": 603,
+   "touches_in_opp_box": 37,
+   "ontarget_scoring_att": 6,
+   "big_chance_created": 4,
+   "total_clearance": 22,
+   "won_tackle": 14,
+   "aerial_lost": 14,
+   "total_tackle": 23,
+   "duel_lost": 49,
+   "duel_won": 56,
+   "fk_foul_lost": 7,
+   "aerial_won": 8,
+   "corner_taken": 4,
+   "blocked_scoring_att": 7,
+   "total_yel_card": 3,
+   "interception": 7,
+   "accurate_cross": 5,
+   "total_cross": 11,
+   "saves": 4,
+   "total_offside": 3,
+   "big_chance_missed": 1
+  },
+  "FUL": {
+   "touches": 812,
+   "total_pass": 620,
+   "accurate_pass": 533,
+   "possession_percentage": 61.5,
+   "duel_won": 49,
+   "aerial_won": 14,
+   "total_tackle": 20,
+   "won_tackle": 15,
+   "duel_lost": 56,
+   "aerial_lost": 8,
+   "total_cross": 17,
+   "interception": 9,
+   "saves": 3,
+   "touches_in_opp_box": 24,
+   "corner_taken": 6,
+   "total_clearance": 17,
+   "total_scoring_att": 14,
+   "ontarget_scoring_att": 6,
+   "accurate_cross": 4,
+   "blocked_scoring_att": 5,
+   "fk_foul_lost": 12,
+   "total_yel_card": 2,
+   "big_chance_created": 1,
+   "big_chance_missed": 1
+  }
+ },
+ "events": [
+  {
+   "min": "01",
+   "type": "G",
+   "kind": "G",
+   "team": "CHE",
+   "player": "João Pedro",
+   "no": 9,
+   "other": "Cole Palmer",
+   "otherNo": 10,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "05",
+   "type": "B",
+   "kind": "Y",
+   "team": "CHE",
+   "player": "Levi Colwill",
+   "no": 6,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "12",
+   "type": "B",
+   "kind": "Y",
+   "team": "CHE",
+   "player": "Roméo Lavia",
+   "no": 45,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "23",
+   "type": "G",
+   "kind": "G",
+   "team": "FUL",
+   "player": "Josh King",
+   "no": 24,
+   "other": "Timothy Castagne",
+   "otherNo": 21,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "41",
+   "type": "G",
+   "kind": "G",
+   "team": "CHE",
+   "player": "Morgan Rogers",
+   "no": 17,
+   "other": "Maxence Lacroix",
+   "otherNo": 5,
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "min": "49",
+   "type": "G",
+   "kind": "G",
+   "team": "CHE",
+   "player": "Cole Palmer",
+   "no": 10,
+   "other": "João Pedro",
+   "otherNo": 9,
+   "score": [
+    1,
+    3
+   ]
+  },
+  {
+   "min": "54",
+   "type": "G",
+   "kind": "G",
+   "team": "FUL",
+   "player": "Gonzalo García",
+   "no": 7,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "65",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Enzo Fernández",
+   "no": 8,
+   "other": "Roméo Lavia",
+   "otherNo": 45,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "65",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Pep Chavarría",
+   "no": 29,
+   "other": "Jorrel Hato",
+   "otherNo": 21,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "67",
+   "type": "S",
+   "kind": null,
+   "team": "FUL",
+   "player": "Shea Charles",
+   "no": 19,
+   "other": "Oscar Bobb",
+   "otherNo": 14,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "73",
+   "type": "S",
+   "kind": null,
+   "team": "FUL",
+   "player": "Kevin",
+   "no": 11,
+   "other": "César Palacios",
+   "otherNo": 8,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "73",
+   "type": "S",
+   "kind": null,
+   "team": "FUL",
+   "player": "Ryan Sessegnon",
+   "no": 30,
+   "other": "Sander Berge",
+   "otherNo": 16,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "75",
+   "type": "B",
+   "kind": "Y",
+   "team": "CHE",
+   "player": "Reece James",
+   "no": 24,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "76",
+   "type": "B",
+   "kind": "Y",
+   "team": "FUL",
+   "player": "Calvin Bassey",
+   "no": 3,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "76",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Pedro Neto",
+   "no": 7,
+   "other": "Malo Gusto",
+   "otherNo": 27,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "FUL",
+   "player": "Rodrigo Muniz",
+   "no": 9,
+   "other": "Antonee Robinson",
+   "otherNo": 33,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Geovany Quenda",
+   "no": 23,
+   "other": "Morgan Rogers",
+   "otherNo": 17,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "83",
+   "type": "S",
+   "kind": null,
+   "team": "CHE",
+   "player": "Estêvão",
+   "no": 41,
+   "other": "Cole Palmer",
+   "otherNo": 10,
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "min": "88",
+   "type": "B",
+   "kind": "Y",
+   "team": "FUL",
+   "player": "Timothy Castagne",
+   "no": 21,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    3
+   ]
+  }
+ ],
+ "updated": 1787606548351
+}

@@ -1,0 +1,617 @@
+{
+ "id": 128923,
+ "mw": 1,
+ "home": "ARS",
+ "away": "COV",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+5'00",
+ "score": [
+  3,
+  0
+ ],
+ "ht": [
+  2,
+  0
+ ],
+ "kickoff": 1787338800000,
+ "ground": "Emirates Stadium",
+ "attendance": 60098,
+ "referee": "Thomas Bramall",
+ "lineups": {
+  "ARS": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     4,
+     3,
+     6,
+     33
+    ],
+    [
+     49,
+     41
+    ],
+    [
+     7,
+     8,
+     17
+    ],
+    [
+     29
+    ]
+   ],
+   "xi": [
+    {
+     "no": 3,
+     "name": "Cristhian Mosquera",
+     "pos": "D",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 4,
+     "name": "Ben White",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 49,
+     "name": "Myles Lewis-Skelly",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 17,
+     "name": "Christos Tzolis",
+     "pos": "M",
+     "iso": "GR",
+     "country": "Greece"
+    },
+    {
+     "no": 1,
+     "name": "David Raya",
+     "pos": "G",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 8,
+     "name": "Martin Ødegaard",
+     "pos": "M",
+     "iso": "NO",
+     "country": "Norway",
+     "c": true
+    },
+    {
+     "no": 6,
+     "name": "Gabriel Magalhães",
+     "pos": "D",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 7,
+     "name": "Bukayo Saka",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 29,
+     "name": "Kai Havertz",
+     "pos": "F",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 33,
+     "name": "Riccardo Calafiori",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 41,
+     "name": "Declan Rice",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 14,
+     "name": "Viktor Gyökeres",
+     "pos": "F",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 23,
+     "name": "Mikel Merino",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 22,
+     "name": "Ethan Nwaneri",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 13,
+     "name": "Kepa Arrizabalaga",
+     "pos": "G",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 36,
+     "name": "Martín Zubimendi",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 5,
+     "name": "Piero Hincapié",
+     "pos": "D",
+     "iso": "EC",
+     "country": "Ecuador"
+    },
+    {
+     "no": 56,
+     "name": "Max Dowman",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 20,
+     "name": "Noni Madueke",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Eberechi Eze",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "COV": {
+   "formation": "4-1-4-1",
+   "rows": [
+    [
+     19
+    ],
+    [
+     27,
+     4,
+     24,
+     3
+    ],
+    [
+     6
+    ],
+    [
+     18,
+     8,
+     16,
+     23
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 3,
+     "name": "Jay Dasilva",
+     "pos": "D",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 4,
+     "name": "Bobby Thomas",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 16,
+     "name": "Frank Onyeka",
+     "pos": "M",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 27,
+     "name": "Milan van Ewijk",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 24,
+     "name": "Aurèle Amenda",
+     "pos": "D",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 6,
+     "name": "Matt Grimes",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 9,
+     "name": "Ellis Simms",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 19,
+     "name": "Carl Rushworth",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Caleb Yirenkyi",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 18,
+     "name": "Loum Tchaouna",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 23,
+     "name": "Brandon Thomas-Asante",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    }
+   ],
+   "subs": [
+    {
+     "no": 22,
+     "name": "Joel Latibeaudiere",
+     "pos": "D",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 13,
+     "name": "Ben Wilson",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 15,
+     "name": "Liam Kitching",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 5,
+     "name": "Jack Rudoni",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 7,
+     "name": "Tatsuhiro Sakamoto",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 29,
+     "name": "Victor Torp",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 28,
+     "name": "Josh Eccles",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 14,
+     "name": "Taiwo Awoniyi",
+     "pos": "F",
+     "iso": "NG",
+     "country": "Nigeria"
+    },
+    {
+     "no": 38,
+     "name": "Gustavo Hamer",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ARS": {
+   "possession_percentage": 64.5,
+   "accurate_pass": 561,
+   "total_clearance": 22,
+   "touches": 773,
+   "total_tackle": 9,
+   "total_pass": 613,
+   "aerial_lost": 15,
+   "aerial_won": 11,
+   "duel_lost": 32,
+   "duel_won": 37,
+   "total_scoring_att": 20,
+   "touches_in_opp_box": 36,
+   "interception": 5,
+   "won_tackle": 6,
+   "total_cross": 19,
+   "accurate_cross": 1,
+   "blocked_scoring_att": 8,
+   "corner_taken": 8,
+   "total_offside": 5,
+   "ontarget_scoring_att": 6,
+   "fk_foul_lost": 10,
+   "total_yel_card": 1,
+   "saves": 1
+  },
+  "COV": {
+   "aerial_lost": 11,
+   "accurate_pass": 265,
+   "duel_lost": 37,
+   "duel_won": 32,
+   "total_cross": 10,
+   "corner_taken": 2,
+   "aerial_won": 15,
+   "total_pass": 337,
+   "touches": 472,
+   "possession_percentage": 35.5,
+   "total_clearance": 30,
+   "total_scoring_att": 4,
+   "blocked_scoring_att": 1,
+   "fk_foul_lost": 13,
+   "interception": 9,
+   "total_yel_card": 1,
+   "touches_in_opp_box": 4,
+   "won_tackle": 2,
+   "total_tackle": 4,
+   "saves": 2,
+   "ontarget_scoring_att": 1,
+   "accurate_cross": 1,
+   "big_chance_created": 1,
+   "big_chance_missed": 1
+  }
+ },
+ "events": [
+  {
+   "min": "15",
+   "type": "G",
+   "kind": "G",
+   "team": "ARS",
+   "player": "Kai Havertz",
+   "no": 29,
+   "other": "Riccardo Calafiori",
+   "otherNo": 33,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "23",
+   "type": "G",
+   "kind": "G",
+   "team": "ARS",
+   "player": "Bukayo Saka",
+   "no": 7,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "27",
+   "type": "B",
+   "kind": "Y",
+   "team": "COV",
+   "player": "Caleb Yirenkyi",
+   "no": 8,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "34",
+   "type": "B",
+   "kind": "Y",
+   "team": "ARS",
+   "player": "Gabriel Magalhães",
+   "no": 6,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "49",
+   "type": "G",
+   "kind": "G",
+   "team": "ARS",
+   "player": "Martin Ødegaard",
+   "no": 8,
+   "other": "Ben White",
+   "otherNo": 4,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "62",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Victor Torp",
+   "no": 29,
+   "other": "Caleb Yirenkyi",
+   "otherNo": 8,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "68",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Noni Madueke",
+   "no": 20,
+   "other": "Bukayo Saka",
+   "otherNo": 7,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "68",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Martín Zubimendi",
+   "no": 36,
+   "other": "Declan Rice",
+   "otherNo": 41,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "70",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Jack Rudoni",
+   "no": 5,
+   "other": "Brandon Thomas-Asante",
+   "otherNo": 23,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "70",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Taiwo Awoniyi",
+   "no": 14,
+   "other": "Ellis Simms",
+   "otherNo": 9,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "76",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Eberechi Eze",
+   "no": 10,
+   "other": "Christos Tzolis",
+   "otherNo": 17,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "76",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Mikel Merino",
+   "no": 23,
+   "other": "Martin Ødegaard",
+   "otherNo": 8,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "81",
+   "type": "S",
+   "kind": null,
+   "team": "ARS",
+   "player": "Piero Hincapié",
+   "no": 5,
+   "other": "Riccardo Calafiori",
+   "otherNo": 33,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "82",
+   "type": "S",
+   "kind": null,
+   "team": "COV",
+   "player": "Gustavo Hamer",
+   "no": 38,
+   "other": "Loum Tchaouna",
+   "otherNo": 18,
+   "score": [
+    3,
+    0
+   ]
+  }
+ ],
+ "updated": 1787345783245
+}

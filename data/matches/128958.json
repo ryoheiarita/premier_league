@@ -1,0 +1,687 @@
+{
+ "id": 128958,
+ "mw": 4,
+ "home": "LEE",
+ "away": "NEW",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+5'00",
+ "score": [
+  4,
+  1
+ ],
+ "ht": [
+  3,
+  0
+ ],
+ "kickoff": 1789412400000,
+ "ground": "Elland Road",
+ "attendance": 36693,
+ "referee": "Michael Salisbury",
+ "lineups": {
+  "LEE": {
+   "formation": "3-5-2",
+   "rows": [
+    [
+     1
+    ],
+    [
+     24,
+     30,
+     5
+    ],
+    [
+     2,
+     18,
+     4,
+     22,
+     3
+    ],
+    [
+     9,
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 30,
+     "name": "Nico Elvedi",
+     "pos": "D",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 9,
+     "name": "Dominic Calvert-Lewin",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 24,
+     "name": "James Justin",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 2,
+     "name": "Jayden Bogle",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "James Trafford",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 18,
+     "name": "Anton Stach",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 3,
+     "name": "Gabriel Gudmundsson",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 19,
+     "name": "Noah Okafor",
+     "pos": "F",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 5,
+     "name": "Tarik Muharemovic",
+     "pos": "D",
+     "iso": "BA",
+     "country": "Bosnia & Herzegovina"
+    },
+    {
+     "no": 4,
+     "name": "Ethan Ampadu",
+     "pos": "M",
+     "iso": "GB-WLS",
+     "country": "Wales",
+     "c": true
+    },
+    {
+     "no": 22,
+     "name": "Ao Tanaka",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    }
+   ],
+   "subs": [
+    {
+     "no": 7,
+     "name": "Daniel James",
+     "pos": "F",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 8,
+     "name": "Sean Longstaff",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Harry Wilson",
+     "pos": "F",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 16,
+     "name": "Michael Zetterer",
+     "pos": "G",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 26,
+     "name": "Melvin Bard",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 11,
+     "name": "Brenden Aaronson",
+     "pos": "M",
+     "iso": "US",
+     "country": "United States"
+    },
+    {
+     "no": 14,
+     "name": "Lukas Nmecha",
+     "pos": "F",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 15,
+     "name": "Jaka Bijol",
+     "pos": "D",
+     "iso": "SI",
+     "country": "Slovenia"
+    },
+    {
+     "no": 23,
+     "name": "Jean-Mattéo Bahoya",
+     "pos": "F",
+     "iso": "FR",
+     "country": "France"
+    }
+   ]
+  },
+  "NEW": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     21
+    ],
+    [
+     37,
+     12,
+     4,
+     3
+    ],
+    [
+     67,
+     6
+    ],
+    [
+     23,
+     20,
+     11
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 12,
+     "name": "Malick Thiaw",
+     "pos": "D",
+     "iso": "DE",
+     "country": "Germany",
+     "c": true
+    },
+    {
+     "no": 20,
+     "name": "Matias Fernandez-Pardo",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 11,
+     "name": "Harvey Barnes",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Yoane Wissa",
+     "pos": "F",
+     "iso": "CD",
+     "country": "DR Congo"
+    },
+    {
+     "no": 6,
+     "name": "Nico González",
+     "pos": "M",
+     "iso": "ES",
+     "country": "Spain"
+    },
+    {
+     "no": 37,
+     "name": "Amar Dedic",
+     "pos": "D",
+     "iso": "BA",
+     "country": "Bosnia & Herzegovina"
+    },
+    {
+     "no": 4,
+     "name": "Sven Botman",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 21,
+     "name": "Lukás Hornícek",
+     "pos": "G",
+     "iso": "CZ",
+     "country": "Czech Republic"
+    },
+    {
+     "no": 67,
+     "name": "Lewis Miley",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 23,
+     "name": "Jacob Murphy",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 3,
+     "name": "Lewis Hall",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 28,
+     "name": "Joe Willock",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 41,
+     "name": "Jacob Ramsey",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 14,
+     "name": "Sean Steur",
+     "pos": "M",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 2,
+     "name": "Tino Livramento",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 1,
+     "name": "Nick Pope",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 17,
+     "name": "Bazoumana Touré",
+     "pos": "F",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 5,
+     "name": "Fabian Schär",
+     "pos": "D",
+     "iso": "CH",
+     "country": "Switzerland"
+    },
+    {
+     "no": 8,
+     "name": "Aladji Bamba",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 76,
+     "name": "Mason Miley",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "LEE": {
+   "total_pass": 429,
+   "accurate_pass": 356,
+   "touches": 628,
+   "possession_percentage": 50.6,
+   "touches_in_opp_box": 30,
+   "accurate_cross": 6,
+   "total_cross": 16,
+   "corner_taken": 5,
+   "fk_foul_lost": 8,
+   "duel_lost": 50,
+   "aerial_won": 16,
+   "duel_won": 54,
+   "total_tackle": 18,
+   "aerial_lost": 16,
+   "total_clearance": 28,
+   "total_offside": 2,
+   "blocked_scoring_att": 5,
+   "total_scoring_att": 15,
+   "won_tackle": 11,
+   "ontarget_scoring_att": 6,
+   "interception": 9,
+   "big_chance_missed": 2,
+   "saves": 4,
+   "total_yel_card": 1,
+   "big_chance_created": 1
+  },
+  "NEW": {
+   "possession_percentage": 49.4,
+   "touches": 609,
+   "total_pass": 418,
+   "interception": 5,
+   "duel_won": 50,
+   "total_clearance": 36,
+   "duel_lost": 54,
+   "aerial_lost": 16,
+   "accurate_pass": 343,
+   "aerial_won": 16,
+   "touches_in_opp_box": 18,
+   "fk_foul_lost": 13,
+   "total_tackle": 19,
+   "saves": 3,
+   "total_cross": 18,
+   "corner_taken": 5,
+   "total_offside": 3,
+   "won_tackle": 14,
+   "big_chance_missed": 1,
+   "total_scoring_att": 7,
+   "ontarget_scoring_att": 5,
+   "big_chance_created": 1,
+   "total_yel_card": 2,
+   "accurate_cross": 1
+  }
+ },
+ "events": [
+  {
+   "min": "19",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Sean Steur",
+   "no": 14,
+   "other": "Nico González",
+   "otherNo": 6,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "32",
+   "type": "O",
+   "kind": "O",
+   "team": "LEE",
+   "player": "Lewis Miley",
+   "no": 67,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "34",
+   "type": "G",
+   "kind": "G",
+   "team": "LEE",
+   "player": "Jayden Bogle",
+   "no": 2,
+   "other": "Dominic Calvert-Lewin",
+   "otherNo": 9,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "44",
+   "type": "B",
+   "kind": "Y",
+   "team": "LEE",
+   "player": "Dominic Calvert-Lewin",
+   "no": 9,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "45+1",
+   "type": "G",
+   "kind": "G",
+   "team": "LEE",
+   "player": "Dominic Calvert-Lewin",
+   "no": 9,
+   "other": "Tarik Muharemovic",
+   "otherNo": 5,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "54",
+   "type": "B",
+   "kind": "Y",
+   "team": "NEW",
+   "player": "Jacob Murphy",
+   "no": 23,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "57",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Bazoumana Touré",
+   "no": 17,
+   "other": "Jacob Murphy",
+   "otherNo": 23,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "57",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Joe Willock",
+   "no": 28,
+   "other": "Matias Fernandez-Pardo",
+   "otherNo": 20,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "58",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Tino Livramento",
+   "no": 2,
+   "other": "Amar Dedic",
+   "otherNo": 37,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "59",
+   "type": "G",
+   "kind": "G",
+   "team": "LEE",
+   "player": "Noah Okafor",
+   "no": 19,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "72",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Harry Wilson",
+   "no": 10,
+   "other": "Noah Okafor",
+   "otherNo": 19,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "72",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Brenden Aaronson",
+   "no": 11,
+   "other": "Ao Tanaka",
+   "otherNo": 22,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "72",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Melvin Bard",
+   "no": 26,
+   "other": "Gabriel Gudmundsson",
+   "otherNo": 3,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "78",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Lukas Nmecha",
+   "no": 14,
+   "other": "Dominic Calvert-Lewin",
+   "otherNo": 9,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "80",
+   "type": "S",
+   "kind": null,
+   "team": "NEW",
+   "player": "Aladji Bamba",
+   "no": 8,
+   "other": "Lewis Miley",
+   "otherNo": 67,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "83",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Daniel James",
+   "no": 7,
+   "other": "Jayden Bogle",
+   "otherNo": 2,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "88",
+   "type": "S",
+   "kind": null,
+   "team": "LEE",
+   "player": "Sean Longstaff",
+   "no": 8,
+   "other": "Anton Stach",
+   "otherNo": 18,
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "min": "90",
+   "type": "G",
+   "kind": "G",
+   "team": "NEW",
+   "player": "Bazoumana Touré",
+   "no": 17,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
+   "min": "90+1",
+   "type": "B",
+   "kind": "Y",
+   "team": "NEW",
+   "player": "Tino Livramento",
+   "no": 2,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    4,
+    1
+   ]
+  }
+ ],
+ "updated": 1789420790475
+}

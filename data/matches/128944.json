@@ -1,0 +1,633 @@
+{
+ "id": 128944,
+ "mw": 3,
+ "home": "BRE",
+ "away": "SUN",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+7'00",
+ "score": [
+  1,
+  1
+ ],
+ "ht": [
+  0,
+  0
+ ],
+ "kickoff": 1788616800000,
+ "ground": "Gtech Community Stadium",
+ "attendance": 17131,
+ "referee": "Thomas Bramall",
+ "lineups": {
+  "BRE": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     33,
+     20,
+     22,
+     23
+    ],
+    [
+     18,
+     27
+    ],
+    [
+     11,
+     24,
+     7
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 24,
+     "name": "Mikkel Damsgaard",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 11,
+     "name": "Dango Ouattara",
+     "pos": "M",
+     "iso": "BF",
+     "country": "Burkina Faso"
+    },
+    {
+     "no": 9,
+     "name": "Igor Thiago",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 22,
+     "name": "Nathan Collins",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland",
+     "c": true
+    },
+    {
+     "no": 27,
+     "name": "Vitaly Janelt",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 7,
+     "name": "Kevin Schade",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 33,
+     "name": "Michael Kayode",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 1,
+     "name": "Caoimhín Kelleher",
+     "pos": "G",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 20,
+     "name": "Kristoffer Ajer",
+     "pos": "D",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 18,
+     "name": "Mamadou Sangaré",
+     "pos": "M",
+     "iso": "ML",
+     "country": "Mali"
+    },
+    {
+     "no": 23,
+     "name": "Keane Lewis-Potter",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 12,
+     "name": "Hákon Valdimarsson",
+     "pos": "G",
+     "iso": "IS",
+     "country": "Iceland"
+    },
+    {
+     "no": 2,
+     "name": "Aaron Hickey",
+     "pos": "D",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 44,
+     "name": "Jannik Schuster",
+     "pos": "D",
+     "iso": "AT",
+     "country": "Austria"
+    },
+    {
+     "no": 25,
+     "name": "El Hadji Malick Diouf",
+     "pos": "D",
+     "iso": "SN",
+     "country": "Senegal"
+    },
+    {
+     "no": 13,
+     "name": "Callum Wilson",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 14,
+     "name": "Fábio Carvalho",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 19,
+     "name": "Jaidon Anthony",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 6,
+     "name": "Yehor Yarmoliuk",
+     "pos": "M",
+     "iso": "UA",
+     "country": "Ukraine"
+    },
+    {
+     "no": 3,
+     "name": "Rico Henry",
+     "pos": "D",
+     "iso": "JM",
+     "country": "Jamaica"
+    }
+   ]
+  },
+  "SUN": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     22
+    ],
+    [
+     20,
+     4,
+     5,
+     17
+    ],
+    [
+     34,
+     27
+    ],
+    [
+     12,
+     28,
+     10
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 12,
+     "name": "Thomas Meunier",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 28,
+     "name": "Enzo Le Fée",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 27,
+     "name": "Noah Sadiki",
+     "pos": "M",
+     "iso": "CD",
+     "country": "DR Congo"
+    },
+    {
+     "no": 17,
+     "name": "Reinildo Mandava",
+     "pos": "D",
+     "iso": "MZ",
+     "country": "Mozambique"
+    },
+    {
+     "no": 20,
+     "name": "Nordi Mukiele",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 9,
+     "name": "Brian Brobbey",
+     "pos": "F",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 5,
+     "name": "Dan Ballard",
+     "pos": "D",
+     "iso": "GB-NIR",
+     "country": "Northern Ireland"
+    },
+    {
+     "no": 34,
+     "name": "Granit Xhaka",
+     "pos": "M",
+     "iso": "CH",
+     "country": "Switzerland",
+     "c": true
+    },
+    {
+     "no": 10,
+     "name": "Nilson Angulo",
+     "pos": "M",
+     "iso": "EC",
+     "country": "Ecuador"
+    },
+    {
+     "no": 22,
+     "name": "Robin Roefs",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 4,
+     "name": "Kevin Danso",
+     "pos": "D",
+     "iso": "AT",
+     "country": "Austria"
+    }
+   ],
+   "subs": [
+    {
+     "no": 31,
+     "name": "Melker Ellborg",
+     "pos": "G",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 11,
+     "name": "Chris Rigg",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 32,
+     "name": "Trai Hume",
+     "pos": "D",
+     "iso": "GB-NIR",
+     "country": "Northern Ireland"
+    },
+    {
+     "no": 18,
+     "name": "Wilson Isidor",
+     "pos": "F",
+     "iso": "HT",
+     "country": "Haiti"
+    },
+    {
+     "no": 29,
+     "name": "Jules Ahoka",
+     "pos": "M",
+     "iso": "CD",
+     "country": "DR Congo"
+    },
+    {
+     "no": 6,
+     "name": "Dayann Méthalie",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 39,
+     "name": "Malick Fofana",
+     "pos": "F",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 15,
+     "name": "Omar Alderete",
+     "pos": "D",
+     "iso": "PY",
+     "country": "Paraguay"
+    },
+    {
+     "no": 13,
+     "name": "Luke O'Nien",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "SUN": {
+   "duel_lost": 50,
+   "aerial_lost": 26,
+   "possession_percentage": 50.8,
+   "fk_foul_lost": 9,
+   "total_pass": 384,
+   "accurate_pass": 290,
+   "touches": 579,
+   "total_tackle": 19,
+   "duel_won": 73,
+   "touches_in_opp_box": 33,
+   "total_clearance": 28,
+   "blocked_scoring_att": 3,
+   "total_scoring_att": 14,
+   "total_offside": 3,
+   "total_cross": 14,
+   "won_tackle": 13,
+   "total_yel_card": 2,
+   "corner_taken": 3,
+   "aerial_won": 28,
+   "ontarget_scoring_att": 5,
+   "interception": 5,
+   "accurate_cross": 2,
+   "big_chance_created": 2,
+   "big_chance_missed": 2,
+   "saves": 1
+  },
+  "BRE": {
+   "possession_percentage": 49.2,
+   "touches": 570,
+   "aerial_won": 26,
+   "total_pass": 371,
+   "duel_won": 50,
+   "duel_lost": 73,
+   "accurate_pass": 287,
+   "interception": 8,
+   "touches_in_opp_box": 22,
+   "total_cross": 19,
+   "total_scoring_att": 12,
+   "big_chance_created": 2,
+   "corner_taken": 4,
+   "accurate_cross": 4,
+   "big_chance_missed": 2,
+   "blocked_scoring_att": 4,
+   "fk_foul_lost": 19,
+   "total_clearance": 32,
+   "total_tackle": 10,
+   "won_tackle": 6,
+   "aerial_lost": 28,
+   "total_yel_card": 3,
+   "ontarget_scoring_att": 2,
+   "saves": 2
+  }
+ },
+ "events": [
+  {
+   "min": "14",
+   "type": "B",
+   "kind": "Y",
+   "team": "SUN",
+   "player": "Noah Sadiki",
+   "no": 27,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "17",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Jannik Schuster",
+   "no": 44,
+   "other": "Nathan Collins",
+   "otherNo": 22,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "30",
+   "type": "B",
+   "kind": "Y",
+   "team": "BRE",
+   "player": "Mamadou Sangaré",
+   "no": 18,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Aaron Hickey",
+   "no": 2,
+   "other": "Michael Kayode",
+   "otherNo": 33,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Yehor Yarmoliuk",
+   "no": 6,
+   "other": "Mamadou Sangaré",
+   "otherNo": 18,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Jaidon Anthony",
+   "no": 19,
+   "other": "Dango Ouattara",
+   "otherNo": 11,
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "min": "57",
+   "type": "G",
+   "kind": "G",
+   "team": "BRE",
+   "player": "Vitaly Janelt",
+   "no": 27,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "62",
+   "type": "B",
+   "kind": "Y",
+   "team": "BRE",
+   "player": "Vitaly Janelt",
+   "no": 27,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "64",
+   "type": "S",
+   "kind": null,
+   "team": "SUN",
+   "player": "Wilson Isidor",
+   "no": 18,
+   "other": "Nilson Angulo",
+   "otherNo": 10,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "64",
+   "type": "S",
+   "kind": null,
+   "team": "SUN",
+   "player": "Trai Hume",
+   "no": 32,
+   "other": "Thomas Meunier",
+   "otherNo": 12,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "69",
+   "type": "B",
+   "kind": "Y",
+   "team": "BRE",
+   "player": "Yehor Yarmoliuk",
+   "no": 6,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "74",
+   "type": "S",
+   "kind": null,
+   "team": "SUN",
+   "player": "Malick Fofana",
+   "no": 39,
+   "other": "Noah Sadiki",
+   "otherNo": 27,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "82",
+   "type": "P",
+   "kind": "P",
+   "team": "SUN",
+   "player": "Enzo Le Fée",
+   "no": 28,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "86",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Callum Wilson",
+   "no": 13,
+   "other": "Mikkel Damsgaard",
+   "otherNo": 24,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "88",
+   "type": "B",
+   "kind": "Y",
+   "team": "SUN",
+   "player": "Granit Xhaka",
+   "no": 34,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    1,
+    1
+   ]
+  }
+ ],
+ "updated": 1789003484667
+}

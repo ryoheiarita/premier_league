@@ -1,0 +1,717 @@
+{
+ "id": 128940,
+ "mw": 2,
+ "home": "MUN",
+ "away": "IPS",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+8'00",
+ "score": [
+  5,
+  2
+ ],
+ "ht": [
+  1,
+  1
+ ],
+ "kickoff": 1788103800000,
+ "ground": "Old Trafford",
+ "attendance": 74148,
+ "referee": "Craig Pawson",
+ "lineups": {
+  "MUN": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     2,
+     5,
+     6,
+     23
+    ],
+    [
+     18,
+     37
+    ],
+    [
+     19,
+     8,
+     9
+    ],
+    [
+     10
+    ]
+   ],
+   "xi": [
+    {
+     "no": 1,
+     "name": "Senne Lammens",
+     "pos": "G",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 5,
+     "name": "Harry Maguire",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Bruno Fernandes",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal",
+     "c": true
+    },
+    {
+     "no": 18,
+     "name": "Youri Tielemans",
+     "pos": "M",
+     "iso": "BE",
+     "country": "Belgium"
+    },
+    {
+     "no": 6,
+     "name": "Lisandro Martínez",
+     "pos": "D",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 2,
+     "name": "Diogo Dalot",
+     "pos": "D",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 9,
+     "name": "Marcus Rashford",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 10,
+     "name": "Matheus Cunha",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 23,
+     "name": "Luke Shaw",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 19,
+     "name": "Bryan Mbeumo",
+     "pos": "M",
+     "iso": "CM",
+     "country": "Cameroon"
+    },
+    {
+     "no": 37,
+     "name": "Kobbie Mainoo",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ],
+   "subs": [
+    {
+     "no": 11,
+     "name": "Joshua Zirkzee",
+     "pos": "F",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 13,
+     "name": "Patrick Dorgu",
+     "pos": "D",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 17,
+     "name": "Andrey Santos",
+     "pos": "M",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 30,
+     "name": "Benjamin Sesko",
+     "pos": "F",
+     "iso": "SI",
+     "country": "Slovenia"
+    },
+    {
+     "no": 26,
+     "name": "Ayden Heaven",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 15,
+     "name": "Leny Yoro",
+     "pos": "D",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 31,
+     "name": "Shea Lacey",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 12,
+     "name": "Karl Darlow",
+     "pos": "G",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 3,
+     "name": "Noussair Mazraoui",
+     "pos": "D",
+     "iso": "MA",
+     "country": "Morocco"
+    }
+   ]
+  },
+  "IPS": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     37
+    ],
+    [
+     26,
+     6,
+     24,
+     3
+    ],
+    [
+     23,
+     32
+    ],
+    [
+     7,
+     10,
+     38
+    ],
+    [
+     19
+    ]
+   ],
+   "xi": [
+    {
+     "no": 10,
+     "name": "Julio Enciso",
+     "pos": "M",
+     "iso": "PY",
+     "country": "Paraguay"
+    },
+    {
+     "no": 3,
+     "name": "Leif Davis",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 38,
+     "name": "Daizen Maeda",
+     "pos": "M",
+     "iso": "JP",
+     "country": "Japan"
+    },
+    {
+     "no": 6,
+     "name": "Issa Diop",
+     "pos": "D",
+     "iso": "MA",
+     "country": "Morocco"
+    },
+    {
+     "no": 7,
+     "name": "Abdul Fatawu",
+     "pos": "M",
+     "iso": "GH",
+     "country": "Ghana"
+    },
+    {
+     "no": 32,
+     "name": "Marcelino Núñez",
+     "pos": "M",
+     "iso": "CL",
+     "country": "Chile"
+    },
+    {
+     "no": 19,
+     "name": "Emersonn",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 24,
+     "name": "Jacob Greaves",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 23,
+     "name": "Sasa Lukic",
+     "pos": "M",
+     "iso": "RS",
+     "country": "Serbia"
+    },
+    {
+     "no": 26,
+     "name": "Dara O'Shea",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland",
+     "c": true
+    },
+    {
+     "no": 37,
+     "name": "Kjell Scherpen",
+     "pos": "G",
+     "iso": "NL",
+     "country": "Netherlands"
+    }
+   ],
+   "subs": [
+    {
+     "no": 4,
+     "name": "Cédric Kipré",
+     "pos": "D",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 47,
+     "name": "Jack Clarke",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 2,
+     "name": "Darnell Furlong",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 28,
+     "name": "Christian Walton",
+     "pos": "G",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 8,
+     "name": "Sindre Egeli",
+     "pos": "F",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 42,
+     "name": "Abdoul Ouattara",
+     "pos": "D",
+     "iso": "CI",
+     "country": "Cote D’Ivoire"
+    },
+    {
+     "no": 25,
+     "name": "Exequiel Palacios",
+     "pos": "M",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 20,
+     "name": "Kasey McAteer",
+     "pos": "M",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 29,
+     "name": "Chuba Akpom",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "IPS": {
+   "possession_percentage": 39.6,
+   "touches": 564,
+   "total_pass": 369,
+   "accurate_pass": 305,
+   "duel_lost": 55,
+   "duel_won": 34,
+   "fk_foul_lost": 12,
+   "saves": 6,
+   "touches_in_opp_box": 13,
+   "total_cross": 9,
+   "aerial_lost": 13,
+   "total_clearance": 29,
+   "ontarget_scoring_att": 5,
+   "total_scoring_att": 9,
+   "big_chance_missed": 2,
+   "big_chance_created": 4,
+   "won_tackle": 7,
+   "total_tackle": 10,
+   "aerial_won": 9,
+   "total_offside": 1,
+   "accurate_cross": 2,
+   "corner_taken": 4,
+   "blocked_scoring_att": 1,
+   "total_yel_card": 3,
+   "interception": 8
+  },
+  "MUN": {
+   "total_tackle": 22,
+   "duel_won": 55,
+   "touches": 759,
+   "won_tackle": 11,
+   "duel_lost": 34,
+   "possession_percentage": 60.4,
+   "fk_foul_lost": 7,
+   "accurate_pass": 502,
+   "total_pass": 561,
+   "ontarget_scoring_att": 11,
+   "total_scoring_att": 33,
+   "touches_in_opp_box": 44,
+   "interception": 13,
+   "aerial_won": 13,
+   "total_cross": 24,
+   "accurate_cross": 8,
+   "corner_taken": 8,
+   "blocked_scoring_att": 12,
+   "saves": 3,
+   "aerial_lost": 9,
+   "total_clearance": 9,
+   "big_chance_created": 4,
+   "big_chance_missed": 5,
+   "total_yel_card": 1
+  }
+ },
+ "events": [
+  {
+   "min": "29",
+   "type": "G",
+   "kind": "G",
+   "team": "IPS",
+   "player": "Leif Davis",
+   "no": 3,
+   "other": "Abdul Fatawu",
+   "otherNo": 7,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "33",
+   "type": "B",
+   "kind": "Y",
+   "team": "IPS",
+   "player": "Sasa Lukic",
+   "no": 23,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "37",
+   "type": "B",
+   "kind": "Y",
+   "team": "IPS",
+   "player": "Abdul Fatawu",
+   "no": 7,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "min": "40",
+   "type": "G",
+   "kind": "G",
+   "team": "MUN",
+   "player": "Bruno Fernandes",
+   "no": 8,
+   "other": "Matheus Cunha",
+   "otherNo": 10,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Chuba Akpom",
+   "no": 29,
+   "other": "Emersonn",
+   "otherNo": 19,
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "min": "56",
+   "type": "O",
+   "kind": "O",
+   "team": "MUN",
+   "player": "Jacob Greaves",
+   "no": 24,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "60",
+   "type": "B",
+   "kind": "Y",
+   "team": "IPS",
+   "player": "Jacob Greaves",
+   "no": 24,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "min": "61",
+   "type": "P",
+   "kind": "P",
+   "team": "MUN",
+   "player": "Bruno Fernandes",
+   "no": 8,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    3,
+    1
+   ]
+  },
+  {
+   "min": "62",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Exequiel Palacios",
+   "no": 25,
+   "other": "Marcelino Núñez",
+   "otherNo": 32,
+   "score": [
+    3,
+    1
+   ]
+  },
+  {
+   "min": "68",
+   "type": "G",
+   "kind": "G",
+   "team": "MUN",
+   "player": "Bruno Fernandes",
+   "no": 8,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
+   "min": "73",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Abdoul Ouattara",
+   "no": 42,
+   "other": "Sasa Lukic",
+   "otherNo": 23,
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
+   "min": "73",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Darnell Furlong",
+   "no": 2,
+   "other": "Daizen Maeda",
+   "otherNo": 38,
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
+   "min": "73",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Noussair Mazraoui",
+   "no": 3,
+   "other": "Luke Shaw",
+   "otherNo": 23,
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
+   "min": "74",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Leny Yoro",
+   "no": 15,
+   "other": "Diogo Dalot",
+   "otherNo": 2,
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
+   "min": "80",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Patrick Dorgu",
+   "no": 13,
+   "other": "Marcus Rashford",
+   "otherNo": 9,
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
+   "min": "80",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Benjamin Sesko",
+   "no": 30,
+   "other": "Matheus Cunha",
+   "otherNo": 10,
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
+   "min": "80",
+   "type": "S",
+   "kind": null,
+   "team": "MUN",
+   "player": "Andrey Santos",
+   "no": 17,
+   "other": "Kobbie Mainoo",
+   "otherNo": 37,
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
+   "min": "82",
+   "type": "G",
+   "kind": "G",
+   "team": "MUN",
+   "player": "Bryan Mbeumo",
+   "no": 19,
+   "other": "Bruno Fernandes",
+   "otherNo": 8,
+   "score": [
+    5,
+    1
+   ]
+  },
+  {
+   "min": "83",
+   "type": "S",
+   "kind": null,
+   "team": "IPS",
+   "player": "Kasey McAteer",
+   "no": 20,
+   "other": "Abdul Fatawu",
+   "otherNo": 7,
+   "score": [
+    5,
+    1
+   ]
+  },
+  {
+   "min": "90+1",
+   "type": "G",
+   "kind": "G",
+   "team": "IPS",
+   "player": "Chuba Akpom",
+   "no": 29,
+   "other": "Julio Enciso",
+   "otherNo": 10,
+   "score": [
+    5,
+    2
+   ]
+  },
+  {
+   "min": "90+3",
+   "type": "B",
+   "kind": "Y",
+   "team": "MUN",
+   "player": "Bryan Mbeumo",
+   "no": 19,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    5,
+    2
+   ]
+  }
+ ],
+ "updated": 1789003478364
+}

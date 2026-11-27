@@ -1,0 +1,634 @@
+{
+ "id": 128924,
+ "mw": 1,
+ "home": "BRE",
+ "away": "TOT",
+ "status": "C",
+ "phase": "F",
+ "clock": "90+5'00",
+ "score": [
+  3,
+  0
+ ],
+ "ht": [
+  2,
+  0
+ ],
+ "kickoff": 1787416200000,
+ "ground": "Gtech Community Stadium",
+ "attendance": 17180,
+ "referee": "Michael Oliver",
+ "lineups": {
+  "BRE": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     1
+    ],
+    [
+     33,
+     20,
+     22,
+     23
+    ],
+    [
+     27,
+     18
+    ],
+    [
+     11,
+     8,
+     7
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 1,
+     "name": "Caoimhín Kelleher",
+     "pos": "G",
+     "iso": "IE",
+     "country": "Ireland"
+    },
+    {
+     "no": 33,
+     "name": "Michael Kayode",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 23,
+     "name": "Keane Lewis-Potter",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 22,
+     "name": "Nathan Collins",
+     "pos": "D",
+     "iso": "IE",
+     "country": "Ireland",
+     "c": true
+    },
+    {
+     "no": 7,
+     "name": "Kevin Schade",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 27,
+     "name": "Vitaly Janelt",
+     "pos": "M",
+     "iso": "DE",
+     "country": "Germany"
+    },
+    {
+     "no": 11,
+     "name": "Dango Ouattara",
+     "pos": "M",
+     "iso": "BF",
+     "country": "Burkina Faso"
+    },
+    {
+     "no": 20,
+     "name": "Kristoffer Ajer",
+     "pos": "D",
+     "iso": "NO",
+     "country": "Norway"
+    },
+    {
+     "no": 9,
+     "name": "Igor Thiago",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    },
+    {
+     "no": 18,
+     "name": "Mamadou Sangaré",
+     "pos": "M",
+     "iso": "ML",
+     "country": "Mali"
+    },
+    {
+     "no": 8,
+     "name": "Mathias Jensen",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    }
+   ],
+   "subs": [
+    {
+     "no": 13,
+     "name": "Callum Wilson",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 3,
+     "name": "Rico Henry",
+     "pos": "D",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 6,
+     "name": "Yehor Yarmoliuk",
+     "pos": "M",
+     "iso": "UA",
+     "country": "Ukraine"
+    },
+    {
+     "no": 12,
+     "name": "Hákon Valdimarsson",
+     "pos": "G",
+     "iso": "IS",
+     "country": "Iceland"
+    },
+    {
+     "no": 24,
+     "name": "Mikkel Damsgaard",
+     "pos": "M",
+     "iso": "DK",
+     "country": "Denmark"
+    },
+    {
+     "no": 5,
+     "name": "Ethan Pinnock",
+     "pos": "D",
+     "iso": "JM",
+     "country": "Jamaica"
+    },
+    {
+     "no": 44,
+     "name": "Jannik Schuster",
+     "pos": "D",
+     "iso": "AT",
+     "country": "Austria"
+    },
+    {
+     "no": 2,
+     "name": "Aaron Hickey",
+     "pos": "D",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 19,
+     "name": "Jaidon Anthony",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    }
+   ]
+  },
+  "TOT": {
+   "formation": "4-2-3-1",
+   "rows": [
+    [
+     31
+    ],
+    [
+     14,
+     6,
+     5,
+     3
+    ],
+    [
+     16,
+     15
+    ],
+    [
+     47,
+     8,
+     11
+    ],
+    [
+     9
+    ]
+   ],
+   "xi": [
+    {
+     "no": 15,
+     "name": "Lucas Bergvall",
+     "pos": "M",
+     "iso": "SE",
+     "country": "Sweden"
+    },
+    {
+     "no": 31,
+     "name": "Antonín Kinsky",
+     "pos": "G",
+     "iso": "CZ",
+     "country": "Czech Republic"
+    },
+    {
+     "no": 11,
+     "name": "Mathys Tel",
+     "pos": "M",
+     "iso": "FR",
+     "country": "France"
+    },
+    {
+     "no": 14,
+     "name": "Archie Gray",
+     "pos": "D",
+     "iso": "GB-ENG",
+     "country": "England",
+     "c": true
+    },
+    {
+     "no": 5,
+     "name": "Marcos Senesi",
+     "pos": "D",
+     "iso": "AR",
+     "country": "Argentina"
+    },
+    {
+     "no": 3,
+     "name": "Andy Robertson",
+     "pos": "D",
+     "iso": "GB-SCT",
+     "country": "Scotland"
+    },
+    {
+     "no": 6,
+     "name": "Jan Paul van Hecke",
+     "pos": "D",
+     "iso": "NL",
+     "country": "Netherlands"
+    },
+    {
+     "no": 16,
+     "name": "Sandro Tonali",
+     "pos": "M",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 8,
+     "name": "Conor Gallagher",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 47,
+     "name": "Mikey Moore",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 9,
+     "name": "Richarlison",
+     "pos": "F",
+     "iso": "BR",
+     "country": "Brazil"
+    }
+   ],
+   "subs": [
+    {
+     "no": 19,
+     "name": "Dominic Solanke",
+     "pos": "F",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 68,
+     "name": "Luca Williams-Barnett",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 30,
+     "name": "Rodrigo Bentancur",
+     "pos": "M",
+     "iso": "UY",
+     "country": "Uruguay"
+    },
+    {
+     "no": 10,
+     "name": "James Maddison",
+     "pos": "M",
+     "iso": "GB-ENG",
+     "country": "England"
+    },
+    {
+     "no": 13,
+     "name": "Destiny Udogie",
+     "pos": "D",
+     "iso": "IT",
+     "country": "Italy"
+    },
+    {
+     "no": 18,
+     "name": "Mateus Fernandes",
+     "pos": "M",
+     "iso": "PT",
+     "country": "Portugal"
+    },
+    {
+     "no": 33,
+     "name": "Ben Davies",
+     "pos": "D",
+     "iso": "GB-WLS",
+     "country": "Wales"
+    },
+    {
+     "no": 4,
+     "name": "Kevin Danso",
+     "pos": "D",
+     "iso": "AT",
+     "country": "Austria"
+    },
+    {
+     "no": 39,
+     "name": "Martin Dúbravka",
+     "pos": "G",
+     "iso": "SK",
+     "country": "Slovakia"
+    }
+   ]
+  }
+ },
+ "stats": {
+  "TOT": {
+   "duel_lost": 59,
+   "total_pass": 512,
+   "total_cross": 13,
+   "possession_percentage": 58.4,
+   "accurate_pass": 450,
+   "touches": 696,
+   "fk_foul_lost": 14,
+   "total_clearance": 21,
+   "total_tackle": 19,
+   "duel_won": 58,
+   "won_tackle": 12,
+   "aerial_lost": 23,
+   "total_scoring_att": 9,
+   "interception": 7,
+   "aerial_won": 13,
+   "blocked_scoring_att": 2,
+   "touches_in_opp_box": 16,
+   "saves": 5,
+   "total_yel_card": 1,
+   "accurate_cross": 4,
+   "ontarget_scoring_att": 4,
+   "big_chance_created": 2,
+   "big_chance_missed": 2,
+   "corner_taken": 2,
+   "total_offside": 2
+  },
+  "BRE": {
+   "total_tackle": 18,
+   "total_pass": 353,
+   "touches": 549,
+   "possession_percentage": 41.6,
+   "duel_won": 59,
+   "accurate_pass": 291,
+   "blocked_scoring_att": 6,
+   "total_scoring_att": 25,
+   "accurate_cross": 11,
+   "total_cross": 21,
+   "touches_in_opp_box": 40,
+   "corner_taken": 7,
+   "won_tackle": 10,
+   "duel_lost": 58,
+   "aerial_lost": 13,
+   "big_chance_missed": 3,
+   "total_offside": 3,
+   "interception": 14,
+   "aerial_won": 23,
+   "big_chance_created": 2,
+   "fk_foul_lost": 16,
+   "ontarget_scoring_att": 8,
+   "total_clearance": 14,
+   "saves": 4,
+   "total_yel_card": 1
+  }
+ },
+ "events": [
+  {
+   "min": "12",
+   "type": "G",
+   "kind": "G",
+   "team": "BRE",
+   "player": "Keane Lewis-Potter",
+   "no": 23,
+   "other": "Mamadou Sangaré",
+   "otherNo": 18,
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "min": "33",
+   "type": "G",
+   "kind": "G",
+   "team": "BRE",
+   "player": "Vitaly Janelt",
+   "no": 27,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "34",
+   "type": "B",
+   "kind": "Y",
+   "team": "TOT",
+   "player": "Conor Gallagher",
+   "no": 8,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Mateus Fernandes",
+   "no": 18,
+   "other": "Conor Gallagher",
+   "otherNo": 8,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "45",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Rodrigo Bentancur",
+   "no": 30,
+   "other": "Lucas Bergvall",
+   "otherNo": 15,
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "min": "49",
+   "type": "G",
+   "kind": "G",
+   "team": "BRE",
+   "player": "Michael Kayode",
+   "no": 33,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "67",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Yehor Yarmoliuk",
+   "no": 6,
+   "other": "Mathias Jensen",
+   "otherNo": 8,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "67",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Jaidon Anthony",
+   "no": 19,
+   "other": "Dango Ouattara",
+   "otherNo": 11,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "68",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "James Maddison",
+   "no": 10,
+   "other": "Mikey Moore",
+   "otherNo": 47,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "68",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Dominic Solanke",
+   "no": 19,
+   "other": "Richarlison",
+   "otherNo": 9,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "76",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Mikkel Damsgaard",
+   "no": 24,
+   "other": "Mamadou Sangaré",
+   "otherNo": 18,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "76",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Aaron Hickey",
+   "no": 2,
+   "other": "Michael Kayode",
+   "otherNo": 33,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "78",
+   "type": "B",
+   "kind": "Y",
+   "team": "BRE",
+   "player": "Vitaly Janelt",
+   "no": 27,
+   "other": null,
+   "otherNo": null,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "83",
+   "type": "S",
+   "kind": null,
+   "team": "BRE",
+   "player": "Callum Wilson",
+   "no": 13,
+   "other": "Igor Thiago",
+   "otherNo": 9,
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "min": "86",
+   "type": "S",
+   "kind": null,
+   "team": "TOT",
+   "player": "Destiny Udogie",
+   "no": 13,
+   "other": "Archie Gray",
+   "otherNo": 14,
+   "score": [
+    3,
+    0
+   ]
+  }
+ ],
+ "updated": 1787422988689
+}
